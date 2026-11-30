@@ -123,21 +123,33 @@ Ein digitaler Zwilling kann beispielsweise für die Forschung und Vermittlung ei
 
 Der Begriff wird allerdings nicht immer einheitlich verwendet. Manchmal werden auch einfache 3D-Modelle als digitale Zwillinge bezeichnet, obwohl sie nicht alle genannten Eigenschaften besitzen.
 
+<br>
+<br>
 
-**Beispiel für einen Digitalen Zwilling**
+**Beispiel: Gyrolog-Projekt**
 
-<div style="float:right;width:50%;margin: 0px 20px 20px 0px;">
+<div style="float:right;width:45%;margin: 0px 20px 20px 0px;">
     <img src="img/Gyrolog-digitaltwin.png" alt="Gyrolog als Digitaler Zwilling" style="width:100%;"/>
-    <p style="text-align:left;font-size:0.8em"><strong>BU:</strong> Gyrolog als Digitaler Zwilling</p>
+    <p style="text-align:center;font-size:0.8em">Virtuelle Zerlegung des Stators des Wendekreisels GG165A2. CC BY-SA 4.0.
+    </p>
 </div>
 
+Ein Beispiel für einen **Digital Twin** ist die digitale Kreiselgeräte-Sammlung des Gyrolog-Projekts. Historische Kreiselgeräte wurden mithilfe von **Photogrammetrie, Endoskopie und Computertomographie (CT)** dreidimensional digitalisiert. Die digitalen Modelle ermöglichen es, einzelne Kreiselteile virtuell zu zerlegen und genauer zu betrachten. So können auch Bereiche und Bauteile untersucht werden, die am Original nur schwer zugänglich sind.
 
+<small>**Quelle:** Wagner, J. F. et al. (2021): *Gyrolog: Aufbau einer digitalen Kreiselsammlung für historische und didaktische Forschung – Schlussbericht*, BMBF-Förderlinie eHeritage. Stuttgart: Universität Stuttgart, Professur für Flugmesstechnik, Bild II.15. [https://doi.org/10.2314/KXP:1768094594](https://doi.org/10.2314/KXP:1768094594)</small>
+
+<br>
+<br><br>
+<br>
+<br><br>
+<br>
+<br><br>
 
 > **Merke**
 >
 > Eine digitale Repräsentation bildet ein Objekt digital ab. Ein digitaler Zwilling kann darüber hinaus als eigenständige digitale Referenz dienen und verschiedene Informationen und Funktionen miteinander verbinden.
 
-### Beispiel: Gyrolog-Projekt
+
 
 ## 2. Nutzungsszenarien für Objektreproduktionen
 
