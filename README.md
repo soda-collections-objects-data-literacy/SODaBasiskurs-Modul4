@@ -1,7 +1,7 @@
 # SODaBasiskurs-Modul4
 SODa Basiskurs Modul 4: Objekte digitalisieren | Selbstlernkurs
 
-Dieses Repository enthält offene Bildungsmaterialien (Open Educational Resources, OERs) im Kontext von SODa. Die Materialien wurden im Rahmen der [SODa-Initiative](https://sammlungen.io) entwickelt und richten sich an Forschende, Sammlungsbetreuende, Sammlungsleitende und darüber hinaus.
+Dieses Repository enthält offene Bildungsmaterialien (Open Educational Resources, OERs) im Kontext von SODa. Die Materialien wurden im Rahmen des [SODa-Verbundprojektes](https://sammlungen.io) entwickelt und richten sich an Forschende, Sammlungsbetreuende, Sammlungsleitende und darüber hinaus.
 
 ## Inhalte
 
