@@ -38,7 +38,7 @@ Wenn du das Material in wissenschaftlichen Kontexten zitieren möchtest und ein 
 
 ## Kontakt
 
-Für Rückfragen oder Kooperationen: soda@sammliungen.io
+Für Rückfragen oder Kooperationen: soda@sammlungen.io
 
 **SODa – Fachexpertise Erschließung und Forschungsdatenmanagement**  
 E-Mail: [soda@sammlungen.io](mailto:soda@sammlungen.io)  
