@@ -126,6 +126,11 @@ Der Begriff wird allerdings nicht immer einheitlich verwendet. Manchmal werden a
 
 **Beispiel für einen Digitalen Zwilling**
 
+<div style="float:right;width:50%;margin: 0px 20px 20px 0px;">
+    <img src="img/Gyrolog-digitaltwin.png" alt="Gyrolog als Digitaler Zwilling" style="width:100%;"/>
+    <p style="text-align:left;font-size:0.8em"><strong>BU:</strong> Gyrolog als Digitaler Zwilling</p>
+</div>
+
 
 
 > **Merke**
