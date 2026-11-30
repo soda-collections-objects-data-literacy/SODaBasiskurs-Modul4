@@ -25,18 +25,116 @@ Repository: https://github.com/soda-collections-objects-data-literacy/SODaBasisk
 
 # SODa Basiskurs, Modul 4: Objekte digitalsieren
 
+**Wie können Sammlungsobjekte digitalisiert werden, sodass hochwertige digitale Repräsentationen entstehen und für unterschiedliche Zwecke genutzt werden können?**
+
+Die Digitalisierung von Sammlungsobjekten eröffnet neue Möglichkeiten für Dokumentation, Forschung, Lehre und Vermittlung.
+
+Damit Digitalisate langfristig nutzbar sind, müssen Digitalisierungsprojekte sorgfältig geplant werden. Dabei spielen die Auswahl geeigneter Verfahren, technische Eigenschaften, Dateiformate und Metadaten eine wichtige Rolle.
+
+**Das erwartet Sie**
+
+Das Modul umfasst **sechs Einheiten**. Sie enthalten kurze inhaltliche Abschnitte, Beispiele, Vertiefungen und interaktive Aufgaben.
+
+Sie können die Einheiten Schritt für Schritt in Ihrem eigenen Tempo bearbeiten.
+
+> **Lernziele**
+>
+> Nach Abschluss des Moduls können Sie …
+>
+> * den Begriff Digitalisierung im Sammlungskontext erläutern und von Digitalization unterscheiden.
+>* die Bedeutung und unterschiedliche Einsatzmöglichkeiten von **Digitalisaten** für Sammlungen erläutern,
+> * zentrale Kriterien für die **Planung eines Digitalisierungsprojekts** benennen,
+> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D- und audiovisuelle Objekte benennen,
+> * geeignete **Dateiformate** für verschiedene Digitalisate auswählen und deren Eigenschaften beschreiben,
+> * die Bedeutung technischer Eigenschaften wie **Auflösung, Farbtiefe und Kompression** für die Qualität von Digitalisaten erklären,
+> * unterschiedliche **Metadatenarten** für digitale Repräsentationen benennen,
+> * die Bedeutung von **Metadaten und technischen Informationen** für die Dokumentation, Nutzung und langfristige Verfügbarkeit von Digitalisaten erläutern.
+
 
 
 ## 1. Einführung in die Objektdigitalisierung
 
+**Was bedeutet Digitalisierung?**
+
+Im Sammlungskontext bezeichnet **Digitalisierung** die Erstellung einer digitalen Repräsentation eines physischen Objekts.
+
+Dabei werden Informationen des analogen Objekts in eine digitale Form übertragen, die von Computern verarbeitet, gespeichert und übermittelt werden kann. 
+
+Beispiele:
+
+- Ein Gemälde wird fotografiert.
+- Eine historische Karte wird eingescannt.
+- Eine Schallplatte wird digital aufgenommen.
+- Ein dreidimensionales Objekt wird mit einem 3D-Scanner erfasst.
+
+Das Ergebnis ist ein digitales Abbild des ursprünglichen Objekts. Es kann gespeichert, vervielfältigt, bearbeitet und über digitale Systeme zugänglich gemacht werden.
+
+
+> Im Sammlungskontext beinhaltet Digitalisierung aber nicht einfach nur das Fotografieren eines Objekts. Sie umfasst auch die Planung, Erfassung, technische Verarbeitung und Dokumentation einer digitalen Repräsentation.
+
+### Digitization und Digitalization
+
+Die englischen Begriffe *Digitization* und *Digitalization* unterscheiden zwei Prozesse:
+
+| Begriff | Bedeutung |
+|---|---|
+| Digitization | Umwandlung analoger Informationen in eine digitale Form |
+| Digitalization | Nutzung digitaler Technologien, um Arbeitsprozesse und Organisationsabläufe zu verändern |
+
+Beispiel aus einer Sammlung:
+
+- **Digitization:** Eine Inventarkarte wird eingescannt.
+- **Digitalization:** Die Informationen der Inventarkarte werden mithilfe einer Datenbank erfasst und in den digitalen Arbeitsprozess der Sammlung integriert.
+
+### Digitale Repräsentation
+
+Eine digitale Repräsentation ist eine digitale Version eines physischen Objekts.
+
+Sie wird häufig mit dem Ziel erstellt, das Original möglichst genau wiederzugeben. Je nach Objekt und Verfahren kann sie beispielsweise aus folgenden Bestandteilen bestehen:
+
+- einer Bilddatei
+- mehreren Fotografien aus unterschiedlichen Perspektiven
+- einem 3D-Modell
+- einer digitalen Audioaufnahme
+- einer Videoaufnahme
+- einer digitalen Transkription
+
+Eine digitale Repräsentation ist jedoch nicht mit dem physischen Objekt identisch. Sie bildet bestimmte Eigenschaften ab, während andere Eigenschaften nicht oder nur eingeschränkt erfasst werden.
+
+Ein Foto eines historischen Instruments zeigt beispielsweise seine äußere Erscheinung. Klang, Gewicht oder Materialstruktur lassen sich daraus nicht vollständig ableiten.
 
 
 
+### Digitaler Zwilling
+
+Der Begriff **Digitaler Zwilling** wird häufig für besonders umfangreiche digitale Repräsentationen verwendet.
+
+Ein digitaler Zwilling geht über eine einfache Abbildung hinaus. Er kann als virtuelle Repräsentanz eines Objekts in digitalen Systemen dienen und zusätzliche Informationen miteinander verbinden.
+
+Dazu können gehören:
+
+- detaillierte 3D-Modelle
+- technische und historische Metadaten
+- Informationen zum Erhaltungszustand
+- Ergebnisse wissenschaftlicher Untersuchungen
+- Verknüpfungen mit anderen digitalen Daten
+
+Ein digitaler Zwilling kann beispielsweise für die Forschung und Vermittlung eingesetzt werden. Er dient als informationsreiche Ressource, die erweiterte Visualisierungsformen, neue Perspektiven und eine engere Verknüpfung zwischen historischer Kontextualisierung und materieller Vorlage ermöglicht.
+
+Der Begriff wird allerdings nicht immer einheitlich verwendet. Manchmal werden auch einfache 3D-Modelle als digitale Zwillinge bezeichnet, obwohl sie nicht alle genannten Eigenschaften besitzen.
+
+
+**Beispiel für einen Digitalen Zwilling**
+
+
+
+> **Merke**
+>
+> Eine digitale Repräsentation bildet ein Objekt digital ab. Ein digitaler Zwilling kann darüber hinaus als eigenständige digitale Referenz dienen und verschiedene Informationen und Funktionen miteinander verbinden.
+
+### Beispiel: Gyrolog-Projekt
 
 ## 2. Nutzungsszenarien für Objektreproduktionen
-
-
-
 
 ## 4. Arten von Objektrepdoduktionen
 
