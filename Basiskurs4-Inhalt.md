@@ -238,6 +238,36 @@ Digitalisate können nicht nur betrachtet, sondern auch mit digitalen Methoden w
 </div>
 
 
+## 3. Planung von Digitalisierungsprojekten
+
+Digitalisierungsprojekte unterscheiden sich je nach Institution, Objekttyp, technischer Ausstattung und verfügbaren Ressourcen.
+
+Es gibt deshalb keine allgemeingültige Vorgehensweise, die für alle Projekte gleichermaßen geeignet ist. Dennoch lassen sich grundlegende Prinzipien und Arbeitsschritte unterscheiden:
+
+
+Bei der Planung sollte berücksichtigt werden...
+- die Sammlungsobjekte möglichst wenig zu belasten oder zu beschädigen
+- dass die Digitalisate eine angemessene Qualität besitzen
+- den Prozess nachvollziehbar zu dokumentieren
+- dass die Digitalisate nach Möglichkeit nachnutzbar sind
+- dass die Digitalisate langfristig verfügbar bleiben
+
+
+
+<br>
+<br>
+
+| **I. Planung** | **II. Digitalisierung** | **III. Nachbereitung** |
+|:---|:---|:---|
+| Objektselektion und -anzahl | Objekttransport | Qualitätsmanagement |
+| Objektzustand | Vorbereitung der Objekte | Langfristige Datenhaltung |
+| Nutzungsszenarien | Anfertigung von Digitalisaten | Publikation |
+| Budget | Digitalisat-Metadaten | Evaluation |
+| Ressourcen (Personal, Zeit, Raum) | Ggf. Nachbearbeitung | Dokumentation |
+| Digitalisierungsverfahren (Hardware & Software) | Ggf. Inventarisierung | |
+| Rechtliche & ethische Aspekte | | |
+| Absprachen mit Stakeholder & Personal | | |
+
 ## 4. Arten von Objektrepdoduktionen
 
 
