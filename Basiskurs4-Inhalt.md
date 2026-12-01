@@ -470,6 +470,18 @@ Ordnen Sie den einzelnen Arbeitsschritten die passende Maßnahme zu. Wählen Sie
 ## 4. Arten von Objektrepdoduktionen
 
 
+Je nach Objekttyp, Beschaffenheit und geplantem Nutzungsszenario kommen unterschiedliche Digitalisierungsmethoden zum Einsatz. Während für manche Sammlungsobjekte eine fotografische Aufnahme ausreichend ist, erfordern andere beispielsweise 3D-Scanning, Photogrammetrie oder computertomographische Untersuchungen.
+
+Die Wahl des geeigneten Verfahrens hängt von verschiedenen Faktoren ab: Welche Eigenschaften des Objekts sollen digital erfasst werden? Welche Qualität und Detailtiefe wird benötigt? Welche technischen, räumlichen und personellen Ressourcen stehen zur Verfügung? Und welche Anforderungen ergeben sich aus der späteren Nutzung der digitalen Repräsentation?
+
+In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten von Objektreproduktionen und die dafür eingesetzten Digitalisierungsmethoden**. Dabei werden grundlegende Funktionsweisen, Einsatzmöglichkeiten und Besonderheiten der verschiedenen Verfahren vorgestellt.
+
+> 🟠 **Hinweis**
+>
+> Die einzelnen Digitalisierungsmethoden sind komplex und könnten jeweils in einem eigenen Workshop oder einer eigenen Lerneinheit ausführlich behandelt werden. Dies würde jedoch den Rahmen dieses Basiskurses sprengen.
+>
+> Das Kapitel vermittelt daher einen ersten Überblick und soll Ihnen helfen, unterschiedliche Verfahren einzuordnen und für konkrete Digitalisierungsvorhaben geeignete Ansätze zu erkennen.
+
 ### 4.1 2D
 ### 4.2 3D
 ### 4.3 AV-Medien
