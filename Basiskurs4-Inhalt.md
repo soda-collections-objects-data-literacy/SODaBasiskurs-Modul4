@@ -162,17 +162,28 @@ Die folgenden Beispiele zeigen, wie digitale Repräsentationen von Sammlungsobje
 
 Digitale Repräsentationen unterstützen zahlreiche Aufgaben der Objektverwaltung, beispielsweise den Leihverkehr, die Zustandsdokumentation und die Konservierung. Detaillierte Aufnahmen aus unterschiedlichen Perspektiven helfen dabei, Veränderungen und Schäden zu erkennen und zu dokumentieren. Sie können außerdem als wichtige Referenz dienen, wenn ein Objekt verloren geht, gestohlen oder durch eine Fälschung ersetzt wird.
 
+<br>
+<br>
+
 <div style="text-align:center;">
     <img src="img/Nutzung_objektmanagement.jpg" alt="Nutzung digitaler Repräsentationen in der Objektverwaltung" style="width:65%;"/>
 </div>
 
+<br>
+<br><br>
+<br>
+<br>
+<p style="font-size:1.2em;"><strong>Ein Gemälde, zwei Versionen: Wie eine Fotografie einen Kunstfälschungsfall aufdeckte</strong></p>
+<br>
 
 <div style="float:right;width:40%;margin:0px 20px 20px 0px;">
     <img src="img/Das_Maerchen_vom_Froschkoenig_Stuck-1891.jpg" alt="Das Märchen vom Froschkönig von Franz von Stuck" style="width:100%;"/>
-    <p style="text-align:left;font-size:0.8em">Das Märchen vom Froschkönig<br>Franz von Stuck, 1891, Deutsches Museum, Public domain, via Wikimedia Commons, Public Domain</p>
+    <p style="text-align:left;font-size:0.8em">Das Märchen vom Froschkönig. Franz von Stuck, 1891, Deutsches Museum, Public Domain, via Wikimedia Commons.</p>
 </div>
 
-Wie wichtig detaillierte Objektfotografien als Nachweis sein können, zeigt das Gemälde *Das Märchen vom Froschkönig* von Franz von Stuck. Das Original wurde durch eine Fälschung ausgetauscht und 2017 versteigert. Erst der Vergleich mit vorhandenen Fotografien machte feine, aber eindeutige Unterschiede sichtbar – sowohl in Details des Gemäldes als auch auf der Rückseite.
+Wie wichtig detaillierte Objektfotografien als Nachweis sein können, zeigt das Gemälde *Das Märchen vom Froschkönig* von Franz von Stuck. Das Original wurde durch eine Fälschung ausgetauscht und 2017 versteigert.
+
+Erst der Vergleich mit vorhandenen Fotografien machte feine, aber eindeutige Unterschiede sichtbar – sowohl in Details des Gemäldes als auch auf der Rückseite.
 
 <div style="clear:both;"></div>
 
