@@ -383,6 +383,44 @@ Dazu gehören:
 
 Bei Objekten aus sensiblen Kontexten kann es notwendig sein, Herkunftsgesellschaften oder Nachfahren einzubeziehen und den Umgang mit den Digitalisaten gemeinsam abzustimmen.
 
+<br>
+<br>
+
+### Digitalisierungsphase
+
+Die Digitalisierungsphase umfasst die praktische Vorbereitung und Erfassung der Objekte.
+
+Typische Arbeitsschritte:
+
+- Objekte vorbereiten
+- notwendige konservatorische Maßnahmen durchführen
+- Objekte sicher transportieren
+- Digitalisate erstellen
+- Metadaten erfassen
+- Dateien kontrollieren
+- gegebenenfalls Digitalisate nachbearbeiten
+
+Auch für Transport, Verpackung und Einrichtung des Arbeitsplatzes muss ausreichend Zeit eingeplant werden.
+
+<br>
+<br>
+
+### Nachbereitung
+
+Nach der Digitalisierung werden die Ergebnisse geprüft und für die weitere Verwendung vorbereitet.
+
+Dazu gehören:
+
+- Qualitätskontrolle
+- gegebenenfalls Nachbearbeitung
+- Zuordnung der Metdadaten zu den Sammlungsobjekten
+- Ergänzung oder Korrektur der Metadaten
+- Ablage und Sicherung der Dateien
+- Vorbereitung für Publikation oder Archivierung
+- Dokumentation abschließen
+- Projektevaluation
+
+
 ## 4. Arten von Objektrepdoduktionen
 
 
