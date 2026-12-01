@@ -171,6 +171,9 @@ Digitale Repräsentationen unterstützen zahlreiche Aufgaben der Objektverwaltun
 
 <br>
 <br><br>
+
+---
+
 <br>
 <br>
 <p style="font-size:1.2em;"><strong>Ein Gemälde, zwei Versionen: Wie eine Fotografie einen Kunstfälschungsfall aufdeckte</strong></p>
@@ -212,6 +215,26 @@ Digitalisate können nicht nur betrachtet, sondern auch mit digitalen Methoden w
 
 <div style="text-align:center;">
     <img src="img/Nutzung_Forschung.jpg" alt="Nutzung digitaler Repräsentationen für Forschung und digitale Methoden" style="width:65%;"/>
+</div>
+
+<br>
+<br>
+
+---
+
+<br>
+<br>
+
+<p style="font-size:1.2em;"><strong>Unsichtbare Spuren sichtbar machen: 3D-Mikro-CT in der archäologischen Forschung</strong></p>
+
+3D-Mikro-Computertomographie ermöglicht es, feinste Spuren auf und innerhalb von Sammlungsobjekten dreidimensional zu erfassen. An einer Terrakotta-Skulptur wurden damit Fingerabdrücke und Werkzeugspuren sowohl auf der sichtbaren Oberfläche als auch an den Innenwänden untersucht. Durch die quantitative Charakterisierung dieser Abdrücke lassen sich ihre Formen und Merkmale systematisch analysieren und vergleichen. So können digitale Repräsentationen neue Einblicke in Herstellungsprozesse und die handwerkliche Bearbeitung eines Objekts ermöglichen.
+<br>
+<br>
+
+<div style="text-align:center;">
+    <img src="img/sciadv.adg6073-f2.jpg" alt="3D-Mikro-CT-Aufnahmen der archäologischen Skulptur" style="width:65%;"/>
+    <p style="text-align:center;font-size:0.8em">3D-Mikro-CT-Aufnahmen und digitale Visualisierungen von Finger- und Werkzeugspuren an einer Terrakotta-Skulptur. Dzemila Sero et al.,Artist profiling using micro-CT scanning of a Rijksmuseum terracotta sculpture. Sci. Adv.9, eadg6073 (2023). DOI:10.1126/sciadv.adg6073, Fig. 1, CC BY 4.0
+    </p>
 </div>
 
 
