@@ -524,7 +524,7 @@ Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flac
 
 <div style="text-align:center;">
     <img src="img/Scanner-Lichtweg-Diagramm_chatgpt.png" alt="Flachbettscanner zur Digitalisierung flacher Vorlagen" style="width:65%;"/>
-    <p style="text-align:center;font-size:0.8em">Mit Hilfe von KI erstellt</p>
+    <p style="text-align:center;font-size:0.8em">Komponenten eines Flachbettscanners. Mit Hilfe von KI erstellt</p>
 </div>
 
 <br>
@@ -540,7 +540,7 @@ Bei der digitalen Fotografie wird das vom Objekt reflektierte Licht durch ein Ob
 
 Die Kamera zeichnet die Lichtinformationen auf und erzeugt daraus eine digitale Bilddatei.
 
-Für eine Objektfotografie können eingesetzt werden:
+Für eine Objektfotografie reicht ein einfaches Setup aus:
 
 - Digitalkamera
 - Stativ
