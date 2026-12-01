@@ -268,6 +268,121 @@ Bei der Planung sollte berücksichtigt werden...
 | Rechtliche & ethische Aspekte | | |
 | Absprachen mit Stakeholder & Personal | | |
 
+
+<small><em>Quelle (leicht verändert): Markert, M., Hiltscher, A., & Pelz, D. (2025). digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. https://github.com/digiKulTh/Lehr-Lern-Materialien/tree/main , Handreichung Projektmanagement. CC BY 4.0.</em></small>
+
+
+### Planungsphase
+
+In der Planungsphase werden die Ziele, Anforderungen und Rahmenbedingungen des Projekts festgelegt.
+<br>
+<br>
+
+🟠 **Objektauswahl**
+
+Zunächst muss entschieden werden, welche Objekte digitalisiert werden sollen.
+
+Mögliche Selektionskriterien sind:
+
+- Erhaltungszustand
+- wissenschaftliche oder historische Bedeutung
+- besondere Einzigartigkeit
+- Bedarf an einer Zustandsdokumentation
+- projektbezogene Förderbedingungen
+- vorhandene oder fehlende digitale Repräsentationen
+
+Die Auswahl sollte nachvollziehbar dokumentiert werden.
+<br>
+<br>
+
+🟠 **Prüfung des Objektzustands**
+
+Vor der Digitalisierung muss geprüft werden, ob die Objekte sicher bewegt und bearbeitet werden können.
+
+Dabei sind unter anderem folgende Fragen relevant:
+
+- Ist das Objekt stabil genug für den Transport?
+- Gibt es besondere Anforderungen an Licht oder Klima?
+- Ist das Objekt empfindlich oder beschädigt?
+- Bestehen Gefahren durch Schimmel oder Schadstoffe?
+- Sind konservatorische oder restauratorische Maßnahmen erforderlich?
+
+> **Merke**
+>
+> Die Sicherheit des physischen Objekts hat Vorrang vor der Digitalisierung. Bei empfindlichen oder gefährlichen Objekten müssen geeignete Fachpersonen einbezogen werden.
+<br>
+<br>
+
+
+🟠 **Prüfung der Datenlage**
+
+Auch die digitale Dokumentation muss vorab geprüft werden.
+
+- Existiert bereits ein Datensatz zum Objekt?
+- Ist eine eindeutige Inventarnummer vorhanden?
+- Sind die vorhandenen Metadaten vollständig?
+- Müssen Objekte vor oder während der Digitalisierung inventarisiert werden?
+
+Eine eindeutige Zuordnung zwischen Objekt und Digitalisat ist entscheidend.
+
+<br>
+<br>
+
+🟠 **Nutzungsszenarien festlegen**
+
+Das geplante Nutzungsszenario beeinflusst die Auswahl des Digitalisierungsverfahrens.
+Für welche Anwendungsfälle werden die digitalen Repräsentationen angefertig? Bei Digitalisaten für Verwaltungszwecke sind keine hohen Anforderungen an die Qualität nötig. Für spezielle Forschungskontexte oder für Vermittlungsprojekte dagegen schon. 
+
+Je nachdem wie die Repräsentation genutzt werden soll, schließt sich die Entscheidung an, welche Verfahren zum Einsatz kommen. Möchte ich die Repräsentation für ein Virtual Reality Projekt nutzen, brauche ich ein 3D-Digitalisat; Möchte ich Schäden dokumentieren, brauche ich vielleicht viele Detailfotos. Soll mein Digitalisat im Web über einen IIIF-Viewer aufrufbar sein, brauche ich idealerweise ein Digitalisat mit einer sehr hohen Auflösung.
+<br>
+<br>
+
+🟠 **Verfahren und technische Ausstattung**
+
+Zu klären ist:
+
+- Welche Digitalisierungsmethode ist geeignet?
+- Welche Geräte und Software werden benötigt?
+- Ist eigene Technik vorhanden?
+- Muss externe Unterstützung beauftragt werden?
+- Welche technischen Kenntnisse sind erforderlich?
+
+<br>
+<br>
+
+🟠 **Ressourcen und Budget**
+
+Digitalisierungsprojekte benötigen Zeit, Personal und geeignete Räumlichkeiten.
+
+Zu berücksichtigen sind:
+
+- Personal für Vorbereitung und Digitalisierung
+- Schulungen
+- Geräte und Software
+- Transport und Lagerung
+- Nachbearbeitung der Digitalisate
+- Reinigung, Konservierung oder Restaurierung
+- mögliche Lizenz- und Dienstleistungskosten
+
+Bei hochauflösenden Bildern, 3D-Modellen oder CT-Daten sollte ausreichend Speicherplatz für Masterdateien und Sicherungskopien eingeplant werden.
+
+<br>
+<br>
+
+🟠 **Rechtliche und ethische Aspekte**
+
+Bereits bei der Planung sollten Rechte und mögliche Nutzungseinschränkungen geprüft werden.
+
+Dazu gehören:
+
+- Urheberrechte
+- Persönlichkeitsrechte
+- Datenschutz
+- Rechte an den Digitalisaten
+- sensible oder kulturell geschützte Inhalte
+
+Bei Objekten aus sensiblen Kontexten kann es notwendig sein, Herkunftsgesellschaften oder Nachfahren einzubeziehen und den Umgang mit den Digitalisaten gemeinsam abzustimmen.
+
 ## 4. Arten von Objektrepdoduktionen
 
 
