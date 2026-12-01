@@ -516,9 +516,13 @@ Typische Geräte sind Flachbettscanner.
 - Karten
 - Negative und Dias mit geeigneter Durchlichteinheit
 
-Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flach aufliegen.
+Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flach aufliegen. Empfindliche oder dreidimensionale Objekte sind für diese Methode nicht geeignet.
 
-Empfindliche oder dreidimensionale Objekte sind für diese Methode nicht geeignet.
+<div style="text-align:center;">
+    <img src="img/Scanner-Lichtweg-Diagramm_chatgpt.png" alt="Flachbettscanner zur Digitalisierung flacher Vorlagen" style="width:65%;"/>
+    <p style="text-align:center;font-size:0.8em">Hauptkomponenten eines Flachbettscanners. Via Wikimedia Commons, Original: Jean-no Vector: Pluke, Free Art License https://artlibre.org/licence/lal/en/ </p>
+</div>
+
 
 ---
 
