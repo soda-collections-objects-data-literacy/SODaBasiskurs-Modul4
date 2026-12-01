@@ -490,14 +490,16 @@ In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten vo
 >
 > Das Kapitel vermittelt daher einen ersten Überblick und soll Ihnen helfen, unterschiedliche Verfahren einzuordnen und für konkrete Digitalisierungsvorhaben geeignete Ansätze zu erkennen.
 
-### 2D
+### Zweidiemensionale Digitalisierung
 
 Für zweidimensionale Vorlagen werden hauptsächlich zwei Verfahren verwendet:
 
 - Scannen
 - digitale Fotografie
+<br>
+<br>
 
-🟠 **Scannen*
+🟠 **Scannen**
 
 Beim Scannen wird eine Vorlage mit lichtempfindlichen Sensoren Zeile für Zeile abgetastet.
 
@@ -517,14 +519,20 @@ Typische Geräte sind Flachbettscanner.
 - Negative und Dias mit geeigneter Durchlichteinheit
 
 Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flach aufliegen. Empfindliche oder dreidimensionale Objekte sind für diese Methode nicht geeignet.
+<br>
+<br>
 
 <div style="text-align:center;">
     <img src="img/Scanner-Lichtweg-Diagramm_chatgpt.png" alt="Flachbettscanner zur Digitalisierung flacher Vorlagen" style="width:65%;"/>
-    <p style="text-align:center;font-size:0.8em">Hauptkomponenten eines Flachbettscanners. Via Wikimedia Commons, Original: Jean-no Vector: Pluke, Free Art License https://artlibre.org/licence/lal/en/ </p>
+    <p style="text-align:center;font-size:0.8em">Mit Hilfe von KI erstellt</p>
 </div>
 
+<br>
+<br>
 
 ---
+
+<br>
 
 🟠 Digitale Fotografie
 
@@ -550,9 +558,12 @@ Fotografie eignet sich besonders für:
 - kleine Objekte mit Makroobjektiv
 - Objekte für photogrammetrische 3D-Aufnahmen
 
+<br>
+<br>
+
 **Kamera und Auflösung**
 
-Für viele Digitalisierungsprojekte ist eine Kamera mit mindestens 24 Megapixeln eine gute Ausgangsbasis.
+Für viele Digitalisierungsprojekte ist eine Kamera mit einem 24 Megapixel-Sensor eine gute Ausgangsbasis.
 
 Höhere Auflösungen können sinnvoll sein, wenn:
 
