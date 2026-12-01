@@ -185,7 +185,15 @@ Wie wichtig detaillierte Objektfotografien als Nachweis sein können, zeigt das 
 
 Erst der Vergleich mit vorhandenen Fotografien machte feine, aber eindeutige Unterschiede sichtbar – sowohl in Details des Gemäldes als auch auf der Rückseite.
 
+Mehr zum Fall im Blog des Deutschen Museums: https://blog.deutsches-museum.de/2024/07/05/das-maerchen-vom-froschkoenig 
+
+
 <div style="clear:both;"></div>
+
+### Sichtbarkeit und Vermittlung
+
+Durch die Veröffentlichung von Sammlungsdaten und Digitalisaten auf Websites und Kulturportalen wie der Deutschen Digitalen Bibliothek werden Objekte für Fachcommunity und Öffentlichkeit auffindbar. Digitale Repräsentationen ermöglichen zudem neue Vermittlungsformate, etwa Online-Ausstellungen, explorative Sammlungskataloge oder interaktive Angebote. 3D-Modelle eröffnen darüber hinaus Möglichkeiten für Virtual- und Augmented-Reality-Anwendungen.
+
 
 ## 4. Arten von Objektrepdoduktionen
 
