@@ -193,6 +193,26 @@ Mehr zum Fall im Blog des Deutschen Museums: https://blog.deutsches-museum.de/20
 ### Sichtbarkeit und Vermittlung
 
 Durch die Veröffentlichung von Sammlungsdaten und Digitalisaten auf Websites und Kulturportalen wie der Deutschen Digitalen Bibliothek werden Objekte für Fachcommunity und Öffentlichkeit auffindbar. Digitale Repräsentationen ermöglichen zudem neue Vermittlungsformate, etwa Online-Ausstellungen, explorative Sammlungskataloge oder interaktive Angebote. 3D-Modelle eröffnen darüber hinaus Möglichkeiten für Virtual- und Augmented-Reality-Anwendungen.
+<br>
+<br>
+<br>
+<br>
+
+<div style="text-align:center;">
+    <img src="img/Nutzung-Sichtbarkeit-vermittlung.jpg" alt="Nutzung digitaler Repräsentationen für Sichtbarkeit und Vermittlung" style="width:65%;"/>
+</div>
+
+### Forschung & digitale Methoden
+
+Digitalisate können nicht nur betrachtet, sondern auch mit digitalen Methoden wissenschaftlich ausgewertet werden. Verfahren des Machine Learnings und der Computer Vision ermöglichen beispielsweise Bildklassifikationen, quantitative Bildanalysen oder die automatisierte Suche nach ähnlichen Motiven. 3D-Modelle bieten zusätzliche Möglichkeiten für Formanalysen, virtuelle Untersuchungen und wissenschaftliche Rekonstruktionen.
+<br>
+<br>
+<br>
+<br>
+
+<div style="text-align:center;">
+    <img src="img/Nutzung_Forschung.jpg" alt="Nutzung digitaler Repräsentationen für Forschung und digitale Methoden" style="width:65%;"/>
+</div>
 
 
 ## 4. Arten von Objektrepdoduktionen
