@@ -476,16 +476,97 @@ Die Wahl des geeigneten Verfahrens hängt von verschiedenen Faktoren ab: Welche 
 
 In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten von Objektreproduktionen und die dafür eingesetzten Digitalisierungsmethoden**. Dabei werden grundlegende Funktionsweisen, Einsatzmöglichkeiten und Besonderheiten der verschiedenen Verfahren vorgestellt.
 
+| **2D: Fotografie/Scan** | **3D** | **AV-Medien** | **Text** |
+|:---|:---|:---|:---|
+| Flachbettscanner | Photogrammetrie | Audio-Digitalisierung | OCR |
+| Fotografie | Structured-Light-Scanning | Video-Digitalisierung | HTR |
+| Röntgenbilder | Reflectance Transformation Imaging (RTI) | | |
+| | Computertomographie (CT) | | |
+| | LiDAR / Laser Scanner | | |
+
 > 🟠 **Hinweis**
 >
 > Die einzelnen Digitalisierungsmethoden sind komplex und könnten jeweils in einem eigenen Workshop oder einer eigenen Lerneinheit ausführlich behandelt werden. Dies würde jedoch den Rahmen dieses Basiskurses sprengen.
 >
 > Das Kapitel vermittelt daher einen ersten Überblick und soll Ihnen helfen, unterschiedliche Verfahren einzuordnen und für konkrete Digitalisierungsvorhaben geeignete Ansätze zu erkennen.
 
-### 4.1 2D
-### 4.2 3D
-### 4.3 AV-Medien
-### 4.4 Text
+### 2D
+
+Für zweidimensionale Vorlagen werden hauptsächlich zwei Verfahren verwendet:
+
+- Scannen
+- digitale Fotografie
+
+🟠 **Scannen*
+
+Beim Scannen wird eine Vorlage mit lichtempfindlichen Sensoren Zeile für Zeile abgetastet.
+
+Die Sensoren erfassen das reflektierte oder durchgelassene Licht und wandeln es in digitale Bildinformationen um.
+
+Typische Geräte sind Flachbettscanner.
+
+**Geeignet für:**
+
+- Fotografien
+- Grafiken
+- Briefe
+- Archivdokumente
+- Postkarten
+- Zeitungen
+- Karten
+- Negative und Dias mit geeigneter Durchlichteinheit
+
+Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flach aufliegen.
+
+Empfindliche oder dreidimensionale Objekte sind für diese Methode nicht geeignet.
+
+---
+
+🟠 Digitale Fotografie
+
+Bei der digitalen Fotografie wird das vom Objekt reflektierte Licht durch ein Objektiv auf einen Bildsensor übertragen.
+
+Die Kamera zeichnet die Lichtinformationen auf und erzeugt daraus eine digitale Bilddatei.
+
+Für eine Objektfotografie können eingesetzt werden:
+
+- Digitalkamera
+- Stativ
+- Beleuchtung, beispielsweise Softboxen
+- neutraler Hintergrund
+- Maßstab
+- Farbkarte
+
+Fotografie eignet sich besonders für:
+
+- dreidimensionale Objekte
+- Gemälde
+- größere Objekte
+- Bücher
+- kleine Objekte mit Makroobjektiv
+- Objekte für photogrammetrische 3D-Aufnahmen
+
+**Kamera und Auflösung**
+
+Für viele Digitalisierungsprojekte ist eine Kamera mit mindestens 24 Megapixeln eine gute Ausgangsbasis.
+
+Höhere Auflösungen können sinnvoll sein, wenn:
+
+- sehr große Objekte detailreich erfasst werden sollen
+- kleine Objekte stark vergrößert betrachtet werden
+- feine Strukturen dokumentiert werden müssen
+- hochauflösende Digitalisate für IIIF bereitgestellt werden sollen
+
+Die notwendige Auflösung hängt jedoch immer vom Objekt und vom Nutzungsszenario ab.
+
+> **Merke**
+>
+> Eine hohe Megapixelzahl allein garantiert keine gute Bildqualität. Auch Beleuchtung, Objektiv, Fokus, Farbmanagement und die korrekte Aufnahme sind entscheidend.
+
+
+### 3D
+### AV-Medien
+### Text
 
 ## 5. Management digitaler Assets
 ## Technische Eigenschaften digitaler Reproduktionen
