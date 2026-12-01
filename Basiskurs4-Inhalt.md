@@ -490,7 +490,7 @@ In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten vo
 >
 > Das Kapitel vermittelt daher einen ersten Überblick und soll Ihnen helfen, unterschiedliche Verfahren einzuordnen und für konkrete Digitalisierungsvorhaben geeignete Ansätze zu erkennen.
 
-### Zweidiemensionale Digitalisierung
+### Zweidimensionale Digitalisierung
 
 Für zweidimensionale Vorlagen werden hauptsächlich zwei Verfahren verwendet:
 
