@@ -534,7 +534,7 @@ Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flac
 
 <br>
 
-🟠 Digitale Fotografie
+🟠 **Digitale Fotografie**
 
 Bei der digitalen Fotografie wird das vom Objekt reflektierte Licht durch ein Objektiv auf einen Bildsensor übertragen.
 
