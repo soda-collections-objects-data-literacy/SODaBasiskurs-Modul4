@@ -421,6 +421,52 @@ Dazu gehören:
 - Projektevaluation
 
 
+### Aufgabe: Planung eines Digitalisierungsprojekts
+
+Ein Digitalisierungsprojekt umfasst verschiedene Arbeitsschritte, die sich den Phasen **Planung**, **Digitalisierung** und **Nachbereitung** zuordnen lassen.
+
+Ordnen Sie den einzelnen Arbeitsschritten die passende Maßnahme zu. Wählen Sie jeweils die richtige Antwort aus.
+
+**I. Planung**
+
+**Objektselektion und -anzahl** — Welche Maßnahme ist sinnvoll? [[Objekte nach Zufall auswählen, unabhängig von ihrem Zustand | (Objekte anhand nachvollziehbarer Kriterien auswählen und die Auswahl dokumentieren) | Nur Objekte auswählen, die bereits digital vorliegen]]
+
+**Objektzustand** — Welche Maßnahme ist sinnvoll?  [[Alle Objekte unabhängig vom Zustand transportieren | Beschädigte Objekte grundsätzlich ausschließen | (Prüfen, ob Objekte sicher bewegt und digitalisiert werden können)]]
+
+**Nutzungsszenarien** — Welche Maßnahme ist sinnvoll? [[Für alle Objekte dieselbe Auflösung und dasselbe Verfahren verwenden | (Anwendungsfälle und Qualitätsanforderungen festlegen) | Digitalisate ausschließlich für die interne Verwaltung planen]]
+
+**Digitalisierungsverfahren** — Welche Maßnahme ist sinnvoll? [[Das Verfahren ausschließlich nach der verfügbaren Hardware auswählen | Für alle Objekte ein 3D-Verfahren einsetzen | (Geeignete Verfahren, Geräte und Software anhand der Objekte und Nutzungsszenarien auswählen)]]
+
+**Ressourcen und Budget** — Welche Maßnahme ist sinnvoll? [[Nur die Kosten für die Aufnahme berücksichtigen | (Personal, Zeit, Raum, Technik, Transport, Nachbearbeitung und Speicherbedarf einplanen) | Ressourcen erst nach Projektabschluss kalkulieren]]
+
+**Rechtliche und ethische Aspekte** — Welche Maßnahme ist sinnvoll? [[Rechte erst nach der Veröffentlichung prüfen | Alle Digitalisate automatisch als gemeinfrei behandeln | (Urheberrechte, Datenschutz, Nutzungsrechte und sensible Inhalte bereits bei der Planung berücksichtigen)]]
+
+**Absprachen mit Stakeholdern und Personal** — Welche Maßnahme ist sinnvoll? [[(Zuständigkeiten, Anforderungen und Erwartungen mit den Beteiligten abstimmen) | Entscheidungen ausschließlich durch die technische Abteilung treffen | Absprachen erst nach der Digitalisierung durchführen]]
+
+**II. Digitalisierung**
+
+**Vorbereitung der Objekte** — Welche Maßnahme ist sinnvoll? [[Alle Objekte vor der Aufnahme reinigen | Objekte grundsätzlich auseinanderbauen | (Objekte entsprechend ihrem Zustand und den Anforderungen des Verfahrens vorbereiten)]]
+
+**Anfertigung von Digitalisaten** — Welche Maßnahme ist sinnvoll? [[(Objekte mit dem geplanten Verfahren und entsprechend den festgelegten Qualitätsanforderungen digitalisieren) | Ausschließlich die schnellste verfügbare Methode verwenden | Digitalisate ohne Bezug zum Nutzungsszenario erstellen]]
+
+**Digitalisat-Metadaten** — Welche Maßnahme ist sinnvoll? [[Metadaten erst bei der Veröffentlichung ergänzen | (Digitalisate mit den zugehörigen Objektdaten verknüpfen und erforderliche Metadaten erfassen) | Dateien nur über ihren Dateinamen identifizieren]]
+
+**Ggf. Nachbearbeitung** — Welche Maßnahme ist sinnvoll? [[Alle Digitalisate möglichst stark bearbeiten | Originaldateien nach der Bearbeitung löschen | (Erforderliche Bearbeitungsschritte durchführen und nachvollziehbar dokumentieren)]]
+
+**Ggf. Inventarisierung** — Welche Maßnahme ist sinnvoll? [[(Fehlende Inventardaten ergänzen und eine eindeutige Zuordnung zum Objekt sicherstellen) | Inventarnummern nur für Digitalisate vergeben | Auf eine Inventarisierung verzichten, wenn ein Objekt fotografiert wurde]]
+
+**III. Nachbereitung**
+
+**Qualitätsmanagement** — Welche Maßnahme ist sinnvoll? [[Qualität nur anhand der Dateigröße beurteilen | (Digitalisate auf Vollständigkeit und Einhaltung der Qualitätsanforderungen prüfen) | Qualitätskontrollen ausschließlich vor der Digitalisierung durchführen]]
+
+**Dokumentation** — Welche Maßnahme ist sinnvoll? [[Nur die Anzahl der erstellten Dateien festhalten | (Projektablauf, Verfahren, technische Parameter und relevante Entscheidungen dokumentieren) | Dokumentation nach Projektabschluss verwerfen]]
+
+**Publikation** — Welche Maßnahme ist sinnvoll? [[Alle Digitalisate ohne Prüfung sofort veröffentlichen | Digitalisate ausschließlich lokal speichern | (Geeignete Publikationsformate und Zugangsbedingungen klären und vorbereiten)]]
+
+**Langfristige Datenhaltung** — Welche Maßnahme ist sinnvoll? [[Digitalisate nur auf einem Arbeitsplatz speichern | (Geeignete Speicherung, Sicherung und langfristige Verfügbarkeit planen) | Nach der Veröffentlichung alle Masterdateien löschen]]
+
+**Evaluation** — Welche Maßnahme ist sinnvoll? [[(Prüfen, ob die Projektziele erreicht wurden, und Erfahrungen für zukünftige Projekte festhalten) | Ausschließlich die Anzahl der Digitalisate zählen | Evaluation bereits vor der Auswahl der Objekte abschließen]]
+
 ## 4. Arten von Objektrepdoduktionen
 
 
