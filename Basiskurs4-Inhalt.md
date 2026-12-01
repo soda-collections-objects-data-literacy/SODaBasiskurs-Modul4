@@ -168,7 +168,7 @@ Digitale Repräsentationen unterstützen zahlreiche Aufgaben der Objektverwaltun
 
 
 <div style="float:right;width:40%;margin:0px 20px 20px 0px;">
-    <img src="img/Das_Maerchen_vom_Froschkönig_Stuck-1891.jpg" alt="Das Märchen vom Froschkönig von Franz von Stuck" style="width:100%;"/>
+    <img src="img/Das_Maerchen_vom_Froschkoenig_Stuck-1891.jpg" alt="Das Märchen vom Froschkönig von Franz von Stuck" style="width:100%;"/>
     <p style="text-align:left;font-size:0.8em">Das Märchen vom Froschkönig<br>Franz von Stuck, 1891, Deutsches Museum, Public domain, via Wikimedia Commons, Public Domain</p>
 </div>
 
