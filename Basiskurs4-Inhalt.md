@@ -997,6 +997,8 @@ Beispiele für geeignete Software:
 
 Die digitalisierten Audiodaten werden in einem geeigneten Dateiformat gespeichert, beispielsweise als WAV oder FLAC. Damit liegt eine digitale Repräsentation der ursprünglichen Tonaufnahme vor, die weiterverarbeitet, archiviert oder veröffentlicht werden kann.
 
+<br>
+
 > **Merke**
 >
 > Bei der Digitalisierung sollte die Aufnahmequalität möglichst hoch gewählt und das Originalsignal unverändert gesichert werden. Bearbeitungen wie Rauschreduzierung oder das Entfernen von Knackgeräuschen sollten möglichst an einer Arbeitskopie erfolgen.
