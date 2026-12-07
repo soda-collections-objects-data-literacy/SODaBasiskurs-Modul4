@@ -1015,13 +1015,19 @@ Die digitalisierten Audiodaten werden in einem geeigneten Dateiformat gespeicher
 
 Bei der Digitalisierung analoger Filmrollen werden die Bildinformationen des Films mithilfe eines Filmabtasters erfasst. Eine vorhandene Tonspur wird in der Regel separat ausgelesen und digitalisiert. Anschließend werden Bild und Ton zusammengeführt und in einem geeigneten Videoformat gespeichert.
 
+<br>
+
 **1. Bilddigitalisierung**
 
 Die Filmrolle wird mit einem Filmabtaster (Filmscanner) abgespielt. Dabei werden die einzelnen Filmbilder optisch erfasst und digital aufgenommen. Je nach Gerät und Verfahren erfolgt die Abtastung beispielsweise Bild für Bild oder kontinuierlich.
 
+<br>
+
 **2. Digitalisierung der Tonspur**
 
 Enthält der Film eine Tonspur, wird diese mit einem geeigneten Abspielgerät separat ausgelesen und digital aufgenommen. Anschließend werden Bild und Ton synchronisiert und zusammengeführt.
+
+<br>
 
 **3. Verarbeitung und Speicherung**
 
@@ -1029,7 +1035,9 @@ Die digitalisierten Bild- und Toninformationen werden zu einer Videodatei zusamm
 
 Abschließend erfolgt der Export in ein geeignetes **Containerformat**, beispielsweise MP4 oder Matroska (MKV). Ein Containerformat kann Video- und Audiospuren sowie weitere Informationen in einer gemeinsamen Datei zusammenfassen.
 
-> 🟠 **Merke**
+<br>
+
+> **Merke**
 >
 > Bei der Digitalisierung von Filmrollen sollte möglichst ein hochwertiges digitales Master erstellt und gesichert werden. Komprimierte Fassungen können daraus für die Veröffentlichung oder Nutzung abgeleitet werden.
 
