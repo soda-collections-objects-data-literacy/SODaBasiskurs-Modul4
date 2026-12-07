@@ -679,6 +679,9 @@ Besonders schwierig sind beispielsweise:
 - transparente Oberflächen
 - stark reflektierende Materialien
 - einfarbige oder strukturlose Oberflächen
+<br>
+
+Für einen vertiefenden Einblick und praktischen Zugang zur Photogrammetrie, sei hier der SODa-Selbstlernkurs "[Grundlagen der 3D-Digitalisierung](https://liascript.github.io/course/?https://raw.githubusercontent.com/soda-collections-objects-data-literacy/3D-Basiskurs/main/Basic3D.md#1)" empfohlen.
 
 #### Structured-Light-Scanning
 
@@ -779,7 +782,7 @@ CT eignet sich beispielsweise für:
 - Materialanalysen
 - die Untersuchung von Herstellungs- und Bearbeitungsspuren
 
-### Welche 3D-Methode ist geeignet?
+#### Welche 3D-Methode ist geeignet?
 
 Die Auswahl hängt unter anderem ab von:
 
@@ -790,7 +793,7 @@ Die Auswahl hängt unter anderem ab von:
 - Kosten und Zeitaufwand
 - vorhandener technischer Ausstattung
 
-Es gibt keine 3D-Methode, die für alle Objekte gleichermaßen geeignet ist.
+Es gibt keine 3D-Methode, die für alle Objekte gleichermaßen geeignet ist. Dieser Überblick dient daher als Orientierung.
 
 <br><br>
 
@@ -815,7 +818,7 @@ Es gibt keine 3D-Methode, die für alle Objekte gleichermaßen geeignet ist.
 
 
 
-### Nachbearbeitung von 3D-Modellen
+#### Nachbearbeitung von 3D-Modellen
 
 Nach der Aufnahme müssen 3D-Modelle häufig nachbearbeitet werden.
 
