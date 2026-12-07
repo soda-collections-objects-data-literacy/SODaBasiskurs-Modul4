@@ -858,6 +858,142 @@ Für die Nachbearbeitung von 3D-Digitalisaten kommen unter anderem MeshLab und B
 > MeshLab und Blender sind kostenfrei nutzbare Open-Source-Programme. Während MeshLab besonders auf die Analyse und Optimierung von 3D-Netzen ausgerichtet ist, bietet Blender ein breiteres Funktionsspektrum für die Modellierung, Gestaltung und Visualisierung dreidimensionaler Objekte.
 
 ### AV-Medien
+
+Audiovisuelle Medien bewahren Ton- und Bildinformationen auf unterschiedlichen analogen und digitalen Datenträgern. Dazu gehören beispielsweise Magnetton- und Videobänder, Filmrollen, Kassetten sowie optische Datenträger wie CDs und DVDs. Viele dieser Medien enthalten einzigartige historische Aufnahmen, Interviews, Filmsequenzen oder Tondokumente und stellen damit wichtige Quellen für Forschung, Vermittlung und Dokumentation dar.
+
+
+Diese Tabelle gibt einen Überblick über analoge und digitale Audio-, Film- und Magnetbandformate, die in Sammlungen vorkommen können und bei der Digitalisierung jeweils unterschiedliche technische Anforderungen an Wiedergabe und Übertragung stellen.
+
+<br>
+
+<style>
+.orange-table th {
+  background-color: #FFA933 !important;
+  color: #222222 !important;
+}
+</style>
+
+<table class="orange-table">
+
+| **Auswahl Audio** | **Beispiele** |
+|:---|:---|
+| **Analog** | Schellackplatten, Vinylschallplatten, Musikkassetten (MC) |
+| **Digital** | Digital Audio Tape (DAT), MiniDisk, Audio-CD |
+
+</table>
+
+<table class="orange-table">
+
+| **Auswahl Film** | **Beispiele** |
+|:---|:---|
+| **Analog** | 35-mm-Film, 16-mm-Film, 8-mm-Film |
+| **Digital** | Bei neueren Verfahren (ab den 1990er-Jahren) sind die Audioinformationen zusätzlich zum Analogton teilweise digital auf dem Filmmaterial enthalten. Beispiele sind Dolby Digital als Mikromatrixcode zwischen den Perforationslöchern oder Sony Dynamic Digital Sound auf den Außenrändern des Filmstreifens. |
+
+</table>
+
+<table class="orange-table">
+
+| **Auswahl Magnetbandformate zur Videoaufzeichnung** | **Beispiele** |
+|:---|:---|
+| **Analog** | Quadruplex, 1 Zoll C, U-matic, VCR-System, Betamax, VHS, Video 2000, Betacam SP, VHS-C, Video 8, Super Beta, S-VHS, Hi8 |
+| **Digital** | D-1, D-2, Digital Betacam, DV, MiniDV, D-VHS, Digital8 (DV auf Hi8-Bändern), HDCAM, M2 |
+
+</table>
+<small><em>Quelle: Dresen, C., Klindt, M. (2022), Eine kleine Handreichung zur Digitalisierung von Audio- und Videomaterial. digiS, Forschungs- und Kompetenzzentrum Digitalisierung Berlin (Hrsg.). S. 17. CC BY 4.0. URN: urn:nbn:de:0297-zib-86526</em></small>
+
+<br>
+<br><br>
+
+Die Digitalisierung dieser Medien ist jedoch mit besonderen Herausforderungen verbunden. Anders als bei vielen anderen Sammlungsobjekten können audiovisuelle Datenträger durch Alterung und unsachgemäße Lagerung nicht nur äußerlich beschädigt werden – auch die darauf gespeicherten Informationen können unwiederbringlich verloren gehen. Hinzu kommt, dass für die Wiedergabe häufig spezielle Geräte benötigt werden, die zunehmend schwerer verfügbar sind.
+
+<br>
+
+**Typische Alterungs- und Schadenserscheinungen**
+
+Je nach Trägermaterial und Speichermedium können unterschiedliche Schäden auftreten:
+
+- **Magnetton- und Videobänder:** Entmagnetisierung, Ablösung oder Verklebung von Bandschichten
+- **Filmrollen:** Schrumpfung, Brüchigkeit oder chemische Zersetzung des Filmmaterials
+- **Kassetten:** Schäden am Bandmaterial oder an mechanischen Bestandteilen
+- **Optische Datenträger:** Kratzer, Korrosion oder Materialalterung, die das Auslesen erschweren oder verhindern können
+
+<br>
+
+> 🟠 **Merke**
+>
+> Bei audiovisuellen Medien geht es häufig nicht nur darum, ein Objekt digital abzubilden, sondern darum, die darauf gespeicherten Bild- und Toninformationen rechtzeitig zu sichern. Die Digitalisierung erfordert daher geeignete Abspieltechnik, fachgerechte Handhabung und Kenntnisse über die Besonderheiten der jeweiligen Medien. Bei empfindlichen, beschädigten oder seltenen Datenträgern sollte ein spezialisierter Dienstleister hinzugezogen werden.
+
+#### Digitalisierung von AV-Medien
+
+Bei der Digitalisierung analoger Audio- und Videomedien werden kontinuierliche Signale in digitale Daten umgewandelt. Dieser Vorgang erfolgt in mehreren aufeinander aufbauenden Schritten: Zunächst wird das analoge Signal erfasst und abgetastet. Anschließend werden die Messwerte quantisiert und schließlich in ein digitales Format kodiert.
+
+Die drei Schritte lassen sich folgendermaßen unterscheiden:
+
+<div style="display: flex; gap: 1rem; align-items: stretch;">
+
+<div style="flex: 1; background-color: #D1F3E5; padding: 1rem; border-radius: 8px;">
+
+**1. Diskretisierung**
+
+Das Medium wird auf einem geeigneten Abspielgerät wiedergegeben. Das kontinuierliche analoge Signal wird in regelmäßigen zeitlichen Abständen abgetastet. Dabei entstehen einzelne Messwerte.
+
+</div>
+
+<div style="flex: 1; background-color: #D1F3E5; padding: 1rem; border-radius: 8px;">
+
+**2. Quantisierung**
+
+Die erfassten Messwerte werden mithilfe eines Analog-Digital-Wandlers (ADC) auf festgelegte Zahlenwerte abgebildet. Dadurch erhalten die Messwerte eine digitale Darstellung mit begrenzter Genauigkeit.
+
+</div>
+
+<div style="flex: 1; background-color: #D1F3E5; padding: 1rem; border-radius: 8px;">
+
+**3. Digitalisat**
+
+Die quantisierten Werte werden binär kodiert und in einem für Computer verarbeitbaren digitalen Format gespeichert.
+
+</div>
+
+</div>
+<small><em>Quelle: Dresen, C., Klindt, M. (2022), Eine kleine Handreichung zur Digitalisierung von Audio- und Videomaterial. digiS, Forschungs- und Kompetenzzentrum Digitalisierung Berlin (Hrsg.). S. 17. CC BY 4.0. URN: urn:nbn:de:0297-zib-86526</em></small>
+
+<br>
+<br>
+
+**Beispiel: Digitalisierung einer Schallplatte**
+
+Eine Schallplatte enthält analoge Toninformationen, die bei der Wiedergabe in ein digitales Audiosignal umgewandelt und anschließend als Audiodatei gespeichert werden.
+
+<br>
+
+**1. Wiedergabe und Signalübertragung**
+
+Die Schallplatte wird auf einem Plattenspieler abgespielt. Dafür gibt es zwei Möglichkeiten:
+
+- **USB-Plattenspieler:** Das Gerät verfügt bereits über einen integrierten Analog-Digital-Wandler und kann direkt mit einem Computer verbunden werden.
+- **Herkömmlicher Plattenspieler:** Das analoge Signal wird zunächst über einen Phono-Vorverstärker verstärkt und anschließend über einen Line-in-Eingang an den Computer übertragen.
+
+<br>
+
+**2. Digitale Aufnahme**
+
+Eine Audio-Software zeichnet das übertragene Signal auf. Dabei wird das analoge Tonsignal abgetastet und quantisiert. Die Qualität der Aufnahme wird unter anderem durch Abtastrate und Bittiefe bestimmt.
+
+Beispiele für geeignete Software:
+- [Audacity](https://www.audacityteam.org/) – kostenfreie Open-Source-Software zur Audioaufnahme und -bearbeitung
+- [CapCut](https://www.capcut.com/) – kommerzielle Software zur Audio- und Videobearbeitung
+
+<br>
+
+**3. Erstellung des Digitalisats**
+
+Die digitalisierten Audiodaten werden in einem geeigneten Dateiformat gespeichert, beispielsweise als WAV oder FLAC. Damit liegt eine digitale Repräsentation der ursprünglichen Tonaufnahme vor, die weiterverarbeitet, archiviert oder veröffentlicht werden kann.
+
+> 🟠 **Merke**
+>
+> Bei der Digitalisierung sollte die Aufnahmequalität möglichst hoch gewählt und das Originalsignal unverändert gesichert werden. Bearbeitungen wie Rauschreduzierung oder das Entfernen von Knackgeräuschen sollten möglichst an einer Arbeitskopie erfolgen.
+
 ### Text
 
 ## 5. Management digitaler Assets
