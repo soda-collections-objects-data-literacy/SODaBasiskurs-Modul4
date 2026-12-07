@@ -499,7 +499,7 @@ Für zweidimensionale Vorlagen werden hauptsächlich zwei Verfahren verwendet:
 <br>
 <br>
 
-🟠 **Scannen**
+#### **Scannen**
 
 Beim Scannen wird eine Vorlage mit lichtempfindlichen Sensoren Zeile für Zeile abgetastet.
 
@@ -534,7 +534,7 @@ Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flac
 
 <br>
 
-🟠 **Digitale Fotografie**
+#### **Digitale Fotografie**
 
 Bei der digitalen Fotografie wird das vom Objekt reflektierte Licht durch ein Objektiv auf einen Bildsensor übertragen.
 
@@ -574,7 +574,7 @@ Fotografie eignet sich besonders für:
 
 **Kamera und Auflösung**
 
-Für viele Digitalisierungsprojekte ist eine Kamera mit einem 24 Megapixel-Sensor eine gute Ausgangsbasis.
+Für viele Digitalisierungsprojekte ist eine Kamera mit einem 24 Megapixel-Sensor eine gute Ausgangsbasis (Vollformat oder APS-C).
 
 Höhere Auflösungen können sinnvoll sein, wenn:
 
@@ -588,6 +588,30 @@ Die notwendige Auflösung hängt jedoch immer vom Objekt und vom Nutzungsszenari
 > **Merke**
 >
 > Eine hohe Megapixelzahl allein garantiert keine gute Bildqualität. Auch Beleuchtung, Objektiv, Fokus, Farbmanagement und die korrekte Aufnahme sind entscheidend.
+
+#### Fotografie Software
+
+
+Für die Digitalisierung fotografischer Sammlungsobjekte wird neben geeigneter Kameratechnik auch passende Software benötigt. Sie unterstützt unterschiedliche Arbeitsschritte – von der Steuerung der Kamera während der Aufnahme (Tethering) über die Entwicklung der Bilddateien bis hin zur Nachbearbeitung und Zusammenführung mehrerer Aufnahmen.
+
+Bei der Auswahl der Software sollte nicht nur der Funktionsumfang berücksichtigt werden. Auch das Lizenzmodell spielt eine Rolle: **Für den institutionellen Einsatz können unbefristete Einzelplatzlizenzen eine sinnvolle Alternative zu Abonnementmodellen sein.** Sie ermöglichen es, einen etablierten Workflow langfristig zu nutzen und unabhängig von wechselndem Personal weiterzuführen. Vor dem Kauf sollten allerdings die konkreten Lizenzbedingungen und die Möglichkeiten zur institutionellen Weiternutzung geprüft werden.
+
+**Software für die fotografische Digitalisierung**
+
+🟠 **Capture One**
+
+[Capture One](https://www.captureone.com/de) eignet sich insbesondere für die direkte Anbindung einer Digitalkamera an den Computer (Tethering). Die Kamera kann dabei über die Software gesteuert werden. Aufnahmen lassen sich unmittelbar auf dem Bildschirm kontrollieren (Live View), sodass Bildausschnitt, Schärfe und Belichtung bereits während der Digitalisierung überprüft werden können. Darüber hinaus bietet Capture One Funktionen zur digitalen Entwicklung und Verarbeitung der Bilddateien.
+
+🟠 **Affinity Photo**
+
+[Affinity Photo](https://affinity.serif.com/de/photo/) ist eine Bildbearbeitungssoftware, die für die nachträgliche Bearbeitung und Optimierung von Digitalisaten eingesetzt werden kann. Zu den Funktionen gehören unter anderem die Arbeit mit Ebenen und die Zusammenführung mehrerer Aufnahmen (Photostacking). Letzteres kann beispielsweise genutzt werden, um Bilder mit unterschiedlichen Schärfeebenen zu einem Bild mit größerer Schärfentiefe zusammenzuführen.
+
+**Open-Source-Alternative**
+
+🟠 **GIMP**
+
+[GIMP](https://www.gimp.org/downloads/) ist eine kostenfreie Open-Source-Software zur Bildbearbeitung. Sie bietet zahlreiche Funktionen zur Bearbeitung und Optimierung von Bilddateien und kann damit eine Alternative zu kommerziellen Bildbearbeitungsprogrammen darstellen. Da der Quellcode offen verfügbar ist, kann die Software ohne klassische proprietäre Einzelplatzlizenz genutzt werden.
+
 
 
 ### Dreidimensionale Digitalisierung
