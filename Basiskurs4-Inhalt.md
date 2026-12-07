@@ -499,7 +499,7 @@ Für zweidimensionale Vorlagen werden hauptsächlich zwei Verfahren verwendet:
 <br>
 <br>
 
-#### **Scannen**
+#### Scannen
 
 Beim Scannen wird eine Vorlage mit lichtempfindlichen Sensoren Zeile für Zeile abgetastet.
 
@@ -534,7 +534,7 @@ Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flac
 
 <br>
 
-#### **Digitale Fotografie**
+#### Digitale Fotografie
 
 Bei der digitalen Fotografie wird das vom Objekt reflektierte Licht durch ein Objektiv auf einen Bildsensor übertragen.
 
@@ -595,6 +595,7 @@ Die notwendige Auflösung hängt jedoch immer vom Objekt und vom Nutzungsszenari
 Für die Digitalisierung fotografischer Sammlungsobjekte wird neben geeigneter Kameratechnik auch passende Software benötigt. Sie unterstützt unterschiedliche Arbeitsschritte – von der Steuerung der Kamera während der Aufnahme (Tethering) über die Entwicklung der Bilddateien bis hin zur Nachbearbeitung und Zusammenführung mehrerer Aufnahmen.
 
 Bei der Auswahl der Software sollte nicht nur der Funktionsumfang berücksichtigt werden. Auch das Lizenzmodell spielt eine Rolle: **Für den institutionellen Einsatz können unbefristete Einzelplatzlizenzen eine sinnvolle Alternative zu Abonnementmodellen sein.** Sie ermöglichen es, einen etablierten Workflow langfristig zu nutzen und unabhängig von wechselndem Personal weiterzuführen. Vor dem Kauf sollten allerdings die konkreten Lizenzbedingungen und die Möglichkeiten zur institutionellen Weiternutzung geprüft werden.
+
 <br>
 
 **Software für die fotografische Digitalisierung**
@@ -635,7 +636,7 @@ Wichtige Einstellungen sind:
 - **Fokus:** Der manuelle Fokus ermöglicht eine gezielte Scharfstellung auf das Objekt. Er sollte bei jedem Objekt- oder Perspektivwechsel überprüft werden.
 - **Brennweite:** Sie beeinflusst den Bildausschnitt und die perspektivische Darstellung. Für kleine und mittelgroße Objekte empfiehlt die Handreichung eine Brennweite von mindestens 50 mm.
 
-Zu den Lehr- und Lernmaterialen von digiKulTH: Markert, M., Tripke, J. (2024), digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. Poster Objektfotografie. https://github.com/digiKulTh/Lehr-Lern-Materialien 
+Für weitere Details zu Kameraeinstellungen empfehlen wir die Lehr- und Lernmaterialen von digiKulTH: Markert, M., Tripke, J. (2024), digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. Poster Objektfotografie. https://github.com/digiKulTh/Lehr-Lern-Materialien 
 
 <br>
 
@@ -643,11 +644,130 @@ Zu den Lehr- und Lernmaterialen von digiKulTH: Markert, M., Tripke, J. (2024), d
 >
 > Ziel der Kameraeinstellungen ist eine möglichst scharfe, rauschfreie und farbgetreue Wiedergabe des Objekts. Die konkreten Einstellungen müssen jedoch an das jeweilige Objekt, die Beleuchtung und das Aufnahmeverfahren angepasst werden.
 
-### Dreidimensionale Digitalisierung
+### 3D-Digitalisierung
 
-3D-Digitalisate bilden die räumliche Form eines Objekts digital ab.
 
-Sie ermöglichen es, Objekte aus verschiedenen Perspektiven zu betrachten und ihre Geometrie zu untersuchen.
+3D-Digitalisate bilden die räumliche Form und Geometrie eines Sammlungsobjekts digital ab. Im Gegensatz zu zweidimensionalen Fotografien ermöglichen sie es, Objekte aus unterschiedlichen Perspektiven zu betrachten, räumliche Eigenschaften zu untersuchen und digitale Modelle für verschiedene Anwendungen zu nutzen – beispielsweise für Forschung, Vermittlung oder virtuelle Ausstellungen.
+
+Für die Erstellung solcher digitalen Repräsentationen kommen unterschiedliche Verfahren zum Einsatz. Diese unterscheiden sich unter anderem in ihrer Funktionsweise, der erreichbaren Detailgenauigkeit und den technischen Anforderungen.
+
+Im Folgenden werden die wichtigsten Verfahren der 3D-Digitalisierung vorgestellt.
+
+#### Photogrammetrie
+
+<div style="float:right;width:38%;margin:0px 0px 20px 20px;">
+    <img src="img/photogrammetry.png" alt="Schematische Darstellung der Photogrammetrie mit Aufnahmen eines Objekts aus verschiedenen Blickwinkeln" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Schematische Darstellung der Photogrammetrie: Ein Objekt wird aus verschiedenen Blickwinkeln fotografiert. Julian Cremerius, CC BY 4.0.</p>
+</div>
+
+Bei der Photogrammetrie wird aus vielen Fotografien eines Objekts ein 3D-Modell berechnet.
+
+Die Fotos werden aus unterschiedlichen Blickwinkeln aufgenommen. Eine Software erkennt gemeinsame Bildmerkmale und berechnet daraus die räumliche Struktur.
+
+**Benötigte Ausstattung:**
+
+- Digitalkamera
+- Stativ
+- geeignete Beleuchtung
+- gegebenenfalls Drehteller
+- Software zur Berechnung des Modells
+
+Photogrammetrie eignet sich für viele unterschiedliche Objekte, ist aber abhängig von der Oberflächenbeschaffenheit.
+
+Besonders schwierig sind beispielsweise:
+
+- transparente Oberflächen
+- stark reflektierende Materialien
+- einfarbige oder strukturlose Oberflächen
+
+#### Structured-Light-Scanning
+
+<div style="float:right;width:38%;margin:0px 0px 20px 20px;">
+    <img src="img/structured-light-scanning.png" alt="Schematische Darstellung des Structured-Light-Scannings mit Lichtprojektor und Kameras" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Beim Structured-Light-Scanning erfassen Kameras ein auf das Objekt projiziertes Lichtmuster.</p>
+</div>
+
+Beim Structured-Light-Scanning wird mit einem Projektor strukturiertes Licht auf das zu messende Objekt projiziert und von (mindestens) einer Kamera aufgenommen. Das 3D Modell wird durch Triangulationsverfahren berechnet. Der Vorteil dieser Methode ist, dass die Oberflächengeometrie besonders gut und detailliert erfasst werden kann. 
+
+
+Vorteile:
+
+- hohe Genauigkeit bei der Erfassung der Oberfläche
+- gute Darstellung feiner geometrischer Details
+- geeignet für präzise 3D-Aufnahmen
+
+<br><br>
+
+<br>
+<br>
+
+<div style="float:center;width:38%;margin:0px 0px 20px 20px;">
+    <img src="img/Streifenlichtscanner-Wikimedia.png" alt="Streifenlichtscanner auf einem Stativ bei der Digitalisierung eines Objekts" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Streifenlichtscanner auf einem Stativ bei der Digitalisierung eines Objekts. Mbrickn, CC BY-SA 4.0, via Wikimedia Commons (Ausschnitt).</p>
+</div>
+
+#### Reflectance Transformation Imaging (RTI)
+
+Bei RTI werden mehrere Fotografien aus einem festen Blickwinkel aufgenommen. Dabei wird die Beleuchtung kontrolliert verändert.
+
+Die resultierende Datei ermöglicht es, die Lichtquelle nachträglich virtuell zu bewegen.
+
+So können Oberflächenstrukturen im wechselnden Streiflicht untersucht werden.
+
+RTI eignet sich besonders für:
+
+- Inschriften
+- feine Oberflächenstrukturen
+- Werkzeugspuren
+- Beschädigungen
+- schwer lesbare Details
+
+> 🟠 **Merke**
+>
+> RTI erzeugt kein vollständiges 3D-Modell. Es ermöglicht die interaktive Untersuchung von Oberflächen unter veränderter Beleuchtung.
+
+#### Computertomographie (CT)
+
+Bei der Computertomographie wird ein Objekt aus verschiedenen Richtungen mit Röntgenstrahlen aufgenommen.
+
+Aus den Messungen werden digitale Schnittbilder berechnet.
+
+Dadurch können auch innere Strukturen sichtbar gemacht werden, ohne das Objekt zu öffnen.
+
+CT eignet sich beispielsweise für:
+
+- die Untersuchung innerer Hohlräume
+- technische Objekte
+- Materialanalysen
+- die Untersuchung von Herstellungs- und Bearbeitungsspuren
+
+### Welche 3D-Methode ist geeignet?
+
+Die Auswahl hängt unter anderem ab von:
+
+- Objektgröße
+- Material und Oberfläche
+- gewünschter Genauigkeit
+- benötigter Darstellung innerer Strukturen
+- Kosten und Zeitaufwand
+- vorhandener technischer Ausstattung
+
+Es gibt keine 3D-Methode, die für alle Objekte gleichermaßen geeignet ist.
+
+### Nachbearbeitung von 3D-Modellen
+
+Nach der Aufnahme müssen 3D-Modelle häufig nachbearbeitet werden.
+
+Mögliche Arbeitsschritte:
+
+- Bereinigung des Modells
+- Entfernen unerwünschter Bereiche
+- Reparatur von Löchern
+- Reduktion der Polygonzahl
+- Texturierung
+- Export in geeignete Formate
+
+Die Nachbearbeitung kann sehr zeitaufwendig sein. Der Umfang hängt vom gewünschten Qualitätsniveau und vom Nutzungsszenario ab.
 
 ### AV-Medien
 ### Text
