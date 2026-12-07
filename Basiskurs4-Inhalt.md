@@ -549,6 +549,17 @@ Für eine Objektfotografie reicht ein einfaches Setup aus:
 - Maßstab
 - Farbkarte
 
+<br>
+
+<div style="text-align:center;">
+    <img src="img/digiKulTh-Materialien_Poster-Aufbau.png" alt="Aufbau eines Fotografie-Setups für die Objektfotografie" style="width:80%;"/>
+    <p style="text-align:center;font-size:0.8em">Aufbau eines Fotografie-Setups für die Objektfotografie. Markert, M., Tripke, J. (2024), digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. Poster Objektfotografie. Ausschnitt (CC BY-NC 4.0). https://github.com/digiKulTh/Lehr-Lern-Materialien/blob/main/Handreichungen/Checkliste%20Objektfotografie.md 
+    </p>
+</div>
+
+<br>
+<br>
+
 Fotografie eignet sich besonders für:
 
 - dreidimensionale Objekte
