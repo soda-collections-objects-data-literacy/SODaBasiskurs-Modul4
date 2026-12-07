@@ -792,6 +792,29 @@ Die Auswahl hängt unter anderem ab von:
 
 Es gibt keine 3D-Methode, die für alle Objekte gleichermaßen geeignet ist.
 
+<br><br>
+
+
+<style>
+.orange-table th {
+  background-color: #FFA933 !important;
+  color: #222222 !important;
+}
+</style>
+
+<table class="orange-table">
+
+| **Verfahren** | **Vorteile** | **Nachteile** | **Geeignet für** |
+|:---|:---|:---|:---|
+| **Photogrammetrie** | - Kostengünstiger Einstieg möglich<br>- Niedrigschwellig<br>- Erfasst RGB-Informationen (Ästhetik und Texturen)<br>- Flexibel einsetzbar | - Hoher Arbeits- und Bearbeitungsaufwand für genaue Daten<br>- Probleme bei geringem Kontrast und Reflexionen | Fast alle Objekte |
+| **Structured-Light-Scanning** | - Präzise Erfassung der Oberflächengeometrie<br>- Oft mobil einsetzbar (z. B. Handscanner) | - Keine oder schlechte Erfassung von Texturen<br>- Umgebungslicht kann die Genauigkeit beeinträchtigen | Kleine bis mittelgroße Objekte |
+| **Reflectance Transformation Imaging (RTI)** | - Gute Erfassung von Materialeigenschaften, Texturen und winzigen Unebenheiten<br>- Kostengünstig und niedrigschwellig | - Erfasst nicht die vollständige 3D-Form | Kleinere Objekte und Inschriften |
+| **Computertomographie (CT)** | - Erfasst das Innere eines Objekts<br>- Objekt bleibt intakt | - Sehr teuer<br>- Sehr große Datensätze | Technische Geräte und anatomische Objekte |
+| **LiDAR / Laser-Scan** | - Hochpräzise Erfassung<br>- Schnelle Erfassung | - Teuer<br>- Keine Texturen<br>- Probleme bei Reflexionen<br>- Große Datenmengen | Größere Architektur und Räume |
+</table>
+
+
+
 ### Nachbearbeitung von 3D-Modellen
 
 Nach der Aufnahme müssen 3D-Modelle häufig nachbearbeitet werden.
