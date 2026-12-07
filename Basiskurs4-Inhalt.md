@@ -1243,6 +1243,41 @@ Ohne ein strukturiertes Management können wichtige Informationen verloren gehen
 
 Diese Aufgaben bilden die Grundlage für die weitere Arbeit mit digitalen Sammlungsressourcen – von der internen Dokumentation über die wissenschaftliche Nutzung bis zur Veröffentlichung.
 
+### Management von 2D-Digitalisaten
+
+
+Bei der Digitalisierung zweidimensionaler Sammlungsobjekte entstehen häufig mehrere Versionen einer digitalen Aufnahme. Diese unterscheiden sich hinsichtlich ihrer Qualität, ihres Bearbeitungsstands und ihres Verwendungszwecks. Um die Dateien nachvollziehbar zu verwalten und ihre langfristige Nutzbarkeit sicherzustellen, empfiehlt sich eine klare Unterscheidung zwischen Masterdigitalisat, Arbeitsmaster, Arbeitskopie und Nutzungskopie.
+
+<br>
+
+**Masterdigitalisat**
+
+Das Masterdigitalisat (MD) ist die möglichst originalgetreue und qualitativ hochwertige digitale Erfassung der analogen Vorlage. Es bildet die Grundlage für alle weiteren Bearbeitungen und Nutzungsvarianten. Die Datei wird in der Regel nicht nachbearbeitet und sollte in einer möglichst hohen Qualität und mit möglichst wenigen Informationsverlusten gespeichert werden. Beispiele sind ein hochauflösender Scan, eine digitale Aufnahme eines Objekts oder ein digitales Reproduktionsbild.
+
+<br>
+
+**Arbeitsmaster (optional)**
+
+Ein Arbeitsmaster (AM) ist eine bereits bearbeitete, aber weiterhin qualitativ hochwertige Version des Masterdigitalisats. Es kann beispielsweise eine Farbkorrektur, eine Restaurierung oder eine andere gezielte Anpassung enthalten. Ein Arbeitsmaster kann insbesondere dann sinnvoll sein, wenn das Masterdigitalisat selbst unverändert erhalten bleiben soll, aber eine optimierte Ausgangsversion für weitere Arbeitsschritte benötigt wird.
+
+<br>
+
+**Arbeitskopie**
+
+Die Arbeitskopie (AK) ist eine für die interne Weiterverarbeitung angepasste Version des Digitalisats. Sie kann beispielsweise beschnitten, farbkorrigiert, retuschiert oder in ihrer Dateigröße reduziert sein. Arbeitskopien dienen dazu, Bearbeitungen vorzunehmen, ohne das Masterdigitalisat zu verändern.
+
+<br>
+
+**Nutzungskopie**
+
+Die Nutzungskopie (NK) wird für einen konkreten Verwendungszweck erstellt. Sie ist häufig verkleinert oder komprimiert und kann beispielsweise für Webseiten, Präsentationen, digitale Ausstellungen oder Vermittlungsangebote optimiert sein. Je nach Anwendungsfall können auch zusätzliche Informationen wie Bildbeschreibungen, Metadaten oder OCR-Ergebnisse eingebunden werden.
+
+<br>
+
+> **Merke**
+>
+> Das Masterdigitalisat sollte als möglichst unveränderte und hochwertige Ausgangsdatei erhalten bleiben. Bearbeitungen und Anpassungen erfolgen in abgeleiteten Dateiversionen. So bleiben die ursprünglichen Bildinformationen nachvollziehbar erhalten und können bei Bedarf erneut für andere Nutzungsszenarien verwendet werden.
+
 
 ## 6. Technische Eigenschaften digitaler Reproduktionen
 ## 7. Metdadaten digitaler Reproduktionen
@@ -1251,7 +1286,6 @@ Diese Aufgaben bilden die Grundlage für die weitere Arbeit mit digitalen Sammlu
 
 
 
-## Literatur und Quellen
 
 ## Verwendete Ressourcen und weiterführende Literatur
 
