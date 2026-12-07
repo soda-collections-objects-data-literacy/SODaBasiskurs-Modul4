@@ -709,7 +709,7 @@ Vorteile:
 
 <div style="float:right;width:48%;margin:0px 0px 20px 20px;">
     <img src="img/RTI-Schema_JC.png" alt="Schema einer RTI-Aufnahme. Julian Cremerius, CC BY 4.0." style="width:100%;"/>
-    <p style="text-align:center;font-size:0.8em">Ablauf von RTI: mehrere Aufnahmen bei veränderter Beleuchtung werden modelliert und virtuell neu beleuchtet.</p>
+    <p style="text-align:center;font-size:0.8em">Ablauf von RTI: mehrere Aufnahmen bei veränderter Beleuchtung aus einer Perspektive. Julian Cremerius, CC BY 4.0.</p>
 </div>
 
 Bei RTI werden mehrere Fotografien aus einem festen Blickwinkel aufgenommen. Dabei wird die Beleuchtung kontrolliert verändert.
@@ -726,11 +726,40 @@ RTI eignet sich besonders für:
 - Beschädigungen
 - schwer lesbare Details
 
+<br><br>
+
 > 🟠 **Merke**
 >
 > RTI erzeugt kein vollständiges 3D-Modell. Es ermöglicht die interaktive Untersuchung von Oberflächen unter veränderter Beleuchtung.
 
+<br><br>
+
+<p style="font-size:1.2em;"><strong>Beispiele für RTI-Verfahren</strong></p>
+
+**Dome-Capture-System**
+
+<div style="float:right;width:40%;margin:0px 0px 20px 20px;">
+    <img src="img/Dome-caprure-RTI.png" alt="Dome-Capture-System mit kuppelförmigem Aufbau zur Erstellung von RTI-Aufnahmen" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Dome-Capture-System zur Erstellung von RTI-Aufnahmen. Earl, G., Basford, Ph., & Bischoff, A., et al. (2011). Reflectance Transformation Imaging Systems for Ancient Documentary Artefacts. DOI: 10.14236/ewic/EVA2011.27, CC BY 4.0.
+    </p>
+</div>
+
+Ein Dome-Capture-System ist ein spezieller Aufbau zur Erstellung von RTI-Aufnahmen. Dabei wird das zu untersuchende Objekt im Zentrum einer kuppelförmigen Konstruktion platziert. An der Innenseite der Kuppel befinden sich zahlreiche, fest positionierte Lichtquellen, die nacheinander aus unterschiedlichen Richtungen eingeschaltet werden. Eine Kamera nimmt das Objekt aus einer festen Position auf, während die Beleuchtung schrittweise verändert wird.
+
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+
+<div style="float:left;width:55%;margin:0px 20px 20px 0px;">
+    <img src="img/RTI-Beispielobjekte.png" alt="RTI-Beispiele: Details einer römischen Münze, einer Olmekischen Figurine, einer hellenistischen Stele und einer Buchbindung" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Mit RTI sichtbar gemachte Oberflächendetails an Münze, Figurine, Stele und Buchbindung.</p>
+</div>
+
+Aus den Einzelaufnahmen wird eine interaktive RTI-Datei berechnet. In dieser lässt sich die virtuelle Beleuchtung nachträglich verändern, sodass selbst feinste Oberflächenstrukturen wie Ritzungen, Gravuren, Werkzeugspuren oder Abnutzungen an Schilfästen durch eine nicht mehr vorhandene Bindung sichtbar werden.
+
 #### Computertomographie (CT)
+
 
 Bei der Computertomographie wird ein Objekt aus verschiedenen Richtungen mit Röntgenstrahlen aufgenommen.
 
