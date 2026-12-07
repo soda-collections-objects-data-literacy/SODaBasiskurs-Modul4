@@ -1111,6 +1111,8 @@ Bei historischen Handschriften oder besonderen Schriftbildern kann es sinnvoll s
 
 Diese Werkzeuge bieten teilweise integrierte Möglichkeiten zur Annotation von Dokumenten und zum Nachtraining von Modellen. Dafür sind je nach Lösung technische Grundkenntnisse erforderlich.
 
+<br>
+
 **Repositories und Frameworks**
 
 Für die Entwicklung eigener Erkennungsworkflows stehen verschiedene Open-Source-Frameworks und Repositories zur Verfügung:
@@ -1120,9 +1122,13 @@ Für die Entwicklung eigener Erkennungsworkflows stehen verschiedene Open-Source
 
 Diese Ansätze bieten viel Flexibilität, setzen in der Regel aber Programmierkenntnisse voraus.
 
+<br>
+
 **Lokale Large Language Models**
 
 Frameworks wie **Ollama** oder **vLLM** ermöglichen den lokalen Betrieb von Large Language Models (LLMs) und Vision-Language Models (VLMs), beispielsweise der Modellfamilie **Qwen**. Dadurch können Dokumente auch in einer eigenen technischen Umgebung verarbeitet werden.
+
+<br>
 
 **SODa-Angebote**
 
