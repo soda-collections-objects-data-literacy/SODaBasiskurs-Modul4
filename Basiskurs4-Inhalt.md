@@ -760,6 +760,11 @@ Aus den Einzelaufnahmen wird eine interaktive RTI-Datei berechnet. In dieser lä
 
 #### Computertomographie (CT)
 
+<div style="float:right;width:40%;margin:0px 0px 20px 20px;">
+    <img src="img/CT_Webcam.gif" alt="Animation zur Computertomographie" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">CT einer Webcam. SecretDisc, CC BY-SA 3.0, via Wikimedia Commons
+    .</p>
+</div>
 
 Bei der Computertomographie wird ein Objekt aus verschiedenen Richtungen mit Röntgenstrahlen aufgenommen.
 
