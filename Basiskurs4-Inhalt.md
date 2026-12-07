@@ -963,6 +963,13 @@ Die quantisierten Werte werden binär kodiert und in einem für Computer verarbe
 
 **Beispiel: Digitalisierung einer Schallplatte**
 
+
+<div style="float:right;width:38%;margin:0px 0px 20px 20px;">
+    <img src="img/Schellackplatte_Gruss_an_Kiel.png" alt="Schellackplatte mit dem Titel „Gruß an Kiel“ auf dem Telefunken-Label" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Schellackplatte „Gruß an Kiel“ KarleHorn, CC BY 3.0, via Wikimedia Commons.
+    .</p>
+</div>
+
 Eine Schallplatte enthält analoge Toninformationen, die bei der Wiedergabe in ein digitales Audiosignal umgewandelt und anschließend als Audiodatei gespeichert werden.
 
 <br>
