@@ -1041,7 +1041,60 @@ Abschließend erfolgt der Export in ein geeignetes **Containerformat**, beispiel
 >
 > Bei der Digitalisierung von Filmrollen sollte möglichst ein hochwertiges digitales Master erstellt und gesichert werden. Komprimierte Fassungen können daraus für die Veröffentlichung oder Nutzung abgeleitet werden.
 
-### Text
+### Textdigitalisierung: Automatische Texterkennung
+
+
+Die Digitalisierung von Texten geht über das bloße Fotografieren oder Scannen von Dokumenten hinaus. Mithilfe automatisierter Texterkennung können Schriftinformationen aus digitalen Bildern extrahiert und in strukturierte, maschinenlesbare Texte umgewandelt werden. Dies ermöglicht es, digitalisierte Dokumente durchsuchbar zu machen, große Textbestände auszuwerten und die enthaltenen Informationen mit digitalen Methoden weiterzuverarbeiten.
+
+Die automatische Texterkennung (Automatic Text Recognition, ATR) kann beispielsweise bei der Digitalisierung historischer Inventarlisten eingesetzt werden. Sie eignet sich aber auch für textbasierte Sammlungsobjekte wie Postkarten, Briefe oder handschriftliche Notizen. Die erkannten Texte können anschließend beispielsweise mit Methoden des Natural Language Processing (NLP) analysiert werden.
+
+**OCR und HTR: Gedruckte und handschriftliche Texte erkennen**
+
+Grundsätzlich wird zwischen zwei Anwendungsbereichen unterschieden:
+
+🟠 **Optical Character Recognition (OCR)**
+
+OCR bezeichnet die automatisierte Erkennung maschinengeschriebener Texte innerhalb von Bildern. Klassische OCR-Verfahren analysierten einzelne Zeichen anhand visueller Merkmale. Heute kommen überwiegend Deep-Learning-basierte Verfahren zum Einsatz, die ganze Textzeilen verarbeiten und erkennen.
+
+🟠 **Handwritten Text Recognition (HTR)**
+
+HTR bezeichnet die automatisierte Erkennung handschriftlicher Texte und deren Umwandlung in elektronisch weiterverarbeitbaren Text. Die Erkennung ist aufgrund der großen Variabilität individueller Handschriften besonders anspruchsvoll. Häufig müssen die eingesetzten Modelle mit eigenen Beispieldaten nachtrainiert werden, um eine ausreichende Erkennungsgenauigkeit zu erreichen.
+
+**Technische Entwicklung: Von der Zeichenerkennung zu Bild-Sprachmodellen**
+
+Moderne Verfahren nutzen zunehmend neuronale Netze und Deep Learning. Während ältere Ansätze einzelne Zeichen erkannten, können aktuelle Modelle ganze Textzeilen verarbeiten. Dabei werden häufig mehrere Verarbeitungsschritte kombiniert: Zunächst werden das Dokumentlayout und die Textbereiche erkannt, anschließend die einzelnen Zeilen lokalisiert und schließlich die Texte ausgelesen.
+
+Neuere Ansätze basieren auf Large Language Models (LLMs) und Vision-Language Models (VLMs). Sie können ein gesamtes Dokument analysieren und Layout- und Texterkennung in einem Schritt durchführen. Durch gezielte Eingabeaufforderungen (Prompting) lassen sich darüber hinaus strukturierte Informationen direkt aus den Dokumenten extrahieren.
+
+**Qualität der Texterkennung**
+
+Die erreichbare Erkennungsgenauigkeit hängt unter anderem von der Vorlage, der Schriftart, dem Erhaltungszustand und dem verwendeten Modell ab. Bei maschinengeschriebenen Texten können vortrainierte Modelle häufig bereits gute Ergebnisse liefern. Bei historischen Handschriften ist dagegen meist ein Nachtraining mit geeigneten Beispieldaten erforderlich.
+
+Unabhängig vom Verfahren sollten die Ergebnisse überprüft und gegebenenfalls korrigiert werden. Für das Training und die Bewertung von Erkennungsmodellen können manuell transkribierte Beispieltexte (Ground Truth) verwendet werden.
+
+**Werkzeuge und Einstiegsmöglichkeiten**
+
+Für die Auswahl geeigneter Software und Verfahren gibt es verschiedene Möglichkeiten:
+
+🟠 **OCR4all**
+
+[OCR4all](https://www.ocr4all.org) ist eine Open-Source-Software zur automatisierten Texterkennung historischer Drucke und Dokumente. Sie unterstützt verschiedene Schritte der Texterkennung und bietet Möglichkeiten zur Korrektur und Nachbearbeitung.
+
+🟠 **PERO OCR**
+
+[PERO OCR](https://pero-ocr.fit.vutbr.cz/index) ist ein Werkzeug zur Texterkennung, das sich insbesondere für historische Dokumente und Handschriften eignet. Es kann über eine Online-Demo ausprobiert werden.
+
+🟠 **ScribbleSense**
+
+[ScribbleSense](https://scribblesense.cz) ist ein weiteres Werkzeug zur automatisierten Erkennung handschriftlicher Texte, das insbesondere für historische Handschriften interessant ist.
+
+🟠 **Transkribus**
+
+[Transkribus](https://www.transkribus.org) ist eine kommerzielle Plattform zur automatisierten Erkennung und Transkription historischer Drucke und Handschriften. Es stehen auch kostenlose Nutzungsmöglichkeiten mit begrenzten monatlichen Kontingenten zur Verfügung.
+
+> **Merke**
+>
+> Automatisierte Texterkennung eröffnet neue Möglichkeiten, große Mengen historischer Dokumente zu erschließen und auszuwerten. Die Auswahl des geeigneten Verfahrens hängt von der Art der Vorlage und den Anforderungen des Digitalisierungsprojekts ab. Insbesondere bei historischen Handschriften sind häufig eigene Trainingsdaten, eine Qualitätskontrolle und manuelle Korrekturen notwendig.
 
 ## 5. Management digitaler Assets
 ## Technische Eigenschaften digitaler Reproduktionen
