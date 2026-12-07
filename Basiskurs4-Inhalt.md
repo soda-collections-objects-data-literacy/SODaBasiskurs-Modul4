@@ -679,9 +679,11 @@ Besonders schwierig sind beispielsweise:
 - transparente Oberflächen
 - stark reflektierende Materialien
 - einfarbige oder strukturlose Oberflächen
+
 <br>
 
-Für einen vertiefenden Einblick und praktischen Zugang zur Photogrammetrie, sei hier der SODa-Selbstlernkurs "[Grundlagen der 3D-Digitalisierung](https://liascript.github.io/course/?https://raw.githubusercontent.com/soda-collections-objects-data-literacy/3D-Basiskurs/main/Basic3D.md#1)" empfohlen.
+> [!NOTE] TIPP
+>Für einen vertiefenden Einblick und praktischen Zugang zur Photogrammetrie und Nachbearbeitung, sei hier der SODa-Selbstlernkurs "[Grundlagen der 3D-Digitalisierung](https://liascript.github.io/course/?https://raw.githubusercontent.com/soda-collections-objects-data-literacy/3D-Basiskurs/main/Basic3D.md#1)" empfohlen.
 
 #### Structured-Light-Scanning
 
@@ -833,7 +835,7 @@ Mögliche Arbeitsschritte:
 
 Die Nachbearbeitung kann sehr zeitaufwendig sein. Der Umfang hängt vom gewünschten Qualitätsniveau und vom Nutzungsszenario ab.
 
-<br><br>
+<br>
 
 Für die Nachbearbeitung von 3D-Digitalisaten kommen unter anderem MeshLab und Blender zum Einsatz. Beide Programme sind Open-Source-Software und können kostenfrei genutzt werden. Sie unterscheiden sich jedoch in ihren Schwerpunkten:
 
