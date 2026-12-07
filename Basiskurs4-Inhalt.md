@@ -484,7 +484,7 @@ In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten vo
 | | Computertomographie (CT) | | |
 | | LiDAR / Laser Scanner | | |
 
-> 🟠 **Hinweis**
+> **Hinweis**
 >
 > Die einzelnen Digitalisierungsmethoden sind komplex und könnten jeweils in einem eigenen Workshop oder einer eigenen Lerneinheit ausführlich behandelt werden. Dies würde jedoch den Rahmen dieses Basiskurses sprengen.
 >
@@ -640,7 +640,7 @@ Für weitere Details zu Kameraeinstellungen empfehlen wir die Lehr- und Lernmate
 
 <br>
 
-> 🟠 **Merke**
+> **Merke**
 >
 > Ziel der Kameraeinstellungen ist eine möglichst scharfe, rauschfreie und farbgetreue Wiedergabe des Objekts. Die konkreten Einstellungen müssen jedoch an das jeweilige Objekt, die Beleuchtung und das Aufnahmeverfahren angepasst werden.
 
@@ -733,7 +733,7 @@ RTI eignet sich besonders für:
 
 <br><br>
 
-> 🟠 **Merke**
+> **Merke**
 >
 > RTI erzeugt kein vollständiges 3D-Modell. Es ermöglicht die interaktive Untersuchung von Oberflächen unter veränderter Beleuchtung.
 
@@ -853,7 +853,7 @@ Für die Nachbearbeitung von 3D-Digitalisaten kommen unter anderem MeshLab und B
 
 <br>
 
-> 🟠 **Merke**
+> **Merke**
 >
 > MeshLab und Blender sind kostenfrei nutzbare Open-Source-Programme. Während MeshLab besonders auf die Analyse und Optimierung von 3D-Netzen ausgerichtet ist, bietet Blender ein breiteres Funktionsspektrum für die Modellierung, Gestaltung und Visualisierung dreidimensionaler Objekte.
 
@@ -919,7 +919,7 @@ Je nach Trägermaterial und Speichermedium können unterschiedliche Schäden auf
 
 <br>
 
-> 🟠 **Merke**
+> **Merke**
 >
 > Bei audiovisuellen Medien geht es häufig nicht nur darum, ein Objekt digital abzubilden, sondern darum, die darauf gespeicherten Bild- und Toninformationen rechtzeitig zu sichern. Die Digitalisierung erfordert daher geeignete Abspieltechnik, fachgerechte Handhabung und Kenntnisse über die Besonderheiten der jeweiligen Medien. Bei empfindlichen, beschädigten oder seltenen Datenträgern sollte ein spezialisierter Dienstleister hinzugezogen werden.
 
@@ -961,13 +961,15 @@ Die quantisierten Werte werden binär kodiert und in einem für Computer verarbe
 <br>
 <br>
 
+#### Digitalisierung von Audio-Medien
+
 **Beispiel: Digitalisierung einer Schallplatte**
 
 
 <div style="float:right;width:38%;margin:0px 0px 20px 20px;">
     <img src="img/Schellackplatte_Gruss_an_Kiel.png" alt="Schellackplatte mit dem Titel „Gruß an Kiel“ auf dem Telefunken-Label" style="width:100%;"/>
-    <p style="text-align:center;font-size:0.8em">Schellackplatte „Gruß an Kiel“ KarleHorn, CC BY 3.0, via Wikimedia Commons.
-    .</p>
+    <p style="text-align:center;font-size:0.8em">Schellackplatte „Gruß an Kiel“. KarleHorn, CC BY 3.0, via Wikimedia Commons.
+    </p>
 </div>
 
 Eine Schallplatte enthält analoge Toninformationen, die bei der Wiedergabe in ein digitales Audiosignal umgewandelt und anschließend als Audiodatei gespeichert werden.
@@ -997,9 +999,39 @@ Beispiele für geeignete Software:
 
 Die digitalisierten Audiodaten werden in einem geeigneten Dateiformat gespeichert, beispielsweise als WAV oder FLAC. Damit liegt eine digitale Repräsentation der ursprünglichen Tonaufnahme vor, die weiterverarbeitet, archiviert oder veröffentlicht werden kann.
 
-> 🟠 **Merke**
+> **Merke**
 >
 > Bei der Digitalisierung sollte die Aufnahmequalität möglichst hoch gewählt und das Originalsignal unverändert gesichert werden. Bearbeitungen wie Rauschreduzierung oder das Entfernen von Knackgeräuschen sollten möglichst an einer Arbeitskopie erfolgen.
+
+#### Digitalisierung von Video-Medien
+
+**Beispiel: Digitalisierung von Filmrollen**
+
+<div style="float:right;width:38%;margin:0px 0px 20px 20px;">
+    <img src="img/35mm_movie_negative.jpg" alt="35-mm-Filmstreifen auf einer Filmspule" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">35-mm-Filmstreifen auf einer Filmspule. Runner1616, CC BY-SA 3.0, via Wikimedia Commons.
+    </p>
+</div>
+
+Bei der Digitalisierung analoger Filmrollen werden die Bildinformationen des Films mithilfe eines Filmabtasters erfasst. Eine vorhandene Tonspur wird in der Regel separat ausgelesen und digitalisiert. Anschließend werden Bild und Ton zusammengeführt und in einem geeigneten Videoformat gespeichert.
+
+**1. Bilddigitalisierung**
+
+Die Filmrolle wird mit einem Filmabtaster (Filmscanner) abgespielt. Dabei werden die einzelnen Filmbilder optisch erfasst und digital aufgenommen. Je nach Gerät und Verfahren erfolgt die Abtastung beispielsweise Bild für Bild oder kontinuierlich.
+
+**2. Digitalisierung der Tonspur**
+
+Enthält der Film eine Tonspur, wird diese mit einem geeigneten Abspielgerät separat ausgelesen und digital aufgenommen. Anschließend werden Bild und Ton synchronisiert und zusammengeführt.
+
+**3. Verarbeitung und Speicherung**
+
+Die digitalisierten Bild- und Toninformationen werden zu einer Videodatei zusammengeführt. Bei Bedarf kann eine Kompression vorgenommen werden, um die Datenmenge zu reduzieren. Dabei sollte zwischen Speicherbedarf und gewünschter Bild- und Tonqualität abgewogen werden.
+
+Abschließend erfolgt der Export in ein geeignetes **Containerformat**, beispielsweise MP4 oder Matroska (MKV). Ein Containerformat kann Video- und Audiospuren sowie weitere Informationen in einer gemeinsamen Datei zusammenfassen.
+
+> 🟠 **Merke**
+>
+> Bei der Digitalisierung von Filmrollen sollte möglichst ein hochwertiges digitales Master erstellt und gesichert werden. Komprimierte Fassungen können daraus für die Veröffentlichung oder Nutzung abgeleitet werden.
 
 ### Text
 
