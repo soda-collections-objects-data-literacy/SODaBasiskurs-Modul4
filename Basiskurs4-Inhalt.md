@@ -595,16 +595,22 @@ Die notwendige Auflösung hängt jedoch immer vom Objekt und vom Nutzungsszenari
 Für die Digitalisierung fotografischer Sammlungsobjekte wird neben geeigneter Kameratechnik auch passende Software benötigt. Sie unterstützt unterschiedliche Arbeitsschritte – von der Steuerung der Kamera während der Aufnahme (Tethering) über die Entwicklung der Bilddateien bis hin zur Nachbearbeitung und Zusammenführung mehrerer Aufnahmen.
 
 Bei der Auswahl der Software sollte nicht nur der Funktionsumfang berücksichtigt werden. Auch das Lizenzmodell spielt eine Rolle: **Für den institutionellen Einsatz können unbefristete Einzelplatzlizenzen eine sinnvolle Alternative zu Abonnementmodellen sein.** Sie ermöglichen es, einen etablierten Workflow langfristig zu nutzen und unabhängig von wechselndem Personal weiterzuführen. Vor dem Kauf sollten allerdings die konkreten Lizenzbedingungen und die Möglichkeiten zur institutionellen Weiternutzung geprüft werden.
+<br>
 
 **Software für die fotografische Digitalisierung**
+<br>
 
 🟠 **Capture One**
 
 [Capture One](https://www.captureone.com/de) eignet sich insbesondere für die direkte Anbindung einer Digitalkamera an den Computer (Tethering). Die Kamera kann dabei über die Software gesteuert werden. Aufnahmen lassen sich unmittelbar auf dem Bildschirm kontrollieren (Live View), sodass Bildausschnitt, Schärfe und Belichtung bereits während der Digitalisierung überprüft werden können. Darüber hinaus bietet Capture One Funktionen zur digitalen Entwicklung und Verarbeitung der Bilddateien.
 
+<br>
+
 🟠 **Affinity Photo**
 
 [Affinity Photo](https://affinity.serif.com/de/photo/) ist eine Bildbearbeitungssoftware, die für die nachträgliche Bearbeitung und Optimierung von Digitalisaten eingesetzt werden kann. Zu den Funktionen gehören unter anderem die Arbeit mit Ebenen und die Zusammenführung mehrerer Aufnahmen (Photostacking). Letzteres kann beispielsweise genutzt werden, um Bilder mit unterschiedlichen Schärfeebenen zu einem Bild mit größerer Schärfentiefe zusammenzuführen.
+
+<br> 
 
 **Open-Source-Alternative**
 
@@ -612,7 +618,30 @@ Bei der Auswahl der Software sollte nicht nur der Funktionsumfang berücksichtig
 
 [GIMP](https://www.gimp.org/downloads/) ist eine kostenfreie Open-Source-Software zur Bildbearbeitung. Sie bietet zahlreiche Funktionen zur Bearbeitung und Optimierung von Bilddateien und kann damit eine Alternative zu kommerziellen Bildbearbeitungsprogrammen darstellen. Da der Quellcode offen verfügbar ist, kann die Software ohne klassische proprietäre Einzelplatzlizenz genutzt werden.
 
+#### Kameraeinstellungen
 
+**Kameraeinstellungen für die Objektfotografie**
+
+Für eine möglichst detailgetreue und reproduzierbare Aufnahme sollten die Kameraeinstellungen bewusst gewählt und nicht vollständig der Automatik überlassen werden. Die Handreichung von digiKulTh empfiehlt deshalb, im **manuellen Modus** zu fotografieren.
+
+<br>
+
+Wichtige Einstellungen sind:
+
+- **Blende:** Sie beeinflusst die Schärfentiefe. Eine kleinere Blendenöffnung (höhere Blendenzahl) sorgt dafür, dass größere Bereiche des Objekts scharf abgebildet werden. Als Richtwert wird in der Handreichung f/8 bis f/16 genannt.
+- **ISO-Wert:** Ein niedriger ISO-Wert reduziert das Bildrauschen. Bei ausreichender Beleuchtung wird ISO 100 empfohlen.
+- **Belichtungszeit:** Sie bestimmt, wie lange Licht auf den Sensor fällt. Bei Blitzaufnahmen muss die Blitzsynchronzeit der Kamera berücksichtigt werden, um eine gleichmäßige Belichtung zu gewährleisten.
+- **Weißabgleich:** Er sorgt für eine möglichst naturgetreue Farbwiedergabe. Eine Farbkarte kann dabei helfen, die Farben korrekt einzustellen.
+- **Fokus:** Der manuelle Fokus ermöglicht eine gezielte Scharfstellung auf das Objekt. Er sollte bei jedem Objekt- oder Perspektivwechsel überprüft werden.
+- **Brennweite:** Sie beeinflusst den Bildausschnitt und die perspektivische Darstellung. Für kleine und mittelgroße Objekte empfiehlt die Handreichung eine Brennweite von mindestens 50 mm.
+
+Zu den Lehr- und Lernmaterialen von digiKulTH: Markert, M., Tripke, J. (2024), digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. Poster Objektfotografie. https://github.com/digiKulTh/Lehr-Lern-Materialien 
+
+<br>
+
+> 🟠 **Merke**
+>
+> Ziel der Kameraeinstellungen ist eine möglichst scharfe, rauschfreie und farbgetreue Wiedergabe des Objekts. Die konkreten Einstellungen müssen jedoch an das jeweilige Objekt, die Beleuchtung und das Aufnahmeverfahren angepasst werden.
 
 ### Dreidimensionale Digitalisierung
 
