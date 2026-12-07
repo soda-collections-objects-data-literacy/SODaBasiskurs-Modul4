@@ -1287,8 +1287,22 @@ Die Nutzungskopie (NK) wird für einen konkreten Verwendungszweck erstellt. Sie 
 >
 > Das Masterdigitalisat sollte als möglichst unveränderte und hochwertige Ausgangsdatei erhalten bleiben. Bearbeitungen und Anpassungen erfolgen in abgeleiteten Dateiversionen. So bleiben die ursprünglichen Bildinformationen nachvollziehbar erhalten und können bei Bedarf erneut für andere Nutzungsszenarien verwendet werden.
 
+### Management von 3D-Digitalisaten
+
+### Management von AV-Dateien
+
+### Rechtemanagement
 
 ## 6. Technische Eigenschaften digitaler Reproduktionen
+
+### Eigenschaften und Formate 2D-Dateien
+
+### Eigenschaften und Fotmate 3D-Dateien
+
+### Eigenschaften und Formate AV-Medien
+
+### Eigenschaften und Formate OCR/HTR
+
 ## 7. Metdadaten digitaler Reproduktionen
 
 
