@@ -1084,9 +1084,54 @@ Unabhängig vom Verfahren sollten die Ergebnisse überprüft und gegebenenfalls 
 
 <br>
 
-**Werkzeuge und Einstiegsmöglichkeiten**
+#### Werkzeuge und Einstiegsmöglichkeiten
 
-Für die Auswahl geeigneter Software und Verfahren gibt es verschiedene Möglichkeiten:
+**Werkzeuge und Ansätze zur automatischen Texterkennung**
+
+Je nach Dokumenttyp, gewünschtem Ergebnis und technischen Voraussetzungen kommen unterschiedliche Werkzeuge und Verfahren infrage.
+
+Die folgende Auswahl bietet einen Überblick über einige Möglichkeiten. Sie erhebt keinen Anspruch auf Vollständigkeit, da sich das Feld der automatischen Texterkennung schnell weiterentwickelt.
+
+**Online-Dienste zum Ausprobieren**
+
+Für einen niedrigschwelligen Einstieg bieten verschiedene Werkzeuge die Möglichkeit, Dokumente direkt im Browser zu testen:
+
+- **Transkribus, PERO und ScribbleSense:** Werkzeuge zur Erkennung gedruckter und handschriftlicher Texte
+- **Landing.ai:** Unterstützung bei der strukturierten Informationsextraktion
+- **Multimodale Sprachmodelle:** beispielsweise ChatGPT, Mistral, DeepSeek OCR
+
+So lässt sich zunächst ausprobieren, wie gut sich die eigenen Dokumente für eine automatische Texterkennung eignen.
+
+**Fine-Tuning und Nachtraining**
+
+Bei historischen Handschriften oder besonderen Schriftbildern kann es sinnvoll sein, vorhandene Erkennungsmodelle mit eigenen Beispieldaten nachzutrainieren (Fine-Tuning). Dadurch lässt sich die Erkennungsqualität für bestimmte Dokumenttypen verbessern.
+
+- **Webbasierte Lösungen:** beispielsweise Transkribus und Mistral OCR
+- **Lokale Umgebungen:** beispielsweise OCR-D und OCR4all
+
+Diese Werkzeuge bieten teilweise integrierte Möglichkeiten zur Annotation von Dokumenten und zum Nachtraining von Modellen. Dafür sind je nach Lösung technische Grundkenntnisse erforderlich.
+
+**Repositories und Frameworks**
+
+Für die Entwicklung eigener Erkennungsworkflows stehen verschiedene Open-Source-Frameworks und Repositories zur Verfügung:
+
+- **Kraken und PaddleOCR:** Werkzeuge zur Entwicklung und Anpassung eigener OCR-Verfahren
+- **Hugging Face:** Plattform mit zahlreichen vortrainierten Modellen und Methoden zur automatischen Texterkennung
+
+Diese Ansätze bieten viel Flexibilität, setzen in der Regel aber Programmierkenntnisse voraus.
+
+**Lokale Large Language Models**
+
+Frameworks wie **Ollama** oder **vLLM** ermöglichen den lokalen Betrieb von Large Language Models (LLMs) und Vision-Language Models (VLMs), beispielsweise der Modellfamilie **Qwen**. Dadurch können Dokumente auch in einer eigenen technischen Umgebung verarbeitet werden.
+
+**SODa-Angebote**
+
+Im SODa-Projekt wird mit **inventory-ocr** ein Werkzeug zur Extraktion strukturierter Daten aus Inventarkarten und Büchern mit festem Layout entwickelt.
+
+Eine hilfreiche Orientierung bei der Auswahl geeigneter OCR-Systeme bietet außerdem der **OCR Recommender des BERD@NFDI-Projekts**. Anhand weniger Fragen werden passende Werkzeuge und Verfahren vorgeschlagen.
+
+
+Links:
 
 🟠 **OCR4all**
 
@@ -1103,6 +1148,9 @@ Für die Auswahl geeigneter Software und Verfahren gibt es verschiedene Möglich
 🟠 **Transkribus**
 
 [Transkribus](https://www.transkribus.org) ist eine kommerzielle Plattform zur automatisierten Erkennung und Transkription historischer Drucke und Handschriften. Es stehen auch kostenlose Nutzungsmöglichkeiten mit begrenzten monatlichen Kontingenten zur Verfügung.
+
+
+
 
 <br>
 
