@@ -1171,7 +1171,7 @@ Vergleich ausgewählter Werkzeuge zur Texterkennung nach Einstieg, Fine-Tuning, 
 
 
 
-#### Qualität der Texterkennung**
+#### Qualität der Texterkennung
 
 Die erreichbare Erkennungsgenauigkeit hängt unter anderem von der Vorlage, der Schriftart, dem Erhaltungszustand und dem verwendeten Modell ab. 
 
@@ -1202,7 +1202,7 @@ Unabhängig vom Verfahren sollten die Ergebnisse überprüft und gegebenenfalls 
 
 <br>
 
-> 🟠 **Merke**
+> **Merke**
 >
 > Eine gute Bildqualität ist eine wichtige Voraussetzung für erfolgreiche OCR – sie garantiert jedoch keine fehlerfreie Texterkennung. Die Ergebnisse sollten daher immer überprüft und gegebenenfalls korrigiert werden.
 
@@ -1217,8 +1217,35 @@ Vertifend auch: Neudecker, C. (2024): *Wie funktioniert OCR?* Werkzeug. Zur Prax
 
 
 ## 5. Management digitaler Assets
-## Technische Eigenschaften digitaler Reproduktionen
-## Metdadaten digitaler Reproduktionen
+
+
+Bei der Digitalisierung von Sammlungsobjekten entstehen häufig große Mengen digitaler Dateien: Fotografien, Scans, 3D-Modelle, Audio- und Videoaufnahmen sowie daraus abgeleitete Bearbeitungs- und Nutzungsvarianten. Diese digitalen Reproduktionen sind längst mehr als bloße Begleitprodukte der Sammlungsarbeit. Sie stellen eigenständige Informationsressourcen dar, die dokumentiert, organisiert, verwaltet und langfristig verfügbar gehalten werden müssen.
+
+Ein systematisches **Management digitaler Assets (Digital Asset Management, DAM)** schafft die Voraussetzungen dafür, dass Digitalisate dauerhaft auffindbar, eindeutig zuordenbar und zuverlässig nutzbar bleiben. Es hilft dabei, den Überblick über Dateien und Versionen zu behalten, sie mit den zugehörigen Sammlungsobjekten und Metadaten zu verknüpfen und Zugriffs- sowie Nutzungsrechte zu verwalten.
+
+Ohne ein strukturiertes Management können wichtige Informationen verloren gehen: Dateien werden nicht wiedergefunden, ihre Herkunft und Bearbeitungsschritte sind unklar oder es ist nicht nachvollziehbar, welche Version für welchen Zweck verwendet werden darf.
+
+<br>
+
+> **Merke**
+>
+> Die Digitalisierung endet nicht mit der Erstellung einer Bild-, Audio- oder Videodatei. Erst durch eine strukturierte Verwaltung, Beschreibung und Bereitstellung werden digitale Assets langfristig auffindbar und nutzbar.
+
+<br>
+
+**Zentrale Aufgaben des Digital Asset Managements**
+
+- **Organisieren:** Dateien strukturiert ablegen und eindeutig benennen
+- **Beschreiben:** Digitalisate mit Metadaten und Sammlungsobjekten verknüpfen
+- **Verwalten:** Versionen, Bearbeitungsstände und Nutzungsrechte dokumentieren
+- **Sichern:** Dateien vor Verlust schützen und langfristig verfügbar halten
+- **Bereitstellen:** Digitalisate für unterschiedliche Nutzungszwecke zugänglich machen
+
+Diese Aufgaben bilden die Grundlage für die weitere Arbeit mit digitalen Sammlungsressourcen – von der internen Dokumentation über die wissenschaftliche Nutzung bis zur Veröffentlichung.
+
+
+## 6. Technische Eigenschaften digitaler Reproduktionen
+## 7. Metdadaten digitaler Reproduktionen
 
 
 
