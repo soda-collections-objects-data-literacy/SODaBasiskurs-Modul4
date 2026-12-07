@@ -1415,7 +1415,7 @@ SODa – Sammlungen, Objekte, Datenkompetenzen: https://sammlungen.io/
 
 **Zitiervorschlag:**
 
-Gnyp, A. (2026). Selbstlernkurs: SODa Basiskurs zu Erschließung und Forschungsdatenmanagement, Modul 5: Publizieren und Archivieren (Version V1.0). 
+Gnyp, A. (2026). Selbstlernkurs: SODa Basiskurs zu Erschließung und Forschungsdatenmanagement, Modul 4: Objekte digitalisieren (Version V1.0). 
 
 ---
 
@@ -1427,7 +1427,7 @@ Gnyp, A. (2026). Selbstlernkurs: SODa Basiskurs zu Erschließung und Forschungsd
 
 Version: 1.0
 
-Datum: 2026-11-24
+Datum: 2026-12-15
 
 Repository: https://github.com/soda-collections-objects-data-literacy/SODaBasiskurs-Modul5 
 
