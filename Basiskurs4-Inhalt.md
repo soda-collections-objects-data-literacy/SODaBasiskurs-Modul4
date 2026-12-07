@@ -684,7 +684,7 @@ Besonders schwierig sind beispielsweise:
 
 <div style="float:right;width:38%;margin:0px 0px 20px 20px;">
     <img src="img/structured-light-scanning.png" alt="Schematische Darstellung des Structured-Light-Scannings mit Lichtprojektor und Kameras" style="width:100%;"/>
-    <p style="text-align:center;font-size:0.8em">Beim Structured-Light-Scanning erfassen Kameras ein auf das Objekt projiziertes Lichtmuster.</p>
+    <p style="text-align:center;font-size:0.8em">Beim Structured-Light-Scanning erfassen Kameras ein auf das Objekt projiziertes Lichtmuster. Julian Cremerius, CC BY 4.0.</p>
 </div>
 
 Beim Structured-Light-Scanning wird mit einem Projektor strukturiertes Licht auf das zu messende Objekt projiziert und von (mindestens) einer Kamera aufgenommen. Das 3D Modell wird durch Triangulationsverfahren berechnet. Der Vorteil dieser Methode ist, dass die Oberflächengeometrie besonders gut und detailliert erfasst werden kann. 
@@ -702,13 +702,13 @@ Vorteile:
 
 <div style="float:center;width:38%;margin:0px 0px 20px 20px;">
     <img src="img/Streifenlichtscanner-Wikimedia.png" alt="Streifenlichtscanner auf einem Stativ bei der Digitalisierung eines Objekts" style="width:100%;"/>
-    <p style="text-align:center;font-size:0.8em">Streifenlichtscanner und Kmaera auf einem Stativ bei der Digitalisierung eines Objekts. Mbrickn, CC BY-SA 4.0, via Wikimedia Commons (Ausschnitt).</p>
+    <p style="text-align:center;font-size:0.8em">Streifenlichtscanner und Kamera auf einem Stativ bei der Digitalisierung eines Objekts. Mbrickn, CC BY-SA 4.0, via Wikimedia Commons (Ausschnitt).</p>
 </div>
 
 #### Reflectance Transformation Imaging (RTI)
 
 <div style="float:right;width:48%;margin:0px 0px 20px 20px;">
-    <img src="img/RTI_Schema.png" alt="Schema zur RTI-Aufnahme, Modellierung und virtuellen Beleuchtung einer Oberfläche" style="width:100%;"/>
+    <img src="img/RTI-Schema_JC.png" alt="Schema einer RTI-Aufnahme. Julian Cremerius, CC BY 4.0." style="width:100%;"/>
     <p style="text-align:center;font-size:0.8em">Ablauf von RTI: mehrere Aufnahmen bei veränderter Beleuchtung werden modelliert und virtuell neu beleuchtet.</p>
 </div>
 
