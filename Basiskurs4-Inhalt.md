@@ -698,21 +698,25 @@ Vorteile:
 
 <br><br>
 
-<br>
-<br>
+
 
 <div style="float:center;width:38%;margin:0px 0px 20px 20px;">
     <img src="img/Streifenlichtscanner-Wikimedia.png" alt="Streifenlichtscanner auf einem Stativ bei der Digitalisierung eines Objekts" style="width:100%;"/>
-    <p style="text-align:center;font-size:0.8em">Streifenlichtscanner auf einem Stativ bei der Digitalisierung eines Objekts. Mbrickn, CC BY-SA 4.0, via Wikimedia Commons (Ausschnitt).</p>
+    <p style="text-align:center;font-size:0.8em">Streifenlichtscanner und Kmaera auf einem Stativ bei der Digitalisierung eines Objekts. Mbrickn, CC BY-SA 4.0, via Wikimedia Commons (Ausschnitt).</p>
 </div>
 
 #### Reflectance Transformation Imaging (RTI)
 
+<div style="float:right;width:48%;margin:0px 0px 20px 20px;">
+    <img src="img/RTI_Schema.png" alt="Schema zur RTI-Aufnahme, Modellierung und virtuellen Beleuchtung einer Oberfläche" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Ablauf von RTI: mehrere Aufnahmen bei veränderter Beleuchtung werden modelliert und virtuell neu beleuchtet.</p>
+</div>
+
 Bei RTI werden mehrere Fotografien aus einem festen Blickwinkel aufgenommen. Dabei wird die Beleuchtung kontrolliert verändert.
 
 Die resultierende Datei ermöglicht es, die Lichtquelle nachträglich virtuell zu bewegen.
-
 So können Oberflächenstrukturen im wechselnden Streiflicht untersucht werden.
+Da die Aufnahme nur aus einer Perspektive erfolgt, entsteht kein vollständiges 3D-Modell.
 
 RTI eignet sich besonders für:
 
