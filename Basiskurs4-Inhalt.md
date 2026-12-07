@@ -1048,17 +1048,25 @@ Die Digitalisierung von Texten geht über das bloße Fotografieren oder Scannen 
 
 Die automatische Texterkennung (Automatic Text Recognition, ATR) kann beispielsweise bei der Digitalisierung historischer Inventarlisten eingesetzt werden. Sie eignet sich aber auch für textbasierte Sammlungsobjekte wie Postkarten, Briefe oder handschriftliche Notizen. Die erkannten Texte können anschließend beispielsweise mit Methoden des Natural Language Processing (NLP) analysiert werden.
 
+<br>
+
 **OCR und HTR: Gedruckte und handschriftliche Texte erkennen**
 
 Grundsätzlich wird zwischen zwei Anwendungsbereichen unterschieden:
+
+<br>
 
 🟠 **Optical Character Recognition (OCR)**
 
 OCR bezeichnet die automatisierte Erkennung maschinengeschriebener Texte innerhalb von Bildern. Klassische OCR-Verfahren analysierten einzelne Zeichen anhand visueller Merkmale. Heute kommen überwiegend Deep-Learning-basierte Verfahren zum Einsatz, die ganze Textzeilen verarbeiten und erkennen.
 
+<br>
+
 🟠 **Handwritten Text Recognition (HTR)**
 
 HTR bezeichnet die automatisierte Erkennung handschriftlicher Texte und deren Umwandlung in elektronisch weiterverarbeitbaren Text. Die Erkennung ist aufgrund der großen Variabilität individueller Handschriften besonders anspruchsvoll. Häufig müssen die eingesetzten Modelle mit eigenen Beispieldaten nachtrainiert werden, um eine ausreichende Erkennungsgenauigkeit zu erreichen.
+
+<br>
 
 **Technische Entwicklung: Von der Zeichenerkennung zu Bild-Sprachmodellen**
 
@@ -1066,11 +1074,15 @@ Moderne Verfahren nutzen zunehmend neuronale Netze und Deep Learning. Während �
 
 Neuere Ansätze basieren auf Large Language Models (LLMs) und Vision-Language Models (VLMs). Sie können ein gesamtes Dokument analysieren und Layout- und Texterkennung in einem Schritt durchführen. Durch gezielte Eingabeaufforderungen (Prompting) lassen sich darüber hinaus strukturierte Informationen direkt aus den Dokumenten extrahieren.
 
+<br>
+
 **Qualität der Texterkennung**
 
 Die erreichbare Erkennungsgenauigkeit hängt unter anderem von der Vorlage, der Schriftart, dem Erhaltungszustand und dem verwendeten Modell ab. Bei maschinengeschriebenen Texten können vortrainierte Modelle häufig bereits gute Ergebnisse liefern. Bei historischen Handschriften ist dagegen meist ein Nachtraining mit geeigneten Beispieldaten erforderlich.
 
 Unabhängig vom Verfahren sollten die Ergebnisse überprüft und gegebenenfalls korrigiert werden. Für das Training und die Bewertung von Erkennungsmodellen können manuell transkribierte Beispieltexte (Ground Truth) verwendet werden.
+
+<br>
 
 **Werkzeuge und Einstiegsmöglichkeiten**
 
@@ -1091,6 +1103,8 @@ Für die Auswahl geeigneter Software und Verfahren gibt es verschiedene Möglich
 🟠 **Transkribus**
 
 [Transkribus](https://www.transkribus.org) ist eine kommerzielle Plattform zur automatisierten Erkennung und Transkription historischer Drucke und Handschriften. Es stehen auch kostenlose Nutzungsmöglichkeiten mit begrenzten monatlichen Kontingenten zur Verfügung.
+
+<br>
 
 > **Merke**
 >
