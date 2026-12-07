@@ -1274,6 +1274,10 @@ Die Nutzungskopie (NK) wird für einen konkreten Verwendungszweck erstellt. Sie 
 
 <br>
 
+<div style="text-align:center;">
+    <img src="img/2D-Digitalisat-Management.png" alt="Schema des 2D-Digitalisierungsmanagements mit Masterdigitalisat, Arbeitsmaster, Arbeitskopie und Nutzungskopie" style="width:80%;"/>
+</div>
+
 > **Merke**
 >
 > Das Masterdigitalisat sollte als möglichst unveränderte und hochwertige Ausgangsdatei erhalten bleiben. Bearbeitungen und Anpassungen erfolgen in abgeleiteten Dateiversionen. So bleiben die ursprünglichen Bildinformationen nachvollziehbar erhalten und können bei Bedarf erneut für andere Nutzungsszenarien verwendet werden.
