@@ -579,7 +579,7 @@ Für viele Digitalisierungsprojekte ist eine Kamera mit einem 24 Megapixel-Senso
 Höhere Auflösungen können sinnvoll sein, wenn:
 
 - sehr große Objekte detailreich erfasst werden sollen
-- kleine Objekte stark vergrößert betrachtet werden
+- kleine Objekte stark vergrößert betrachtet werden sollen
 - feine Strukturen dokumentiert werden müssen
 - hochauflösende Digitalisate für IIIF bereitgestellt werden sollen
 
@@ -590,7 +590,12 @@ Die notwendige Auflösung hängt jedoch immer vom Objekt und vom Nutzungsszenari
 > Eine hohe Megapixelzahl allein garantiert keine gute Bildqualität. Auch Beleuchtung, Objektiv, Fokus, Farbmanagement und die korrekte Aufnahme sind entscheidend.
 
 
-### 3D
+### Dreidimensionale Digitalisierung
+
+3D-Digitalisate bilden die räumliche Form eines Objekts digital ab.
+
+Sie ermöglichen es, Objekte aus verschiedenen Perspektiven zu betrachten und ihre Geometrie zu untersuchen.
+
 ### AV-Medien
 ### Text
 
