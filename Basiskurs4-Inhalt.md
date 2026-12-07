@@ -1131,7 +1131,7 @@ Im SODa-Projekt wird mit **inventory-ocr** ein Werkzeug zur Extraktion strukturi
 Eine hilfreiche Orientierung bei der Auswahl geeigneter OCR-Systeme bietet außerdem der **OCR Recommender des BERD@NFDI-Projekts**. Anhand weniger Fragen werden passende Werkzeuge und Verfahren vorgeschlagen.
 
 
-Links:
+**Links:**
 
 🟠 **OCR4all**
 
@@ -1149,7 +1149,10 @@ Links:
 
 [Transkribus](https://www.transkribus.org) ist eine kommerzielle Plattform zur automatisierten Erkennung und Transkription historischer Drucke und Handschriften. Es stehen auch kostenlose Nutzungsmöglichkeiten mit begrenzten monatlichen Kontingenten zur Verfügung.
 
-
+<div style="text-align:center;">
+    <img src="img/InfoSnack-Texterkennung.png" alt="Vergleich von Werkzeugen zur Texterkennung nach Einstieg, Fine-Tuning, lokaler Nutzbarkeit und Open Source" style="width:85%;"/>
+    <p style="text-align:center;font-size:0.8em">Vergleich ausgewählter Werkzeuge zur Texterkennung nach Einstieg, Fine-Tuning, lokaler Nutzbarkeit und Open Source. Zinnen, M. (2026). SODa InfoSnack: Einstieg in die Texterkennung (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.19627100</p>
+</div>
 
 
 <br>
