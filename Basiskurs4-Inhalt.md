@@ -833,6 +833,28 @@ Mögliche Arbeitsschritte:
 
 Die Nachbearbeitung kann sehr zeitaufwendig sein. Der Umfang hängt vom gewünschten Qualitätsniveau und vom Nutzungsszenario ab.
 
+<br><br>
+
+Für die Nachbearbeitung von 3D-Digitalisaten kommen unter anderem MeshLab und Blender zum Einsatz. Beide Programme sind Open-Source-Software und können kostenfrei genutzt werden. Sie unterscheiden sich jedoch in ihren Schwerpunkten:
+
+<br>
+
+🟠 **MeshLab – Open Source**
+
+[MeshLab](https://www.meshlab.net/) ist eine Open-Source-Software zur Verarbeitung und Bearbeitung von 3D-Netzen (Meshes). Sie eignet sich insbesondere für die Bereinigung und Optimierung von 3D-Modellen. Dazu gehören beispielsweise das Entfernen unerwünschter Bestandteile, das Schließen von Löchern, die Reduktion der Polygonanzahl sowie die Bearbeitung von Oberflächen und Texturen. MeshLab wird häufig zur Nachbearbeitung photogrammetrisch erzeugter 3D-Modelle eingesetzt.
+
+<br>
+
+🟠 **Blender – Open Source**
+
+[Blender](https://www.blender.org/) ist eine Open-Source-Software für die Erstellung und Bearbeitung dreidimensionaler Modelle. Neben Modellierung und Animation bietet das Programm umfangreiche Funktionen zur Nachbearbeitung von 3D-Digitalisaten. Dazu zählen unter anderem die Bearbeitung und Optimierung von Geometrien, das Entfernen oder Ergänzen von Modellbestandteilen, die Anpassung von Texturen sowie die Erstellung von Visualisierungen und Animationen.
+
+<br>
+
+> 🟠 **Merke**
+>
+> MeshLab und Blender sind kostenfrei nutzbare Open-Source-Programme. Während MeshLab besonders auf die Analyse und Optimierung von 3D-Netzen ausgerichtet ist, bietet Blender ein breiteres Funktionsspektrum für die Modellierung, Gestaltung und Visualisierung dreidimensionaler Objekte.
+
 ### AV-Medien
 ### Text
 
