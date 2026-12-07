@@ -1074,13 +1074,6 @@ Moderne Verfahren nutzen zunehmend neuronale Netze und Deep Learning. Während �
 
 Neuere Ansätze basieren auf Large Language Models (LLMs) und Vision-Language Models (VLMs). Sie können ein gesamtes Dokument analysieren und Layout- und Texterkennung in einem Schritt durchführen. Durch gezielte Eingabeaufforderungen (Prompting) lassen sich darüber hinaus strukturierte Informationen direkt aus den Dokumenten extrahieren.
 
-<br>
-
-**Qualität der Texterkennung**
-
-Die erreichbare Erkennungsgenauigkeit hängt unter anderem von der Vorlage, der Schriftart, dem Erhaltungszustand und dem verwendeten Modell ab. Bei maschinengeschriebenen Texten können vortrainierte Modelle häufig bereits gute Ergebnisse liefern. Bei historischen Handschriften ist dagegen meist ein Nachtraining mit geeigneten Beispieldaten erforderlich.
-
-Unabhängig vom Verfahren sollten die Ergebnisse überprüft und gegebenenfalls korrigiert werden. Für das Training und die Bewertung von Erkennungsmodellen können manuell transkribierte Beispieltexte (Ground Truth) verwendet werden.
 
 <br>
 
@@ -1092,6 +1085,8 @@ Je nach Dokumenttyp, gewünschtem Ergebnis und technischen Voraussetzungen komme
 
 Die folgende Auswahl bietet einen Überblick über einige Möglichkeiten. Sie erhebt keinen Anspruch auf Vollständigkeit, da sich das Feld der automatischen Texterkennung schnell weiterentwickelt.
 
+<br>
+
 **Online-Dienste zum Ausprobieren**
 
 Für einen niedrigschwelligen Einstieg bieten verschiedene Werkzeuge die Möglichkeit, Dokumente direkt im Browser zu testen:
@@ -1101,6 +1096,8 @@ Für einen niedrigschwelligen Einstieg bieten verschiedene Werkzeuge die Möglic
 - **Multimodale Sprachmodelle:** beispielsweise ChatGPT, Mistral, DeepSeek OCR
 
 So lässt sich zunächst ausprobieren, wie gut sich die eigenen Dokumente für eine automatische Texterkennung eignen.
+
+<br>
 
 **Fine-Tuning und Nachtraining**
 
@@ -1130,12 +1127,13 @@ Frameworks wie **Ollama** oder **vLLM** ermöglichen den lokalen Betrieb von Lar
 
 <br>
 
-**SODa-Angebote**
+**SODa-Angebote & hilfreiche Ressourcen**
 
 Im SODa-Projekt wird mit **inventory-ocr** ein Werkzeug zur Extraktion strukturierter Daten aus Inventarkarten und Büchern mit festem Layout entwickelt.
 
-Eine hilfreiche Orientierung bei der Auswahl geeigneter OCR-Systeme bietet außerdem der **OCR Recommender des BERD@NFDI-Projekts**. Anhand weniger Fragen werden passende Werkzeuge und Verfahren vorgeschlagen.
+Eine hilfreiche Orientierung bei der Auswahl geeigneter OCR-Systeme bietet außerdem der **[OCR Recommender des BERD@NFDI-Projekts](https://wiki.bib.uni-mannheim.de/limesurvey/index.php/996387?lang=de)**. Anhand weniger Fragen werden passende Werkzeuge und Verfahren vorgeschlagen.
 
+<br>
 
 **Links:**
 
@@ -1155,9 +1153,13 @@ Eine hilfreiche Orientierung bei der Auswahl geeigneter OCR-Systeme bietet auße
 
 [Transkribus](https://www.transkribus.org) ist eine kommerzielle Plattform zur automatisierten Erkennung und Transkription historischer Drucke und Handschriften. Es stehen auch kostenlose Nutzungsmöglichkeiten mit begrenzten monatlichen Kontingenten zur Verfügung.
 
+<br>
+Vergleich ausgewählter Werkzeuge zur Texterkennung nach Einstieg, Fine-Tuning, lokaler Nutzbarkeit und Open Source:
+
 <div style="text-align:center;">
     <img src="img/InfoSnack-Texterkennung.png" alt="Vergleich von Werkzeugen zur Texterkennung nach Einstieg, Fine-Tuning, lokaler Nutzbarkeit und Open Source" style="width:85%;"/>
-    <p style="text-align:center;font-size:0.8em">Vergleich ausgewählter Werkzeuge zur Texterkennung nach Einstieg, Fine-Tuning, lokaler Nutzbarkeit und Open Source. Zinnen, M. (2026). SODa InfoSnack: Einstieg in die Texterkennung (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.19627100</p>
+    <p style="text-align:center;font-size:0.8em">Zinnen, M. (2026). SODa InfoSnack: Einstieg in die Texterkennung (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.19627100.
+    </p>
 </div>
 
 
@@ -1166,6 +1168,53 @@ Eine hilfreiche Orientierung bei der Auswahl geeigneter OCR-Systeme bietet auße
 > **Merke**
 >
 > Automatisierte Texterkennung eröffnet neue Möglichkeiten, große Mengen historischer Dokumente zu erschließen und auszuwerten. Die Auswahl des geeigneten Verfahrens hängt von der Art der Vorlage und den Anforderungen des Digitalisierungsprojekts ab. Insbesondere bei historischen Handschriften sind häufig eigene Trainingsdaten, eine Qualitätskontrolle und manuelle Korrekturen notwendig.
+
+
+
+#### Qualität der Texterkennung**
+
+Die erreichbare Erkennungsgenauigkeit hängt unter anderem von der Vorlage, der Schriftart, dem Erhaltungszustand und dem verwendeten Modell ab. 
+
+Die Qualität der Bildvorlage ist entscheidend für den Erfolg der automatischen Texterkennung. Je besser die Schrift auf dem Digitalisat erkennbar ist, desto zuverlässiger können OCR-Verfahren Texte erfassen und verarbeiten.
+
+<br>
+
+**Anforderungen an die Bildvorlage**
+
+- **Dateiformat:** Bilddateien oder PDF-Dokumente
+- **Auflösung:** mindestens 300 ppi (Pixel per Inch)
+- **Farbmodus:** Bei modernen Deep-Learning-basierten Verfahren möglichst RGB-Bilder verwenden
+- **Nachbearbeitung:** Bei Bedarf Kontrast und Lesbarkeit verbessern oder relevante Textbereiche ausschneiden
+
+<br>
+
+**Einflussfaktoren auf die Erkennungsqualität**
+
+Auch bei einer technisch guten Bildvorlage kann die Texterkennung durch den Zustand und die Beschaffenheit des Originals beeinträchtigt werden. Dazu zählen beispielsweise verblasste Schrift, Flecken, Beschädigungen, Durchscheinen der Rückseite oder eine unregelmäßige Handschrift.
+
+<br>
+
+**Qualität des Modells**
+
+Bei maschinengeschriebenen Texten können vortrainierte Modelle häufig bereits gute Ergebnisse liefern. Bei historischen Handschriften ist dagegen meist ein Nachtraining mit geeigneten Beispieldaten erforderlich.
+
+Unabhängig vom Verfahren sollten die Ergebnisse überprüft und gegebenenfalls korrigiert werden. Für das Training und die Bewertung von Erkennungsmodellen können manuell transkribierte Beispieltexte verwendet werden.
+
+<br>
+
+> 🟠 **Merke**
+>
+> Eine gute Bildqualität ist eine wichtige Voraussetzung für erfolgreiche OCR – sie garantiert jedoch keine fehlerfreie Texterkennung. Die Ergebnisse sollten daher immer überprüft und gegebenenfalls korrigiert werden.
+
+<br>
+
+Vertifend auch: Neudecker, C. (2024): *Wie funktioniert OCR?* Werkzeug. Zur Praxis computergestützter Forschung in den Geistes- und Kulturwissenschaften. Kompetenzwerkstatt Digital Humanities der Universitätsbibliothek Humboldt-Universität zu Berlin.  
+[https://doi.org/10.5446/67432](https://doi.org/10.5446/67432)
+
+
+
+
+
 
 ## 5. Management digitaler Assets
 ## Technische Eigenschaften digitaler Reproduktionen
