@@ -44,10 +44,8 @@ Sie können die Einheiten Schritt für Schritt in Ihrem eigenen Tempo bearbeiten
 > * den Begriff Digitalisierung im Sammlungskontext erläutern und von Digitalization unterscheiden.
 >* die Bedeutung und unterschiedliche Einsatzmöglichkeiten von **Digitalisaten** für Sammlungen erläutern,
 > * zentrale Kriterien für die **Planung eines Digitalisierungsprojekts** benennen,
-> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D- und audiovisuelle Objekte benennen,
+> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D- und audiovisuelle Objekte erläutern,
 > * geeignete **Dateiformate** für verschiedene Digitalisate auswählen und deren Eigenschaften beschreiben,
-> * die Bedeutung technischer Eigenschaften wie **Auflösung, Farbtiefe und Kompression** für die Qualität von Digitalisaten erklären,
-> * unterschiedliche **Metadatenarten** für digitale Repräsentationen benennen,
 > * die Bedeutung von **Metadaten und technischen Informationen** für die Dokumentation, Nutzung und langfristige Verfügbarkeit von Digitalisaten erläutern.
 
 
@@ -1249,6 +1247,13 @@ Diese Aufgaben bilden die Grundlage für die weitere Arbeit mit digitalen Sammlu
 Bei der Digitalisierung zweidimensionaler Sammlungsobjekte entstehen häufig mehrere Versionen einer digitalen Aufnahme. Diese unterscheiden sich hinsichtlich ihrer Qualität, ihres Bearbeitungsstands und ihres Verwendungszwecks. Um die Dateien nachvollziehbar zu verwalten und ihre langfristige Nutzbarkeit sicherzustellen, empfiehlt sich eine klare Unterscheidung zwischen Masterdigitalisat, Arbeitsmaster, Arbeitskopie und Nutzungskopie.
 
 <br>
+<br>
+
+<div style="text-align:center;">
+    <img src="img/2D-Digitalisat-Management.png" alt="Schema des 2D-Digitalisierungsmanagements mit Masterdigitalisat, Arbeitsmaster, Arbeitskopie und Nutzungskopie" style="width:80%;"/>
+</div>
+
+<br>
 
 **Masterdigitalisat**
 
@@ -1274,9 +1279,7 @@ Die Nutzungskopie (NK) wird für einen konkreten Verwendungszweck erstellt. Sie 
 
 <br>
 
-<div style="text-align:center;">
-    <img src="img/2D-Digitalisat-Management.png" alt="Schema des 2D-Digitalisierungsmanagements mit Masterdigitalisat, Arbeitsmaster, Arbeitskopie und Nutzungskopie" style="width:80%;"/>
-</div>
+
 
 > **Merke**
 >
@@ -1416,6 +1419,6 @@ Repository: https://github.com/soda-collections-objects-data-literacy/SODaBasisk
 
 gefördert durch:
 
-![Finanziert von der Europäischen Union](img/FinanziertVonDerEU.jpg)
+<p><img src="img/FinanziertVonDerEU.jpg" alt="Finanziert von der Europäischen Union" style="width:40%;max-width:300px;height:auto;"/></p>
 
-![Gefördert durch: Bundesministerium für Forschung, Technologie und Raumfahrt](img/BMFTR_de_Web_RGB_gef_durch.jpg)
+<p><img src="img/BMFTR_de_Web_RGB_gef_durch.jpg" alt="Gefördert durch: Bundesministerium für Forschung, Technologie und Raumfahrt" style="width:40%;max-width:300px;height:auto;"/></p>
