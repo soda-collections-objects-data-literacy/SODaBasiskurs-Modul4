@@ -1586,7 +1586,7 @@ Auch bei der Erstellung eines Digitalisats können eigene Rechte entstehen. Wer 
 - Leyrer, K. & Markert, M. (2026): [SODa Basiskurs – Modul 6: Ethische und rechtliche Herausforderungen bewältigen](https://doi.org/10.5281/zenodo.18758186).
 - Klimpel, P. (2022): *In Bewegung – Die Rechtsfibel für Digitalisierungsprojekte in Kulturerbeeinrichtungen*. Digitales Deutsches Frauenarchiv, digiS Forschungs- und Kompetenzzentrum Digitalisierung. [URN: urn:nbn:de:0297-zib-86485](https://nbn-resolving.org/urn:nbn:de:0297-zib-86485).
 
-### Aufgabe 5:
+### Aufgabe 5
 
 
 Eine Sammlung hat eine historische Fotografie digitalisiert. Im Laufe des Projekts sind vier Dateiversionen entstanden.
@@ -1603,6 +1603,31 @@ Ordnen Sie den Beschreibungen die passende Dateiversion zu.
 **Auswertung**
 
 Das Masterdigitalisat bleibt möglichst unverändert erhalten. Ein Arbeitsmaster kann bereits gezielte Qualitätsanpassungen enthalten. Die Arbeitskopie dient der internen Weiterverarbeitung, während die Nutzungskopie für einen konkreten Verwendungszweck optimiert wird.
+
+***
+
+
+**Welche Dateien gehören wohin?**
+
+Bei der Photogrammetrie einer historischen Uhr entstehen unterschiedliche Dateien. Ordnen Sie die jeweilige Datei ihrer Funktion im Digitalisierungsprozess zu.
+
+**Welche Datei gehört zu den Inputdaten?**
+
+[->[ Hochauflösendes, bereinigtes 3D-Modell | (Ursprüngliche RAW-Aufnahmen) | Reduziertes Modell für den Web-Viewer ]]
+
+**Welche Datei eignet sich als Nutzungskopie?**
+
+[->[ Ursprüngliche RAW-Aufnahmen | Hochauflösendes, unbearbeitetes 3D-Modell | (Reduziertes Modell für den Web-Viewer) ]]
+
+**Welche Datei sollte als hochwertige Ausgangsdatei erhalten bleiben?**
+
+[->[ Reduziertes Modell für den Web-Viewer | (Hochauflösendes, unbearbeitetes 3D-Modell) | Beschnittene Bildschirmaufnahme ]]
+
+***
+
+**Auswertung**
+
+Die ursprünglichen RAW-Aufnahmen bilden die Grundlage für die Berechnung des 3D-Modells. Das hochauflösende Modell sollte als hochwertige Ausgangsdatei erhalten bleiben. Das reduzierte Modell eignet sich dagegen für die ressourcenschonende Darstellung in einem webbasierten 3D-Viewer.
 
 ***
 
