@@ -1710,10 +1710,64 @@ Bei der Auswahl sollten auch technische Eigenschaften wie Auflösung, Bildrate, 
 
 ### Eigenschaften und Formate OCR/HTR
 
+**Ausgabeformate der automatischen Texterkennung**
+
+OCR- und HTR-Verfahren geben die erkannten Texte häufig in XML-basierten Formaten aus. Weit verbreitet sind insbesondere **ALTO-XML** und **hOCR**. Diese Formate speichern nicht nur den erkannten Text, sondern enthalten auch grundlegende Layout-Informationen, beispielsweise zur Anordnung von Spalten, Abbildungen und anderen Seitenelementen. Darüber hinaus dokumentieren sie die Position der erkannten Zeichen und Wörter auf der jeweiligen Seite.
+
+Da es sich um standardisierte Formate handelt, können die Ergebnisse grundsätzlich weiterverarbeitet und in andere Formate transformiert werden. Ein Beispiel hierfür ist **TEI-P5**, ein XML-basierter Standard zur strukturierten Auszeichnung und Beschreibung von Texten.
+
+<br>
+
+**Zusammengehörigkeit von Transkription und Originalquelle**
+
+Die Transkriptionsdatei sollte immer gemeinsam mit dem Bild der zugehörigen Originalquelle gespeichert werden. So bleibt nachvollziehbar, auf welcher Vorlage die Texterkennung basiert. Außerdem können erkannte Textstellen mit dem Originalbild abgeglichen und Fehler oder Unsicherheiten überprüft werden.
+
+<br>
+
+> **Merke**
+>
+> Bewahren Sie nicht nur den erkannten Text, sondern auch die zugehörige Bildvorlage und die strukturellen Informationen auf. So bleiben Transkriptionen überprüfbar und können für weitere Forschungs- und Nachnutzungsszenarien verwendet werden.
+
 ## 7. Metdadaten digitaler Reproduktionen
 
 
+> „Metadaten machen die fachlich oder organisatorisch notwendigen Kontextinformationen explizit und dienen zur Auffindung von relevanten Informationen, deren Identifikation, deren Auswahl und Verwaltung. Beispielsweise sind Fotos nur anhand der mit ihnen assoziierten beschreibenden Metadaten effizient durchsuch- und auffindbar oder Karten nur dank einer Maßstabsangabe und einer aussagekräftigen Legende wissenschaftlich nutzbar.“
 
+> Bibby, D., Gerth, Ph. et al.: *IANUS. Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community. Dokumentation mit Metadaten.* CC BY-SA 4.0.
+
+> [Quelle: IANUS – Dokumentation mit Metadaten](https://ianus-fdz.de/it-empfehlungen/projektphasen/dokumentation/dokumentation-der-metadaten)
+
+<br>
+
+**Metadaten zu Digitalisaten**
+
+Bei der Digitalisierung von Sammlungsobjekten entstehen nicht nur digitale Abbildungen, Audio- oder Videodateien, sondern auch Informationen, die diese Dateien näher beschreiben und in ihren fachlichen und organisatorischen Zusammenhang einordnen. Diese Informationen werden als **Metadaten** bezeichnet.
+
+Metadaten dokumentieren beispielsweise, welches Objekt digitalisiert wurde, wie das Digitalisat entstanden ist, welche Bestandteile es umfasst und unter welchen Bedingungen es genutzt werden darf. Sie ermöglichen es, Digitalisate eindeutig zu identifizieren, gezielt aufzufinden, zu verwalten und langfristig nachzunutzen.
+
+Für die Dokumentation von Digitalisaten lassen sich verschiedene Arten von Metadaten unterscheiden:
+
+**Deskriptive Metadaten**
+
+Beschreiben das digitalisierte Objekt und den dazugehörigen Kontext. Dazu gehören beispielsweise Angaben zum Objekt, zum Sammlungsbestand oder zum Digitalisierungsprojekt. Sie umfassen insbesondere Erschließungsdaten, die eine inhaltliche Suche und Identifikation ermöglichen.
+
+<br>
+
+**Strukturelle Metadaten**
+
+Beschreiben den Aufbau und die Zusammenhänge eines Digitalisats. Sie weisen beispielsweise einzelne Bestandteile wie Seitenzahlen, Kapitel oder ein Titelblatt aus. Außerdem können sie dokumentieren, wenn ein Objekt Teil eines größeren Konvoluts oder Ensembles ist.
+
+<br>
+
+**Administrative Metadaten**
+
+Enthalten Informationen zur Verwaltung und Nutzung eines Digitalisats. Dazu zählen beispielsweise Rechteangaben, Informationen zur besitzenden Einrichtung sowie erhaltungsbezogene Angaben, etwa zu durchgeführten Konvertierungsmaßnahmen.
+
+<br>
+
+**Technische Metadaten**
+
+Dokumentieren die technischen Eigenschaften eines Digitalisats und seiner Erstellung. Dazu gehören beispielsweise Angaben zur verwendeten Hard- und Software, zur Auflösung und Farbtiefe sowie zur eingesetzten Komprimierungsart.
 
 
 
