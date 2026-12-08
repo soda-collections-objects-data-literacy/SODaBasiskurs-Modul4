@@ -1442,6 +1442,8 @@ Geeignete Formate sollten möglichst:
 - **einfach dekodierbar** sein
 - **langfristig verfügbar und nachnutzbar** bleiben
 
+<small>Quelle: Schäfer, F. IANUS. Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community. Dateiformate. https://ianus-fdz.de/it-empfehlungen/dateiformate/index , CC BY-SA 4.0 (abgerufen 08.12.2026)</small>
+
 <br>
 
 > **Merke**
@@ -1532,7 +1534,7 @@ Für die Online-Publikation eignen sich aufgrund ihrer weiten Verbreitung insbes
 | **JPEG 2000** | nein | ja | Verlustfrei komprimierbar, bessere Qualität als JPEG; geringe Kompatibilität mit Webbrowsern, teilweise nicht lizenzfrei, sehr komplex und wenig verbreitet |
 | **JPEG** | nein | ja | Komprimiert mit Qualitätsverlust |
 | **PDF/A** | ja | ja | Für die Archivierung geeignet, entspricht aber nicht den FAIR-Prinzipien |
-| **RAW-Dateien** | nein | nein | Proprietär, enthalten alle Bildinformationen; sollten als Sicherungskopie gespeichert werden, am besten als DNG |
+| **RAW-Dateien** | ja/nein | nein | Proprietär, enthalten alle Bildinformationen; sollten als Sicherungskopie gespeichert werden, für Archivierung am besten als DNG |
 | **PNG** | ja | ja | Verlustfreie Komprimierung; geeignet für Grafiken, Diagramme und Screenshots mit transparentem Hintergrund, nicht für Fotos |
 </table>
 
@@ -1543,6 +1545,47 @@ Für die Online-Publikation eignen sich aufgrund ihrer weiten Verbreitung insbes
 > Für die Archivierung sollte ein möglichst hochwertiges Master in einem geeigneten TIFF- oder anderen verlustfreien Format erhalten bleiben. Für die Online-Bereitstellung können daraus kleinere und zweckmäßig komprimierte Nutzungskopien erstellt werden.
 
 ### Eigenschaften und Fotmate 3D-Dateien
+
+
+Bei der Erstellung von 3D-Digitalisaten sollte bereits während der Aufnahme auf eine ausreichende Detailgenauigkeit geachtet werden. Die Qualität und Auflösung des späteren 3D-Modells hängen wesentlich von den verwendeten Ausgangsdaten und den Einstellungen bei der Berechnung ab.
+
+<br>
+
+**Erhöhung der Auflösung**
+
+Eine nachträgliche Erhöhung der Auflösung eines bestehenden 3D-Modells ist nur eingeschränkt möglich. In der Regel muss das Modell dafür mit anderen Detaileinstellungen neu berechnet werden. Gegebenenfalls sind dafür auch zusätzliche oder qualitativ bessere Aufnahmebilder erforderlich.
+
+<br>
+
+**Reduktion der Auflösung**
+
+Eine Verringerung der Auflösung und damit auch der Dateigröße ist hingegen bei den meisten Photogrammetrie-Programmen nachträglich möglich. So können beispielsweise vereinfachte Modelle für die Online-Bereitstellung oder für die Nutzung in 3D-Viewern erzeugt werden.
+
+<br>
+
+<style>
+.orange-table th {
+  background-color: #FFA933 !important;
+  color: #222222 !important;
+}
+</style>
+
+<table class="orange-table">
+
+| **Dateiformat** | **Archiv** | **Nutzungsdatei** | **Eigenschaften und Hinweise** |
+|:---|:---:|:---:|:---|
+| **X3D** | ja | ja | Vom Web3D Consortium entwickeltes Format; eignet sich auch für die Speicherung komplexer 3D-Inhalte, beispielsweise für Virtual-Reality-Anwendungen |
+| **OBJ** | nein | ja | Open-Source-Format; wird meist zusammen mit separaten Material- (`.mtl`) und Texturdateien (z. B. `.jpg`, `.png`) verwendet; nicht für komplexe Szenen mit Lichtquellen geeignet |
+| **glTF** | nein | ja | Austauschformat, kompatibel mit den meisten 3D-Viewern; primär im Webkontext relevant |
+| **STL** | nein | ja | Wird vor allem für den 3D-Druck verwendet |
+| **FBX** | nein | ja | Proprietäres Format, das für den Austausch mit anderen kommerziellen Programmen entwickelt wurde |
+</table>
+
+<br>
+
+> **Merke**
+>
+> Archivieren Sie möglichst immer die vollständigen Bilderserien und nicht nur das daraus berechnete 3D-Modell. Aus den ursprünglichen Aufnahmen können auch zu einem späteren Zeitpunkt neue 3D-Modelle mit anderen Einstellungen und höherer Detailgenauigkeit erzeugt werden. Die Bilderserien bilden damit eine wichtige Grundlage für die langfristige Reproduzierbarkeit der 3D-Digitalisierung.
 
 ### Eigenschaften und Formate AV-Medien
 
