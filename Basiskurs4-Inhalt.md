@@ -1336,15 +1336,65 @@ Neben den Dateien selbst sollten auch wichtige Informationen zum Digitalisierung
 
 ### Management von AV-Dateien
 
+
+Bei der Digitalisierung audiovisueller Medien entstehen häufig mehrere Dateiversionen, die sich hinsichtlich ihrer Qualität, ihres Bearbeitungsstands und ihres Verwendungszwecks unterscheiden. Außerdem können Audio- und Videodaten in sogenannten Containern zusammengeführt werden. Ein strukturiertes Management hilft dabei, die unterschiedlichen Versionen und Bestandteile nachvollziehbar zu verwalten und langfristig verfügbar zu halten.
+
+<br>
+
+**Dateiversionen und ihre Verwendungszwecke**
+
+Je nach Digitalisierungsprojekt können drei grundlegende Dateiversionen unterschieden werden:
+
+- **Sichtungskopie:** Eine Datei mit vergleichsweise geringer Qualität, die vor allem für die Recherche und interne Sichtung verwendet wird. Sie eignet sich beispielsweise für Projekte mit begrenztem Budget, ist jedoch nicht für eine Veröffentlichung vorgesehen.
+
+- **Arbeitskopie:** Diese Version dient als Ausgangsmaterial für die weitere Produktion und Bearbeitung. Aus ihr können beispielsweise Ausschnitte erstellt, Ton und Bild angepasst oder einzelne Sequenzen zu einem neuen Film zusammengestellt werden. Ziel kann die Erstellung eines Masterclips sein.
+
+- **Archivmaster:** Das Archivmaster ist die möglichst hochwertige und originalgetreue digitale Sicherung des audiovisuellen Materials. Es sollte möglichst verlustfrei oder mit einer möglichst geringen Kompression gespeichert werden, damit die ursprünglichen Bild- und Toninformationen weitgehend erhalten bleiben.
+
+<br>
+
+**Containerformate**
+
+Audio- und Videodateien werden häufig in sogenannten **Containern** gespeichert. Ein Container kann verschiedene Bestandteile zusammenführen, beispielsweise:
+
+- Audio- und Videospuren
+- Mehrsprachige Audiospuren
+- Untertiteldateien
+- Weitere Metadaten
+
+Dadurch können unterschiedliche Informationen gemeinsam in einer Datei abgelegt und für die Wiedergabe oder Weiterverarbeitung bereitgestellt werden.
+
+<br>
+
+> **Merke**
+>
+> Sichtungskopie, Arbeitskopie und Archivmaster erfüllen unterschiedliche Aufgaben. Das Archivmaster sollte als hochwertige Ausgangsdatei erhalten bleiben. Für Bearbeitung und Veröffentlichung werden daraus passende Versionen abgeleitet.
+
+**Vertiefung**
+
+Dresen, C., Klindt, M. (2022): *Eine kleine Handreichung zur Digitalisierung von Audio- und Videomaterial*. digiS, Forschungs- und Kompetenzzentrum Digitalisierung Berlin (Hrsg.), S. 31–32. CC BY 4.0.
+
+[https://doi.org/10.5446/67432](https://doi.org/10.5446/67432)
+
 ### Rechtemanagement
 
-## 6. Technische Eigenschaften digitaler Reproduktionen
+## 6. Technische Eigenschaften und Dateiformate digitaler Reproduktionen
 
 ### Eigenschaften und Formate 2D-Dateien
 
 ### Eigenschaften und Fotmate 3D-Dateien
 
 ### Eigenschaften und Formate AV-Medien
+
+
+Die Qualität und Größe audiovisueller Dateien wird durch verschiedene technische Parameter beeinflusst. Dazu gehören insbesondere:
+
+- **Auflösung:** bestimmt die Bildgröße und den Detailgrad des Videos
+- **Abtastrate:** beschreibt, wie häufig ein Audiosignal pro Sekunde abgetastet wird
+- **Audiocodec und Videocodec:** legen fest, wie Bild- und Toninformationen kodiert werden
+- **Bitrate:** gibt an, wie viele Daten pro Sekunde verarbeitet bzw. gespeichert werden
+
+Je nach Verwendungszweck müssen diese Parameter unterschiedlich gewählt werden. Während für die langfristige Archivierung eine möglichst hohe Qualität und geringe Kompression angestrebt wird, können für die Bereitstellung im Web kleinere und stärker komprimierte Dateien sinnvoll sein.
 
 ### Eigenschaften und Formate OCR/HTR
 
