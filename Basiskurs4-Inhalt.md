@@ -1353,24 +1353,24 @@ Wählen Sie für jedes Dokumentationsziel ein geeignetes Verfahren aus.
 
 **Teil 2: Welche Aussagen zur Planung des Projekts treffen zu?** (Mehrere Antworten sind richtig.)
 
-- [X] Die Auswahl der Verfahren sollte sich an den Forschungs- und Nutzungszielen orientieren.
-- [X] Die unterschiedlichen Materialien und Oberflächen können Einfluss auf die Qualität der Digitalisierung haben.
-- [X] Für die Online-Ausstellung können aus hochwertigen Digitalisaten kleinere Nutzungskopien erstellt werden.
-- [ ] Ein einziges Digitalisierungsverfahren kann grundsätzlich alle Eigenschaften des Modells vollständig erfassen.
-- [ ] Die Qualität der digitalen Repräsentation hängt ausschließlich von der verwendeten Kamera ab.
+- [[X]] Die Auswahl der Verfahren sollte sich an den Forschungs- und Nutzungszielen orientieren.
+- [[X]] Die unterschiedlichen Materialien und Oberflächen können Einfluss auf die Qualität der Digitalisierung haben.
+- [[X]] Für die Online-Ausstellung können aus hochwertigen Digitalisaten kleinere Nutzungskopien erstellt werden.
+- [[ ]] Ein einziges Digitalisierungsverfahren kann grundsätzlich alle Eigenschaften des Modells vollständig erfassen.
+- [[ ]] Die Qualität der digitalen Repräsentation hängt ausschließlich von der verwendeten Kamera ab.
 
-***
+
 
 **Teil 3: Überlegen Sie weiter**
 
 Welche Eigenschaften des Schiffsmodells lassen sich mit den ausgewählten Verfahren möglicherweise nicht oder nur eingeschränkt erfassen?
 
-- [ ] Farbe
-- [X] Materialbeschaffenheit
-- [X] Gewicht des Modells
-- [ ] Größe
+- [[ ]] Farbe
+- [[X]] Materialbeschaffenheit
+- [[X]] Gewicht des Modells
+- [[ ]] Größe
 
-***
+
 
 **Mögliche Überlegungen:**
 
@@ -1380,7 +1380,6 @@ Nicht automatisch erfasst werden beispielsweise das tatsächliche Gewicht, die M
 
 Die Auswahl der Verfahren sollte sich immer an der Frage orientieren, welche Informationen für Dokumentation, Forschung und Nachnutzung benötigt werden.
 
-***
 
 
 ## 5. Management digitaler Assets
