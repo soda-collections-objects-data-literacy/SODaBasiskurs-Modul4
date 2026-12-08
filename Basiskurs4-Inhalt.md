@@ -147,7 +147,35 @@ Ein Beispiel für einen **Digital Twin** ist die digitale Kreiselgeräte-Sammlun
 >
 > Eine digitale Repräsentation bildet ein Objekt digital ab. Ein digitaler Zwilling kann darüber hinaus als eigenständige digitale Referenz dienen und verschiedene Informationen und Funktionen miteinander verbinden.
 
+### Aufgabe 1: Ein Sammlungsobjekt wird digital
 
+
+Eine Sammlung möchte ein historisches Navigationsinstrument digitalisieren. Das Team fotografiert das Objekt aus verschiedenen Perspektiven, erstellt ein 3D-Modell und ergänzt dieses um technische Angaben, historische Informationen und Ergebnisse einer CT-Untersuchung. Das Modell wird anschließend in eine digitale Sammlungsumgebung eingebunden und kann dort von Forschenden untersucht werden.
+
+**Welche der folgenden Aussagen treffen auf das Beispiel zu?** (Mehrere Antworten sind richtig.)
+
+- [X] Die Fotografien und das 3D-Modell sind digitale Repräsentationen des physischen Objekts.
+- [X] Die Übertragung der Informationen des analogen Objekts in digitale Dateien ist ein Beispiel für *Digitization*.
+- [X] Die Einbindung des Modells in die digitale Sammlungsumgebung kann Teil einer *Digitalization* sein.
+- [X] Das Modell kann als digitaler Zwilling verstanden werden, da es verschiedene digitale Informationen und Untersuchungsergebnisse miteinander verbindet.
+- [ ] Das 3D-Modell bildet das physische Objekt vollständig und in allen seinen Eigenschaften ab.
+- [ ] Bereits jede einzelne Fotografie eines Sammlungsobjekts ist ein digitaler Zwilling.
+
+***
+**Richtig!** Die Fotografien und das 3D-Modell bilden unterschiedliche Eigenschaften des Instruments digital ab. Die Erstellung dieser Dateien ist *Digitization*. Werden digitale Technologien darüber hinaus genutzt, um Arbeitsprozesse zu verändern und Informationen systematisch miteinander zu verknüpfen, spricht man von *Digitalization*. Durch die Verbindung des 3D-Modells mit technischen, historischen und wissenschaftlichen Informationen entsteht eine besonders umfangreiche digitale Repräsentation, die als digitaler Zwilling bezeichnet werden kann.
+***
+
+**Welche Aussagen zur Digitalisierung im Sammlungskontext treffen zu?** (Mehrere Antworten sind richtig.)
+
+- [X] Bei der Digitalisierung werden Informationen eines analogen Objekts in eine digitale Form übertragen.
+- [ ] Digitalisierung bedeutet ausschließlich, ein Objekt zu fotografieren.
+- [X] Die digitale Repräsentation kann gespeichert, vervielfältigt und über digitale Systeme zugänglich gemacht werden.
+- [X] Zur Digitalisierung gehören auch Planung, technische Verarbeitung und Dokumentation.
+- [ ] Ein Digitalisat bildet grundsätzlich alle Eigenschaften des ursprünglichen Objekts vollständig ab.
+
+***
+Richtig! Digitalisierung umfasst die Übertragung analoger Informationen in eine digitale Form. Im Sammlungskontext gehören dazu auch die Planung, Erfassung, Verarbeitung und Dokumentation. Eine digitale Repräsentation bildet jedoch immer nur bestimmte Eigenschaften des Originals ab.
+***
 
 ## 2. Nutzungsszenarien für Objektreproduktionen
 
@@ -161,7 +189,7 @@ Die folgenden Beispiele zeigen, wie digitale Repräsentationen von Sammlungsobje
 Digitale Repräsentationen unterstützen zahlreiche Aufgaben der Objektverwaltung, beispielsweise den Leihverkehr, die Zustandsdokumentation und die Konservierung. Detaillierte Aufnahmen aus unterschiedlichen Perspektiven helfen dabei, Veränderungen und Schäden zu erkennen und zu dokumentieren. Sie können außerdem als wichtige Referenz dienen, wenn ein Objekt verloren geht, gestohlen oder durch eine Fälschung ersetzt wird.
 
 <br>
-<br>
+
 
 <div style="text-align:center;">
     <img src="img/Nutzung_objektmanagement.jpg" alt="Nutzung digitaler Repräsentationen in der Objektverwaltung" style="width:65%;"/>
@@ -196,8 +224,7 @@ Mehr zum Fall im Blog des Deutschen Museums: https://blog.deutsches-museum.de/20
 Durch die Veröffentlichung von Sammlungsdaten und Digitalisaten auf Websites und Kulturportalen wie der Deutschen Digitalen Bibliothek werden Objekte für Fachcommunity und Öffentlichkeit auffindbar. Digitale Repräsentationen ermöglichen zudem neue Vermittlungsformate, etwa Online-Ausstellungen, explorative Sammlungskataloge oder interaktive Angebote. 3D-Modelle eröffnen darüber hinaus Möglichkeiten für Virtual- und Augmented-Reality-Anwendungen.
 <br>
 <br>
-<br>
-<br>
+
 
 <div style="text-align:center;">
     <img src="img/Nutzung-Sichtbarkeit-vermittlung.jpg" alt="Nutzung digitaler Repräsentationen für Sichtbarkeit und Vermittlung" style="width:65%;"/>
@@ -208,8 +235,7 @@ Durch die Veröffentlichung von Sammlungsdaten und Digitalisaten auf Websites un
 Digitalisate können nicht nur betrachtet, sondern auch mit digitalen Methoden wissenschaftlich ausgewertet werden. Verfahren des Machine Learnings und der Computer Vision ermöglichen beispielsweise Bildklassifikationen, quantitative Bildanalysen oder die automatisierte Suche nach ähnlichen Motiven. 3D-Modelle bieten zusätzliche Möglichkeiten für Formanalysen, virtuelle Untersuchungen und wissenschaftliche Rekonstruktionen.
 <br>
 <br>
-<br>
-<br>
+
 
 <div style="text-align:center;">
     <img src="img/Nutzung_Forschung.jpg" alt="Nutzung digitaler Repräsentationen für Forschung und digitale Methoden" style="width:65%;"/>
