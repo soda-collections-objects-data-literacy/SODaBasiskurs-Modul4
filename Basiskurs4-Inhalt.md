@@ -1804,8 +1804,74 @@ Zusätzlich empfiehlt es sich, die Länge und den Speicherbedarf sowohl der Arch
 >
 > Automatisch in Dateien eingebettete Metadaten sind eine hilfreiche Informationsquelle, ersetzen aber keine systematische Erschließung. Sichern Sie relevante Angaben zusätzlich in einer geeigneten Datenbank oder einem strukturierten Metadatenformat und verknüpfen Sie diese eindeutig mit dem Sammlungsobjekt und seinen Digitalisaten.
 
-## Verwendete Ressourcen und weiterführende Literatur
 
+## Verwendete Literatur und weiterführende Ressourcen
+
+**Digital Twins**
+
+- Emenlauer-Blömers, Eva, Andreas Bienert und James R. Hemsley (Hrsg.): *Konferenzband EVA Berlin 2018. Elektronische Medien & Kunst, Kultur und Historie: 25. Berliner Veranstaltung der internationalen EVA-Serie Electronic Media and Visual Arts*. Heidelberg: arthistoricum.net, 2018 (EVA Berlin, Band 25). https://doi.org/10.11588/arthistoricum.442 (abgerufen am 20.10.2025).
+
+**Sammlungsdigitalisierung**
+
+- Knaus, G. (2019): *Leitfaden für digitales Sammlungsmanagement an Kunstmuseen*. https://archiv.ub.uni-heidelberg.de/artdok/6413/ (abgerufen am 20.10.2025).
+
+- IANUS: *Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community*. https://ianus-fdz.de/it-empfehlungen/ (abgerufen am 20.10.2025).
+
+- Altenhöner, R., A. Berger, C. Bracht, P. Klimpel, S. Meyer, A. Neuburger, T. Stäcker und R. Stein (2022): *DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022*. Zenodo. https://doi.org/10.5281/zenodo.7435724 (abgerufen am 20.10.2025).
+
+- Library of Congress: *Recommended Formats Statement 2025–2026*. https://www.loc.gov/preservation/resources/rfs/TOC.html (abgerufen am 20.10.2025).
+
+- Rieger, Th., Kristin A. Phelps, Hana Beckerle et al. (2023): *Technical Guidelines for Digitizing Cultural Heritage Materials: Third Edition*. https://www.digitizationguidelines.gov/guidelines/FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials_ThirdEdition_05092023.pdf (abgerufen am 20.10.2025).
+
+**Scan und Fotografie**
+
+- digiS: *eLecture: Technische Grundlagen der Digitalisierung*. https://www.digis-berlin.de/wissenswertes/digis-electure-technische-grundlagen-der-digitalisierung/ (abgerufen am 20.10.2025).
+
+- digiS: *Parameter bei der 2D-Digitalisierung – eine Orientierungshilfe*. https://doi.org/10.12752/2.0.001.1 (abgerufen am 16.10.2025).
+
+- Markert, M., A. Hiltscher und D. Pelz (2025): *digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project*. https://github.com/digiKulTh/Lehr-Lern-Materialien/tree/main (abgerufen am 20.10.2025).
+
+- Staatliche Kunstsammlungen Dresden und Sächsische Landesstelle für Museumswesen (SLfM): *Handreichung zur Dokumentation und Erschließung von musealen Sammlungen. Nr. 3: Objektfotografie im Museum*. https://museumswesen.skd.museum/fileadmin/userfiles/Saechsische_Landesstelle_fuer_Museumswesen/Dateien/HR_Dokumentation_3_Objektfotografie_neu.pdf (abgerufen am 20.10.2025).
+
+- Pieckh, M.: *IIIF – ein Crashkurs*. https://pieckh.github.io/IIIF-Crashkurs/IIIF-Crashkurs/ (abgerufen am 20.10.2025).
+
+**3D-Digitalisierung**
+
+- Trognitz, M.: *IANUS. Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community. 3D und Virtual Reality*. https://ianus-fdz.de/it-empfehlungen/dateiformate/3d (abgerufen am 20.10.2025).
+
+- 3D Content in Europeana Task Force (2020): *Basic Principles and Tips for 3D Digitisation of Cultural Heritage*. https://digital-strategy.ec.europa.eu/en/library/basic-principles-and-tips-3d-digitisation-cultural-heritage (abgerufen am 20.10.2025).
+
+- Glam3D.org, Engelberg Center on Innovation Law & Policy at NYU Law School. https://glam3d.org (abgerufen am 20.10.2025).
+
+- Moore, J., A. Rountrey und H. Scates Kettler (2022): *3D Data Creation to Curation: Community Standards for 3D Data Preservation*. Association of College and Research Libraries. https://www.ala.org/sites/default/files/acrl/content/publications/booksanddigitalresources/digital/9780838939147_3D_OA.pdf (abgerufen am 20.10.2025).
+
+- SODa – Sammlungen, Objekte, Datenkompetenzen; Cremerius, J. (2025): *Basic-3D-Pipeline OER*. https://liascript.github.io/course/?https://raw.githubusercontent.com/JulianCremerius/Basic3D/main/Basic3D.md#1 (abgerufen am 20.10.2025).
+
+- Caine, M. und M. Maggen (2017): *Low Cost Heritage Imaging Techniques Compared*. DOI: 10.14236/ewic/EVA2017.85.
+
+- Sero, D. et al. (2023): *Artist Profiling Using Micro-CT Scanning of a Rijksmuseum Terracotta Sculpture*. Science Advances 9, eadg6073. https://doi.org/10.1126/sciadv.adg6073.
+
+- Weiss, M., T. Lauer, R. Wimmer et al. (2018): *The Variability of the Keilmesser-Concept: A Case Study from Central Germany*. Journal of Paleolithic Archaeology 1, 202–246. https://doi.org/10.1007/s41982-018-0013-y.
+
+**Audiovisuelle Medien**
+
+- Memoriav: *Empfehlungen*. https://memoriav.ch/de/empfehlungen/all/1-einfuehrung-allgemein (abgerufen am 20.10.2025).
+
+- Digitales Archiv Nordrhein-Westfalen (DA NRW): *Handreichung des DA NRW AV-Medien-Workshops*. https://www.danrw.de/fileadmin/user_upload/2022-04-13_Handreichung_DA_NRW_AV-Workshop_V01.pdf (abgerufen am 16.10.2025).
+
+- Dresen, C. und M. Klindt (2022): *Eine kleine Handreichung zur Digitalisierung von Audio- und Videomaterial*. digiS – Forschungs- und Kompetenzzentrum Digitalisierung Berlin (Hrsg.). URN: urn:nbn:de:0297-zib-86526.
+
+**Texterkennung (OCR und HTR)**
+
+- Neudecker, C. (2024): *Wie funktioniert OCR?* Werkzeug. Zur Praxis computergestützter Forschung in den Geistes- und Kulturwissenschaften. Kompetenzwerkstatt Digital Humanities der Universitätsbibliothek der Humboldt-Universität zu Berlin. https://doi.org/10.5446/67432 (abgerufen am 20.10.2025).
+
+- Barth, F., M. Fladrich, P. Genêt, S. Haaf, T. Lehmberg, F. Rau, T. Trippel und A. Witt (2023): *Einschlägige Normen für Collections*. Zenodo. https://doi.org/10.5281/zenodo.12800180 (abgerufen am 20.10.2025).
+
+**Metadaten**
+
+- Bibby, D., Ph. Gerth et al.: *IANUS. Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community. Dokumentation mit Metadaten*. CC BY-SA 4.0. https://ianus-fdz.de/it-empfehlungen/projektphasen/dokumentation/dokumentation-der-metadaten.
+
+- Smithsonian Institution: *3D Metadata Model – Overview Document, Version 0.6*. https://dpo.si.edu/sites/default/files/resources/Smithsonian%20Institution%203D%20Metadata%20Model%20-%20Overview%20Document%20v0.6.pdf.
 
 
 ## Feedback und Informationen
