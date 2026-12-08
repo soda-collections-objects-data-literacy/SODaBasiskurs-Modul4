@@ -1589,24 +1589,20 @@ Auch bei der Erstellung eines Digitalisats können eigene Rechte entstehen. Wer 
 ### Aufgabe 5:
 
 
-Eine Sammlung hat eine historische Fotografie digitalisiert. Im Laufe des Projekts sind vier Dateiversionen entstanden:
+Eine Sammlung hat eine historische Fotografie digitalisiert. Im Laufe des Projekts sind vier Dateiversionen entstanden.
 
-- **Datei A:** Hochauflösender, unbearbeiteter Scan in TIFF
-- **Datei B:** Farblich korrigierte Version des Scans in hoher Qualität
-- **Datei C:** Beschnittene und verkleinerte Datei für die interne Weiterverarbeitung
-- **Datei D:** Stark komprimierte JPEG-Datei für die Veröffentlichung auf der Museumswebsite
+Ordnen Sie den Beschreibungen die passende Dateiversion zu.
 
-Ordnen Sie den Dateien die passende Bezeichnung zu.
-
-[[ Masterdigitalisat | Arbeitsmaster | Arbeitskopie | Nutzungskopie ]]
-| Datei A | (Masterdigitalisat) |
-| Datei B | (Arbeitsmaster) |
-| Datei C | (Arbeitskopie) |
-| Datei D | (Nutzungskopie) |
-
+[(Masterdigitalisat) (Arbeitsmaster) (Arbeitskopie) (Nutzungskopie)]
+[ (X) ( ) ( ) ( ) ] Hochauflösender, unbearbeiteter Scan in TIFF
+[ ( ) (X) ( ) ( ) ] Farblich korrigierte Version des Scans in hoher Qualität
+[ ( ) ( ) (X) ( ) ] Beschnittene und verkleinerte Datei für die interne Weiterverarbeitung
+[ ( ) ( ) ( ) (X) ] Stark komprimierte JPEG-Datei für die Museumswebsite
 ***
 
-**Richtig!** Die vier Dateiversionen unterscheiden sich durch ihren Bearbeitungsstand und ihren Verwendungszweck. Das Masterdigitalisat bleibt möglichst unverändert erhalten. Ein Arbeitsmaster kann bereits gezielte Qualitätsanpassungen enthalten. Die Arbeitskopie dient der internen Weiterverarbeitung, während die Nutzungskopie für einen konkreten Zweck – beispielsweise die Veröffentlichung im Web – optimiert wird.
+**Auswertung**
+
+Das Masterdigitalisat bleibt möglichst unverändert erhalten. Ein Arbeitsmaster kann bereits gezielte Qualitätsanpassungen enthalten. Die Arbeitskopie dient der internen Weiterverarbeitung, während die Nutzungskopie für einen konkreten Verwendungszweck optimiert wird.
 
 ***
 
