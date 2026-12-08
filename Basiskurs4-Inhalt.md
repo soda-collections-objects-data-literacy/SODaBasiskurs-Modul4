@@ -1296,6 +1296,11 @@ Ein strukturiertes Management dieser Dateien ist wichtig, um die einzelnen Arbei
 
 <br>
 
+
+<div style="text-align:center;">
+    <img src="img/3D-Daten-management.png" alt="Schema des 3D-Datenmanagements von Inputdaten über Verarbeitung und Outputdaten bis zur Archivierung und Nutzung" style="width:90%;"/>
+</div>
+
 **Inputdaten**
 
 Als Inputdaten dienen zunächst die Projektinformationen und die fotografischen Aufnahmen des Objekts. Bei einer photogrammetrischen Digitalisierung können dies beispielsweise RAW-Dateien und JPEG-Aufnahmen sein. Sie bilden die Grundlage für die Berechnung des 3D-Modells und sollten unverändert aufbewahrt werden.
