@@ -445,7 +445,7 @@ Dazu gehören:
 - Projektevaluation
 
 
-### Aufgabe: Planung eines Digitalisierungsprojekts
+### Aufgabe 2: Planung eines Digitalisierungsprojekts
 
 Ein Digitalisierungsprojekt umfasst verschiedene Arbeitsschritte, die sich den Phasen **Planung**, **Digitalisierung** und **Nachbereitung** zuordnen lassen.
 
@@ -880,6 +880,50 @@ Für die Nachbearbeitung von 3D-Digitalisaten kommen unter anderem MeshLab und B
 > **Merke**
 >
 > MeshLab und Blender sind kostenfrei nutzbare Open-Source-Programme. Während MeshLab besonders auf die Analyse und Optimierung von 3D-Netzen ausgerichtet ist, bietet Blender ein breiteres Funktionsspektrum für die Modellierung, Gestaltung und Visualisierung dreidimensionaler Objekte.
+
+#### Aufgabe 3: Welches 3D-Verfahren passt?
+
+**Ordnen Sie den Beschreibungen das passende Digitalisierungsverfahren zu.**
+
+<br>
+
+Eine Software berechnet aus zahlreichen Fotografien eines Objekts ein dreidimensionales Modell.
+
+[->[ Structured-Light-Scanning | (Photogrammetrie) | RTI | Computertomographie ]]
+
+Ein Projektor wirft ein Lichtmuster auf das Objekt. Kameras erfassen dieses Muster, um die Oberflächengeometrie zu berechnen.
+
+[->[ (Structured-Light-Scanning) | Photogrammetrie | RTI | LiDAR ]]
+
+Mehrere Aufnahmen werden aus einer festen Perspektive mit wechselnder Beleuchtung erstellt. Anschließend lässt sich die Lichtquelle virtuell bewegen.
+
+[->[ Photogrammetrie | Structured-Light-Scanning | (RTI) | Computertomographie ]]
+
+Röntgenaufnahmen aus unterschiedlichen Richtungen werden zu digitalen Schnittbildern zusammengesetzt, sodass auch das Innere eines Objekts untersucht werden kann.
+
+[->[ LiDAR | Photogrammetrie | RTI | (Computertomographie) ]]
+
+
+***
+**Lösung:** Die Verfahren unterscheiden sich vor allem darin, welche Eigenschaften eines Objekts erfasst werden. Photogrammetrie und Structured-Light-Scanning dienen der räumlichen Erfassung der Oberfläche. RTI macht feine Oberflächenstrukturen unter veränderlicher Beleuchtung sichtbar, während die Computertomographie Einblicke in das Innere eines Objekts ermöglicht.
+***
+
+<br>
+
+
+**Welches Verfahren würden Sie für die jeweilige Untersuchung auswählen?**
+
+Ein Museum möchte die feinen Ritzungen und Werkzeugspuren auf einer historischen Münze sichtbar machen. Dafür eignet sich besonders [[Photogrammetrie | Structured-Light-Scanning | (RTI) | Computertomographie]].
+
+Ein Forschungsteam möchte die inneren Bauteile eines historischen technischen Geräts untersuchen, ohne es auseinanderzubauen. Dafür bietet sich [[Photogrammetrie | RTI | (Computertomographie) | LiDAR]] an.
+
+Ein Museum möchte ein dreidimensionales Modell einer Skulptur erstellen, das auch ihre Farbigkeit und Oberflächentextur wiedergibt. Eine mögliche Methode ist [[(Photogrammetrie) | RTI | Computertomographie | LiDAR]].
+
+Ein historisches Gebäude soll mit seinen räumlichen Dimensionen möglichst präzise erfasst werden. Hierfür kann [[RTI | Structured-Light-Scanning | (LiDAR / Laser-Scanning) | Computertomographie]] geeignet sein.
+
+***
+**Lösung:** Die Auswahl eines Verfahrens richtet sich nach der jeweiligen Fragestellung. RTI eignet sich besonders für feine Oberflächendetails, CT für innere Strukturen, Photogrammetrie für texturierte 3D-Modelle und LiDAR für die präzise Erfassung größerer räumlicher Strukturen.
+***
 
 ### AV-Medien
 
