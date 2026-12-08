@@ -1283,7 +1283,103 @@ Vertifend auch: Neudecker, C. (2024): *Wie funktioniert OCR?* Werkzeug. Zur Prax
 
 
 
+### Aufgabe 4: Welche Digitalisierungsmethode eignet sich am besten?
 
+
+Eine Sammlung möchte verschiedene Objekte aus seiner Sammlung digitalisieren. Das Team hat dafür folgende Vorhaben zusammengestellt:
+
+**Welche Digitalisierungsmethode eignet sich jeweils am besten?**
+
+**1.** Eine historische Seekarte soll hochauflösend und möglichst plan als Bilddatei erfasst werden.
+
+- [( )] Computertomographie
+- [(X)] Flachbettscanner
+- [( )] RTI
+- [( )] HTR
+
+**2.** Ein historisches Navigationsinstrument soll als texturiertes 3D-Modell aus verschiedenen Perspektiven rekonstruiert werden.
+
+- [(X)] Photogrammetrie
+- [( )] OCR
+- [( )] Flachbettscanner
+- [( )] Audio-Digitalisierung
+
+**3.** Die Gravuren auf einer kleinen Metallplakette sind kaum zu erkennen und sollen unter wechselnder Beleuchtung untersucht werden.
+
+- [( )] LiDAR
+- [( )] Computertomographie
+- [(X)] RTI
+- [( )] Video-Digitalisierung
+
+**4.** Die inneren Bauteile eines historischen Kompasses sollen untersucht werden, ohne das Objekt zu öffnen.
+
+- [( )] Digitale Fotografie
+- [(X)] Computertomographie
+- [( )] Structured-Light-Scanning
+- [( )] OCR
+
+**5.** Eine historische Tonaufnahme auf einer Schallplatte soll digital gesichert werden.
+
+- [( )] HTR
+- [( )] Flachbettscanner
+- [(X)] Audio-Digitalisierung
+- [( )] Photogrammetrie
+
+**6.** Ein handschriftliches Inventarbuch soll nicht nur als Bilddatei vorliegen, sondern auch automatisch durchsuchbar werden.
+
+- [( )] RTI
+- [(X)] HTR
+- [( )] LiDAR
+- [( )] Structured-Light-Scanning
+
+
+** 🚢 Zusatzaufgabe: Ein historisches Objekt digital erforschen
+
+Ein Museum besitzt ein historisches Schiffsmodell aus dem 19. Jahrhundert. Es besteht aus Holz, Metall und Textilien. Das Modell weist zahlreiche Details auf: eine komplexe Takelage, bemalte Oberflächen, kleine Beschriftungen und bewegliche Elemente.
+
+Das Museum möchte das Objekt digital dokumentieren. Die Digitalisate sollen sowohl für die Forschung als auch für eine spätere Online-Ausstellung genutzt werden.
+
+**Teil 1: Welche Verfahren würden Sie auswählen?**
+
+Wählen Sie für jedes Dokumentationsziel ein geeignetes Verfahren aus.
+
+| Dokumentationsziel | Geeignetes Verfahren |
+|---|---|
+| Gesamtansicht und Details des Modells | [[Fotografie]] |
+| Räumliche Darstellung des gesamten Modells | [[Photogrammetrie]] |
+| Sichtbarmachung feiner Oberflächenstrukturen und Gebrauchsspuren | [[RTI]] |
+| Automatische Erkennung der Beschriftungen auf dem Modell | [[OCR]] |
+
+**Teil 2: Welche Aussagen zur Planung des Projekts treffen zu?** (Mehrere Antworten sind richtig.)
+
+- [X] Die Auswahl der Verfahren sollte sich an den Forschungs- und Nutzungszielen orientieren.
+- [X] Die unterschiedlichen Materialien und Oberflächen können Einfluss auf die Qualität der Digitalisierung haben.
+- [X] Für die Online-Ausstellung können aus hochwertigen Digitalisaten kleinere Nutzungskopien erstellt werden.
+- [ ] Ein einziges Digitalisierungsverfahren kann grundsätzlich alle Eigenschaften des Modells vollständig erfassen.
+- [ ] Die Qualität der digitalen Repräsentation hängt ausschließlich von der verwendeten Kamera ab.
+
+***
+
+**Teil 3: Überlegen Sie weiter**
+
+Welche Eigenschaften des Schiffsmodells lassen sich mit den ausgewählten Verfahren möglicherweise nicht oder nur eingeschränkt erfassen?
+
+- [ ] Farbe
+- [X] Materialbeschaffenheit
+- [X] Gewicht des Modells
+- [ ] Größe
+
+***
+
+**Mögliche Überlegungen:**
+
+Die Verfahren erfassen unterschiedliche Eigenschaften des Objekts. Fotografien dokumentieren das visuelle Erscheinungsbild, Photogrammetrie ermöglicht die räumliche Darstellung und RTI macht bestimmte Oberflächenmerkmale sichtbar. OCR kann Beschriftungen erfassen, sofern diese ausreichend gut lesbar und für die Texterkennung geeignet sind.
+
+Nicht automatisch erfasst werden beispielsweise das tatsächliche Gewicht, die Materialzusammensetzung im Inneren oder die Funktionsweise beweglicher Teile. Auch ein umfangreiches 3D-Modell ist daher keine vollständige Abbildung aller Eigenschaften des physischen Objekts.
+
+Die Auswahl der Verfahren sollte sich immer an der Frage orientieren, welche Informationen für Dokumentation, Forschung und Nachnutzung benötigt werden.
+
+***
 
 
 ## 5. Management digitaler Assets
