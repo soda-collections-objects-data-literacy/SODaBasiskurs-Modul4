@@ -1383,7 +1383,7 @@ Bei der Digitalisierung von Sammlungsobjekten müssen nicht nur technische und o
 
 <br>
 
-**Rechte am Sammlungsobjekt**
+🟠 **Rechte am Sammlungsobjekt**
 
 Bereits am physischen Objekt können unterschiedliche Rechte bestehen, die sich auch auf dessen Digitalisierung und Veröffentlichung auswirken können:
 
@@ -1395,7 +1395,7 @@ Bestehende Rechte und mögliche Nutzungseinschränkungen sollten dokumentiert we
 
 <br>
 
-**Rechte am Digitalisat**
+🟠 **Rechte am Digitalisat**
 
 Auch bei der Erstellung eines Digitalisats können eigene Rechte entstehen. Wer diese Rechte erhält und wie das Digitalisat anschließend genutzt werden darf, sollte möglichst vor Beginn der Digitalisierung vertraglich geregelt werden. Entsprechende Vereinbarungen können beispielsweise die Übertragung oder Einräumung von Nutzungsrechten an die sammlungsverwaltende Institution vorsehen.
 
@@ -1421,7 +1421,126 @@ Auch bei der Erstellung eines Digitalisats können eigene Rechte entstehen. Wer 
 
 ## 6. Technische Eigenschaften und Dateiformate digitaler Reproduktionen
 
+**Auswahl nachhaltiger Dateiformate**
+
+Die Wahl geeigneter Dateiformate ist eine wichtige Voraussetzung dafür, dass digitale Sammlungsdaten langfristig erhalten und nachgenutzt werden können. Bereits bei der Planung eines Digitalisierungsprojekts sollte deshalb berücksichtigt werden, in welchen Formaten die entstehenden Daten gespeichert und ausgegeben werden.
+
+Nicht jedes Dateiformat eignet sich gleichermaßen für die langfristige Speicherung. Proprietäre Formate können beispielsweise an bestimmte Software oder Hersteller gebunden sein. Werden Programme nicht mehr weiterentwickelt oder unterstützt, kann der Zugriff auf die darin gespeicherten Daten erschwert werden. Auch starke Datenkompression kann dazu führen, dass Informationen unwiederbringlich verloren gehen.
+
+Für einen möglichst nachhaltigen Datenoutput sollten daher Formate bevorzugt werden, die langfristig verfügbar, technisch nachvollziehbar und unabhängig von einzelnen Softwareprodukten nutzbar sind.
+
+<br>
+
+**Kriterien für geeignete Dateiformate**
+
+Geeignete Formate sollten möglichst:
+
+- **weit verbreitet und standardisiert** sein
+- **offen dokumentiert** sein
+- **softwareunabhängig** genutzt werden können
+- **verlustfreie oder keine Kompression** verwenden
+- **einfach dekodierbar** sein
+- **langfristig verfügbar und nachnutzbar** bleiben
+
+<br>
+
+> **Merke**
+>
+> Die Entscheidung für ein Dateiformat ist nicht nur eine technische Frage. Sie beeinflusst maßgeblich, wie gut digitale Sammlungsdaten langfristig erhalten, zugänglich gemacht und weiterverwendet werden können.
+
+<br>
+
+Richtlinien für nachhaltigen Datenoutput werden in regelmäßigen Abständen überarbeitet und aktualisiert. Es ist zu empfehlen diese immer wieder zu überprüfen. Quellen:
+
+- Altenhöner, R., Berger, A., Bracht, C., Klimpel, P., Meyer, S., Neuburger, A., Stäcker, T., & Stein, R. (2023). [DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022](https://doi.org/10.5281/zenodo.7435724). Zenodo.
+
+- [Library of Congress, Recommended Formats Statement](https://www.loc.gov/preservation/resources/rfs/stillimg.html)
+
+- [IANUS – Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community](https://ianus-fdz.de/it-empfehlungen/)
+
+
+
 ### Eigenschaften und Formate 2D-Dateien
+
+
+Bei der Digitalisierung zweidimensionaler Sammlungsobjekte müssen verschiedene technische Eigenschaften berücksichtigt werden. Sie beeinflussen, wie detailgetreu ein Objekt digital erfasst wird und ob die erzeugten Dateien für eine langfristige Archivierung oder die Online-Bereitstellung geeignet sind.
+
+<br>
+
+**Auflösung**
+
+Die Auflösung bestimmt, wie viele Bildpunkte zur Darstellung eines Objekts zur Verfügung stehen. Sie sollte so gewählt werden, dass auch kleinste relevante Details in der Archivdatei gut erkennbar bleiben. Als Richtwert wird eine Auflösung von mindestens **300 ppi (Pixel per Inch)** empfohlen. Ein zusätzlicher Qualitätscheck kann darin bestehen, die Aufnahme auf ein Viertel ihrer ursprünglichen Größe zu verkleinern und zu prüfen, ob die relevanten Details weiterhin ausreichend sichtbar sind.
+
+<br>
+
+**Farbtiefe und Farbmodus**
+
+Für die Sicherung des digitalen Masters wird eine Farbtiefe von **16 Bit im RGB-Farbmodus** empfohlen. Dadurch können zahlreiche Farb- und Helligkeitsabstufungen erfasst und für spätere Bearbeitungen erhalten werden.
+
+<br>
+
+**Dateiformate für die Archivierung**
+
+Für die Speicherung des digitalen Masters eignen sich insbesondere:
+
+- **TIFF:** Unkomprimiertes Baseline-TIFF ist eine verbreitete Möglichkeit zur verlustfreien Speicherung.
+- **TIFF-LZW:** Verwendet eine verlustfreie Kompression und reduziert dadurch die Dateigröße.
+- **JPEG 2000:** Kann ebenfalls verlustfrei gespeichert werden.
+
+Generell sind unkomprimierte oder verlustfrei komprimierte Formate zu bevorzugen, damit keine Bildinformationen durch die Speicherung verloren gehen.
+
+<br>
+
+**Umgang mit RAW-Dateien**
+
+RAW-Dateien enthalten die ursprünglichen, weitgehend unbearbeiteten Bilddaten der Kamera. Sie sollten zusätzlich zum digitalen Master gesichert werden, da sie die ursprüngliche Bildinformation bewahren und eine erneute Entwicklung der Aufnahme ermöglichen.
+
+Dabei ist zu beachten, dass RAW-Formate häufig herstellerspezifisch sind und ihre langfristige Nutzbarkeit von der Unterstützung durch entsprechende Software abhängen kann. Das kameraunabhängige Format **DNG (Digital Negative)** ist hingegen öffentlich dokumentiert und stellt eine standardisierte Alternative zu vielen herstellerspezifischen RAW-Formaten dar. Während die Library of Congress DNG als akzeptables Format führt, hält die DFG das Format aufgrund der gringen Verbreitung als ungeeignet.
+
+<br>
+
+**Dateiformate für die Online-Bereitstellung**
+
+Für die Online-Publikation eignen sich aufgrund ihrer weiten Verbreitung insbesondere:
+
+- **JPEG:** Gut geeignet für Fotografien und Bilder mit vielen Farbverläufen; verwendet verlustbehaftete Kompression.
+- **PNG:** Verlustfrei und besonders geeignet für Grafiken, Diagramme und Bilder mit transparenten Bereichen.
+
+<br>
+
+**Ein PDF ist nicht FAIR**
+
+- **PDF (Portable Document Format):**
+  - Plattformunabhängiges, offenes Dateiformat; Version 1.7 wurde 2008 als ISO-Standard zertifiziert.
+  - Dateiinhalte können unabhängig vom Betriebssystem und der ursprünglichen Software dargestellt werden.
+  - Nachträgliche Bearbeitung ist begrenzt; Nachnutzung ohne Verluste ist kaum möglich. PDF entspricht nicht den FAIR-Prinzipien.
+
+<br>
+
+<style>
+.orange-table th {
+  background-color: #FFA933 !important;
+  color: #222222 !important;
+}
+</style>
+
+<table class="orange-table">
+
+| **Dateiformat** | **Archiv** | **Nutzungsdatei** | **Eigenschaften und Hinweise** |
+|:---|:---:|:---:|:---|
+| **TIFF** | ja | ja | Hat sich als einer der wichtigsten Standards etabliert |
+| **JPEG 2000** | nein | ja | Verlustfrei komprimierbar, bessere Qualität als JPEG; geringe Kompatibilität mit Webbrowsern, teilweise nicht lizenzfrei, sehr komplex und wenig verbreitet |
+| **JPEG** | nein | ja | Komprimiert mit Qualitätsverlust |
+| **PDF/A** | ja | ja | Für die Archivierung geeignet, entspricht aber nicht den FAIR-Prinzipien |
+| **RAW-Dateien** | nein | nein | Proprietär, enthalten alle Bildinformationen; sollten als Sicherungskopie gespeichert werden, am besten als DNG |
+| **PNG** | ja | ja | Verlustfreie Komprimierung; geeignet für Grafiken, Diagramme und Screenshots mit transparentem Hintergrund, nicht für Fotos |
+</table>
+
+<br>
+
+> **Merke**
+>
+> Für die Archivierung sollte ein möglichst hochwertiges Master in einem geeigneten TIFF- oder anderen verlustfreien Format erhalten bleiben. Für die Online-Bereitstellung können daraus kleinere und zweckmäßig komprimierte Nutzungskopien erstellt werden.
 
 ### Eigenschaften und Fotmate 3D-Dateien
 
