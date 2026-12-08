@@ -1289,6 +1289,46 @@ Die Nutzungskopie (NK) wird für einen konkreten Verwendungszweck erstellt. Sie 
 
 ### Management von 3D-Digitalisaten
 
+
+Bei der Erstellung von 3D-Digitalisaten entstehen zahlreiche Dateien, die unterschiedliche Funktionen innerhalb des Digitalisierungsprozesses erfüllen. Dazu gehören beispielsweise die ursprünglichen Fotoaufnahmen, Rohdaten aus der Photogrammetrie, berechnete 3D-Modelle sowie verschiedene bearbeitete und exportierte Versionen.
+
+Ein strukturiertes Management dieser Dateien ist wichtig, um die einzelnen Arbeitsschritte nachvollziehbar zu dokumentieren, die Ausgangsdaten zu erhalten und die verschiedenen Modellversionen langfristig verfügbar zu halten.
+
+<br>
+
+**Inputdaten**
+
+Als Inputdaten dienen zunächst die Projektinformationen und die fotografischen Aufnahmen des Objekts. Bei einer photogrammetrischen Digitalisierung können dies beispielsweise RAW-Dateien und JPEG-Aufnahmen sein. Sie bilden die Grundlage für die Berechnung des 3D-Modells und sollten unverändert aufbewahrt werden.
+
+<br>
+
+**Outputdaten und Exportdateien**
+
+Im Verlauf der Verarbeitung entstehen unterschiedliche 3D-Dateien. Dazu zählen beispielsweise:
+
+- **Hochauflösende, unbearbeitete Modelle:** möglichst vollständige Ergebnisse der Berechnung
+- **Hochauflösende, bearbeitete Modelle:** bereinigte oder optimierte Versionen
+- **Kleinere, bearbeitete Modelle:** hinsichtlich Geometrie und Dateigröße reduzierte Versionen
+- **Arbeitskopien:** Dateien für weitere Bearbeitungsschritte
+
+<br>
+
+**Dateiformate und Archivierung**
+
+Für die langfristige Speicherung und spätere Weiterverarbeitung sollten geeignete Dateiformate gewählt werden. Je nach Anforderungen und Modellbestandteilen kommen beispielsweise X3D, OBJ oder STL infrage. Dabei ist zu beachten, dass die Formate unterschiedliche Eigenschaften besitzen: Während OBJ beispielsweise Texturinformationen unterstützen kann, speichert STL in der Regel nur die Geometrie eines Modells.
+
+<br>
+
+**Dokumentation und Bereitstellung**
+
+Neben den Dateien selbst sollten auch wichtige Informationen zum Digitalisierungsprozess dokumentiert werden. Dazu gehören beispielsweise die verwendete Aufnahmetechnik, eingesetzte Software, Verarbeitungsschritte und verwendete Exportformate. Für die Veröffentlichung oder Vermittlung können zusätzlich kleinere und optimierte Modelle erstellt werden, die sich für Webseiten oder 3D-Viewer eignen.
+
+<br>
+
+> **Merke**
+>
+> Bei der 3D-Digitalisierung entstehen unterschiedliche Dateien und Modellversionen. Die ursprünglichen Aufnahmen und Rohdaten sollten ebenso nachvollziehbar aufbewahrt werden wie die daraus berechneten und bearbeiteten Modelle. So bleiben die Ergebnisse reproduzierbar und für unterschiedliche Nutzungsszenarien verfügbar.
+
 ### Management von AV-Dateien
 
 ### Rechtemanagement
