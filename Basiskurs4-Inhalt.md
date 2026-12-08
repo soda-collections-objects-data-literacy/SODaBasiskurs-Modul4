@@ -1599,6 +1599,115 @@ Die Qualität und Größe audiovisueller Dateien wird durch verschiedene technis
 
 Je nach Verwendungszweck müssen diese Parameter unterschiedlich gewählt werden. Während für die langfristige Archivierung eine möglichst hohe Qualität und geringe Kompression angestrebt wird, können für die Bereitstellung im Web kleinere und stärker komprimierte Dateien sinnvoll sein.
 
+<br>
+
+**Dateiformate audiovisueller Digitalisate**
+
+<div style="float:right;width:40%;margin:0px 0px 20px 20px;">
+    <img src="img/container-avi-matroska_wikimedia.png" alt="Vergleich des Aufbaus einer AVI-Datei und einer Datei mit Matroska-Container" style="width:100%;"/>
+    <p style="text-align:center;font-size:0.8em">Vergleich des Aufbaus einer AVI-Datei und einer Datei mit Matroska-Container. Ernst Rohlicek jun. ernst.rohlicek@reflex.at, CC BY-SA 2.5, via Wikimedia Commons.
+    </p>
+</div>
+
+Audio- und Videodigitalisate werden häufig in sogenannten **Containern** gespeichert. Ein Container ist eine Art Verpackung, in der verschiedene Bestandteile einer Audio- oder Videodatei zusammengeführt werden können. Dazu gehören beispielsweise:
+
+- Audio- und Videospuren
+- Mehrsprachige Audiospuren
+- Untertiteldateien
+- Weitere Metadaten
+
+<br>
+
+**Containerformate für Video**
+
+Je nach Verwendungszweck können unterschiedliche Containerformate eingesetzt werden. Für die Archivierung und die Online-Bereitstellung können dabei verschiedene Dateiversionen und Container angelegt werden.
+
+Zu den gängigen Videocontainern gehören:
+
+- **MP4 (.mp4):** MPEG-4 Part 14, weit verbreitet und für die Online-Bereitstellung geeignet
+- **QuickTime (.mov):** Containerformat von Apple, häufig in professionellen Video-Workflows verwendet
+- **WMV (.wmv):** Windows Media Video, ein von Microsoft entwickeltes Format
+- **AVI (.avi):** Audio-Video Interleave, ein älteres, weit verbreitetes Containerformat
+- **FLV (.flv):** Flash-Video, ein Format, das früher insbesondere für Webvideos genutzt wurde
+- **Matroska (.mkv):** Offenes Containerformat, das zahlreiche Audio- und Videocodecs sowie Untertitel und Metadaten unterstützt
+
+<br>
+
+**Audioformate für Nutzungsderivate**
+
+Für die Online-Bereitstellung und das Streaming von Audiodateien stehen verschiedene komprimierte Formate zur Verfügung. Dazu gehören beispielsweise:
+
+- **MP3:** MPEG-2 Audio Layer III, weit verbreitetes Format mit verlustbehafteter Kompression
+- **AAC:** Advanced Audio Coding, effizientes Kompressionsverfahren für Audiodaten
+- **Vorbis:** Offenes Audioformat mit verlustbehafteter Kompression
+- **Opus:** Offenes, besonders für Streaming und Sprachübertragung geeignetes Audioformat
+
+<small>Quelle: Dresen, C., Klindt, M. (2022), Eine kleine Handreichung zur Digitalisierung von Audio- und Videomaterial. digiS, Forschungs- und Kompetenzzentrum Digitalisierung Berlin (Hrsg.). URN: urn:nbn:de:0297-zib-86526</small>
+
+<br>
+
+> **Merke**
+>
+> Containerformat und Codec erfüllen unterschiedliche Aufgaben: Der Container bündelt Audio- und Videospuren, Untertitel und Metadaten. Der Codec legt fest, wie Bild- und Toninformationen kodiert und gegebenenfalls komprimiert werden. Für die Archivierung und die Online-Bereitstellung sollten daher jeweils geeignete Kombinationen aus Container und Codec gewählt werden.
+
+
+#### Dateiformate für Bereitstellung ud Archivierung
+
+Bei audiovisuellen Digitalisaten muss zwischen Formaten für die langfristige Archivierung und Formaten für die öffentliche Bereitstellung unterschieden werden. Während bei Archivmasterdateien der möglichst verlustfreie Erhalt der Bild- und Toninformationen im Vordergrund steht, werden für die Online-Nutzung häufig stärker komprimierte und besser zugängliche Dateiversionen erzeugt.
+
+<br>
+
+**Bereitstellung für die Öffentlichkeit**
+
+Für die öffentliche Bereitstellung empfiehlt die Deutsche Forschungsgemeinschaft (DFG) als Mindeststandard:
+
+- **MP3 (Audio):** Weit verbreitetes Audioformat mit verlustbehafteter Kompression
+- **MP4 (Video):** Weit verbreiteter Container für Video- und Audiospuren, häufig mit H.264-Video und AAC-Audio
+
+Für die Bereitstellung können darüber hinaus weitere Codecs eingesetzt werden. Dazu gehören beispielsweise:
+
+- **H.264 / AVC:** Weit verbreiteter Videocodec, auch als Intra-Frame-Variante verfügbar
+- **H.265 / HEVC:** Effizienter Videocodec, der eine stärkere Kompression bei vergleichbarer Bildqualität ermöglicht
+- **ProRes 422:** Hochwertiger Codec, der insbesondere in professionellen Video-Workflows eingesetzt wird
+
+Die Auswahl sollte sich an der gewünschten Bild- und Tonqualität, der Dateigröße und der Kompatibilität mit den verwendeten Wiedergabesystemen orientieren.
+
+<br>
+
+🟠 **Archivierung von Audiodateien**
+
+Für die langfristige Archivierung von Audiodigitalisaten eignen sich insbesondere:
+
+- **WAVE (PCM):** Unkomprimiertes Audioformat, das sich als Archivierungsformat etabliert hat
+- **Broadcast Wave Format (BWF):** Erweiterung des WAVE-Formats, die zusätzliche Metadaten in die Datei einbetten kann
+- **FLAC:** Verlustfrei komprimiertes Audioformat, das die Dateigröße reduziert, ohne Informationen zu verlieren
+
+Bei der Digitalisierung sollten möglichst die ursprüngliche Abtastrate und Bittiefe erhalten bleiben. Hochauflösende Audioformate können beispielsweise auf PCM mit 96 kHz und 24 Bit oder höher basieren.
+
+<br>
+
+🟠 **Archivierung von Film- und Videodateien**
+
+Für die Archivierung von Videodigitalisaten gibt es bislang keine einheitliche, allgemein verbindliche Formatempfehlung. Die DFG empfiehlt jedoch, auf offene und möglichst lizenzfreie Formate zu achten.
+
+Die Library of Congress nennt unter anderem folgende Formate und Kombinationen als geeignete Optionen:
+
+- **FFV1 in Matroska (.mkv):** Verlustfreie Videokompression, besonders für die Langzeitarchivierung geeignet
+- **ProRes im QuickTime-Container (.mov):** Hochwertiges Format für professionelle Produktions- und Archivierungsworkflows
+- **MPEG-2:** Etabliertes Videokompressionsverfahren
+- **MXF:** Containerformat, das unter anderem für professionelle Produktions- und Archivierungsworkflows eingesetzt wird
+
+Bei der Auswahl sollten auch technische Eigenschaften wie Auflösung, Bildrate, Farbtiefe und Farbabtastung berücksichtigt und dokumentiert werden.
+
+<br>
+
+> **Merke**
+>
+> Für die Archivierung sollten möglichst hochwertige und verlustfreie oder verlustfrei komprimierte Dateien erhalten bleiben. Für die öffentliche Bereitstellung werden daraus geeignete, stärker komprimierte Nutzungsderivate erstellt. Dabei ist immer zwischen Containerformat und Codec zu unterscheiden.
+<br>
+
+
+
 ### Eigenschaften und Formate OCR/HTR
 
 ## 7. Metdadaten digitaler Reproduktionen
