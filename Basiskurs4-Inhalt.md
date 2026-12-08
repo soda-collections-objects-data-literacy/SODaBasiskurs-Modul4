@@ -1939,6 +1939,73 @@ Die Transkriptionsdatei sollte immer gemeinsam mit dem Bild der zugehörigen Ori
 >
 > Bewahren Sie nicht nur den erkannten Text, sondern auch die zugehörige Bildvorlage und die strukturellen Informationen auf. So bleiben Transkriptionen überprüfbar und können für weitere Forschungs- und Nachnutzungsszenarien verwendet werden.
 
+### Aufgabe 6
+
+**Welches Dateiformat ist langfristig geeignet?**
+
+Ein Museum plant die Digitalisierung einer umfangreichen Fotosammlung. Die Dateien sollen langfristig archiviert und später möglichst unabhängig von bestimmter Software weiterverarbeitet werden können.
+
+**Welche Eigenschaften sollte das bevorzugte Archivformat möglichst aufweisen?** (Mehrere Antworten sind richtig.)
+
+- [[X]] Es sollte offen dokumentiert und möglichst weit verbreitet sein.
+- [[X]] Es sollte möglichst softwareunabhängig nutzbar sein.
+- [[X]] Es sollte verlustfrei oder unkomprimiert speichern können.
+- [[X]] Es sollte langfristig verfügbar und einfach dekodierbar sein.
+- [[ ]] Es sollte möglichst stark komprimieren, auch wenn dabei Bildinformationen verloren gehen.
+- [[ ]] Es sollte ausschließlich mit einer bestimmten kommerziellen Software geöffnet werden können.
+
+<br>
+
+**Ein digitales Bild für Archiv und Web**
+
+Eine historische Seekarte soll digitalisiert werden. Die Karte enthält feine Linien, handschriftliche Ergänzungen und zahlreiche Farbabstufungen. Das Digitalisat soll sowohl langfristig archiviert als auch auf der Museumswebsite veröffentlicht werden.
+
+**Welche Vorgehensweise ist am sinnvollsten?**
+
+[( )] Die Karte wird mit geringer Auflösung und 8 Bit Farbtiefe aufgenommen. Die Datei wird als stark komprimiertes JPEG archiviert und unverändert auf der Website verwendet.
+
+[(X)] Die Karte wird mit ausreichend hoher Auflösung und 16 Bit Farbtiefe im RGB-Farbmodus aufgenommen. Ein hochwertiges Master wird verlustfrei als TIFF gespeichert. Für die Website wird daraus eine kleinere JPEG-Nutzungskopie erstellt.
+
+[( )] Die Karte wird ausschließlich als PNG gespeichert, da dieses Format für alle Arten von Fotografien und Scans grundsätzlich das beste Archivformat ist.
+
+[( )] Die Karte wird als RAW-Datei gespeichert. Eine zusätzliche Archivdatei ist nicht notwendig, da RAW grundsätzlich langfristig softwareunabhängig nutzbar ist.
+
+<br>
+
+**Aufgabe: Archivformat oder Nutzungsformat?**
+
+Ordnen Sie den Dateiformaten ihre typischen Eigenschaften zu.
+
+**TIFF-LZW**
+
+[->[ Verlustbehaftete Komprimierung | (Verlustfreie Komprimierung) | Proprietäres Kameraformat | Für Grafiken mit Transparenz geeignet ]]
+
+**JPEG**
+
+[->[ (Verlustbehaftete Komprimierung) | Verlustfreie Komprimierung | Proprietäres Kameraformat | Für Grafiken mit Transparenz geeignet ]]
+
+**RAW**
+
+[->[ Verlustbehaftete Komprimierung | Verlustfreie Komprimierung | (Proprietäres Kameraformat) | Für Grafiken mit Transparenz geeignet ]]
+
+**PNG**
+
+[->[ Verlustbehaftete Komprimierung | Verlustfreie Komprimierung | Proprietäres Kameraformat | (Für Grafiken mit Transparenz geeignet) ]]
+***
+
+**Auswertung**
+
+- **TIFF-LZW** reduziert die Dateigröße durch verlustfreie Kompression.
+- **JPEG** verwendet verlustbehaftete Kompression und eignet sich besonders für die Online-Bereitstellung von Fotografien.
+- **RAW** enthält weitgehend unbearbeitete Kameradaten und ist häufig an herstellerspezifische Formate gebunden.
+- **PNG** speichert verlustfrei und eignet sich besonders für Grafiken, Diagramme und Bilder mit transparenten Bereichen.
+
+Die Eignung eines Formats hängt immer vom Verwendungszweck ab. Archivierung und Online-Bereitstellung müssen nicht mit derselben Datei erfolgen.
+
+***
+
+
+
 ## 7. Metdadaten digitaler Reproduktionen
 
 
