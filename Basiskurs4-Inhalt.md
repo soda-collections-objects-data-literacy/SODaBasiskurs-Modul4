@@ -1603,7 +1603,7 @@ Je nach Verwendungszweck müssen diese Parameter unterschiedlich gewählt werden
 
 **Dateiformate audiovisueller Digitalisate**
 
-<div style="float:right;width:40%;margin:0px 0px 20px 20px;">
+<div style="float:right;width:50%;margin:0px 0px 20px 20px;">
     <img src="img/container-avi-matroska_wikimedia.png" alt="Vergleich des Aufbaus einer AVI-Datei und einer Datei mit Matroska-Container" style="width:100%;"/>
     <p style="text-align:center;font-size:0.8em">Vergleich des Aufbaus einer AVI-Datei und einer Datei mit Matroska-Container. Ernst Rohlicek jun. ernst.rohlicek@reflex.at, CC BY-SA 2.5, via Wikimedia Commons.
     </p>
@@ -1651,13 +1651,13 @@ Für die Online-Bereitstellung und das Streaming von Audiodateien stehen verschi
 > Containerformat und Codec erfüllen unterschiedliche Aufgaben: Der Container bündelt Audio- und Videospuren, Untertitel und Metadaten. Der Codec legt fest, wie Bild- und Toninformationen kodiert und gegebenenfalls komprimiert werden. Für die Archivierung und die Online-Bereitstellung sollten daher jeweils geeignete Kombinationen aus Container und Codec gewählt werden.
 
 
-#### Dateiformate für Bereitstellung ud Archivierung
+#### Dateiformate für Bereitstellung und Archivierung
 
 Bei audiovisuellen Digitalisaten muss zwischen Formaten für die langfristige Archivierung und Formaten für die öffentliche Bereitstellung unterschieden werden. Während bei Archivmasterdateien der möglichst verlustfreie Erhalt der Bild- und Toninformationen im Vordergrund steht, werden für die Online-Nutzung häufig stärker komprimierte und besser zugängliche Dateiversionen erzeugt.
 
 <br>
 
-**Bereitstellung für die Öffentlichkeit**
+🟠 **Bereitstellung für die Öffentlichkeit**
 
 Für die öffentliche Bereitstellung empfiehlt die Deutsche Forschungsgemeinschaft (DFG) als Mindeststandard:
 
@@ -1732,20 +1732,20 @@ Die Transkriptionsdatei sollte immer gemeinsam mit dem Bild der zugehörigen Ori
 
 
 > „Metadaten machen die fachlich oder organisatorisch notwendigen Kontextinformationen explizit und dienen zur Auffindung von relevanten Informationen, deren Identifikation, deren Auswahl und Verwaltung. Beispielsweise sind Fotos nur anhand der mit ihnen assoziierten beschreibenden Metadaten effizient durchsuch- und auffindbar oder Karten nur dank einer Maßstabsangabe und einer aussagekräftigen Legende wissenschaftlich nutzbar.“
+>
+> -- Bibby, D., Gerth, Ph. et al.: *IANUS. Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community. [Dokumentation mit Metadaten](https://ianus-fdz.de/it-empfehlungen/projektphasen/dokumentation/dokumentation-der-metadaten).* CC BY-SA 4.0.
 
-> Bibby, D., Gerth, Ph. et al.: *IANUS. Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community. Dokumentation mit Metadaten.* CC BY-SA 4.0.
-
-> [Quelle: IANUS – Dokumentation mit Metadaten](https://ianus-fdz.de/it-empfehlungen/projektphasen/dokumentation/dokumentation-der-metadaten)
 
 <br>
 
-**Metadaten zu Digitalisaten**
 
 Bei der Digitalisierung von Sammlungsobjekten entstehen nicht nur digitale Abbildungen, Audio- oder Videodateien, sondern auch Informationen, die diese Dateien näher beschreiben und in ihren fachlichen und organisatorischen Zusammenhang einordnen. Diese Informationen werden als **Metadaten** bezeichnet.
 
 Metadaten dokumentieren beispielsweise, welches Objekt digitalisiert wurde, wie das Digitalisat entstanden ist, welche Bestandteile es umfasst und unter welchen Bedingungen es genutzt werden darf. Sie ermöglichen es, Digitalisate eindeutig zu identifizieren, gezielt aufzufinden, zu verwalten und langfristig nachzunutzen.
 
 Für die Dokumentation von Digitalisaten lassen sich verschiedene Arten von Metadaten unterscheiden:
+
+<br>
 
 **Deskriptive Metadaten**
 
@@ -1770,78 +1770,49 @@ Enthalten Informationen zur Verwaltung und Nutzung eines Digitalisats. Dazu zäh
 Dokumentieren die technischen Eigenschaften eines Digitalisats und seiner Erstellung. Dazu gehören beispielsweise Angaben zur verwendeten Hard- und Software, zur Auflösung und Farbtiefe sowie zur eingesetzten Komprimierungsart.
 
 
+### Metadaten je nach Digitalisattyp
+
+Welche Metadaten besonders relevant sind und wie sie gespeichert werden, hängt auch vom Typ des Digitalisats ab. Für Bilddateien, 3D-Modelle und audiovisuelle Medien gibt es unterschiedliche Möglichkeiten und Anforderungen.
+
+<br>
+
+**Bilddateien**
+
+Bilddateien können bereits bei der Aufnahme automatisch technische Metadaten enthalten. Digitalkameras speichern beispielsweise Angaben zum Kameramodell, zur Belichtungszeit oder zur Brennweite. Diese Informationen werden häufig als **EXIF-Daten** bezeichnet. Ergänzend können über IPTC-Felder weitere Informationen, etwa zu Urheber:innen oder Bildbeschreibungen, hinterlegt werden. Zum Auslesen und Bearbeiten dieser Metadaten wird in der Regel eine geeignete Software benötigt.
+
+Es empfiehlt sich, Metadaten nicht ausschließlich in der Bilddatei zu speichern, sondern sie zusätzlich in einer strukturierten Form zu sichern. Dafür eignet sich beispielsweise **XMP (Extensible Metadata Platform)**, ein Format zur Speicherung und zum Austausch von Metadaten. Alternativ oder ergänzend können die Informationen in einer Datenbank erfasst und mit den deskriptiven Angaben zum Sammlungsobjekt verknüpft werden.
+
+<br>
+
+**3D-Digitalisate**
+
+Für 3D-Digitalisate gibt es bislang keine allgemein etablierte, übergreifende Standardisierung der Metadaten. Die Dokumentation sollte daher neben den beschreibenden Angaben zum Objekt auch Informationen zum Aufnahme- und Berechnungsverfahren, zur verwendeten Hard- und Software sowie zu den erzeugten Modelldateien umfassen.
+
+Ein besonders umfassendes Beispiel für ein Metadatenmodell ist das **[Smithsonian Institution 3D Metadata Model](https://dpo.si.edu/sites/default/files/resources/Smithsonian%20Institution%203D%20Metadata%20Model%20-%20Overview%20Document%20v0.6.pdf)**. Es bietet eine Orientierung für die strukturierte Beschreibung und Dokumentation von 3D-Digitalisaten.
+
+<br>
+
+**Audiovisuelle Medien**
+
+Bei audiovisuellen Digitalisaten sind insbesondere technische Metadaten wichtig. Sie sollten Informationen zum Containerformat, zu den enthaltenen Datenströmen (z. B. Video- und Audiospuren), zu den verwendeten Codecs und zu den Kodierparametern umfassen.
+
+Zusätzlich empfiehlt es sich, die Länge und den Speicherbedarf sowohl der Archivkopien als auch gegebenenfalls der daraus erzeugten Nutzungsderivate in der eigenen Erschließung zu dokumentieren. Deskriptive Metadaten können teilweise direkt in die Containerdateien eingebettet werden. Für eine umfassende und langfristig nachvollziehbare Erschließung sollten sie jedoch zusätzlich in einer Datenbank erfasst und mit den jeweiligen Dateien verknüpft werden.
+
+<br>
+
+> **Merke**
+>
+> Automatisch in Dateien eingebettete Metadaten sind eine hilfreiche Informationsquelle, ersetzen aber keine systematische Erschließung. Sichern Sie relevante Angaben zusätzlich in einer geeigneten Datenbank oder einem strukturierten Metadatenformat und verknüpfen Sie diese eindeutig mit dem Sammlungsobjekt und seinen Digitalisaten.
 
 ## Verwendete Ressourcen und weiterführende Literatur
 
-**Digitale Langzeitarchivierung**
 
-- Heseler, J., Büttner, A., & Arnold, M. (2024). [Grundlagen der digitalen Langzeitarchivierung: Eine Handreichung zur digitalen Langzeitarchivierung aus Perspektive der NFDI4Culture Community](https://doi.org/10.5281/zenodo.10281971). Aufgabenbereich Datenpublikation und Langzeitarchivierung (TA4).
-
-- Altenhöner, R., Berger, A., Bracht, C., Klimpel, P., Meyer, S., Neuburger, A., Stäcker, T., & Stein, R. (2022). [DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022](https://doi.org/10.5281/zenodo.7435724). Zenodo.
-
-- Library of Congress: [Recommended Formats Statement](https://www.loc.gov/preservation/resources/rfs/stillimg.html).
-
-- IANUS: [IT-Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community](https://ianus-fdz.de/it-empfehlungen/).
-
-- SLUB Dresden (2021). [Langzeitarchivfähige Dateiformate](https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_langzeitarchivfaehige_Dateiformate_v2.0.pdf). SLUB Dresden.
-
-- Community Standards for 3D Data Preservation (CS3DP): [CS3DP – Books and Resources](https://cs3dp.org/books/).
-
-- nestor – Kompetenznetzwerk Langzeitarchivierung und Langzeitverfügbarkeit digitaler Ressourcen in Deutschland e. V.: [nestor](https://www.langzeitarchivierung.de/Webs/nestor/DE/Home/home_node.html).
-
-- nestor-Arbeitsgruppe (2013, 27. August). [Referenzmodell für ein Offenes Archiv-Informations-System – Deutsche Übersetzung 2.0](http://d-nb.info/104761314X/34).
-
-**Publikation nach FAIR-Prinzipien**
-
-- Kailus, A. (2023). [Guideline for a FAIR Management of Cultural Research Data](https://doi.org/10.5281/zenodo.17055222). NFDI4Culture.
-
-- Schmidt, A. (2020). [Museum Studies – Modul Sammeln – Online Sammlungen: Lerneinheit Datenstandards und technische Voraussetzungen](http://hdl.handle.net/10900.3/OER_BQLEQRMT).
-
-**Minimaldatensatz und kontrollierte Vokabulare**
-
-- AG Minimaldatensatz, Marchini, C., Ando, M., Bernhard, A.-M., Böhm, E., Diepenbrock, N., Frech, A., Götsch, S., Gerber, A., Gnyp, A., Greisinger, S., Grotrian, E., von Hagel, F., Kailus, A., Koch, A.-K., Krause, C., Kudlinski, V., Nowicki, A.-L., Purschwitz, A., … Wassermann, S. (2025). [Minimaldatensatz-Empfehlung für Museen und Sammlungen (MDS v1.1)](https://doi.org/10.5281/zenodo.17275487). Zenodo.
-
-- Frech, A., Gerber, A., Gnyp, A., Götsch, S., von Hagel, F., Kailus, A., Reichert, R., Schäfer, D., & Schlösser, M. (2025). [FAIRe Vokabulare und Normdaten für Museen und Sammlungen (v. 1.0)](https://doi.org/10.5281/zenodo.17950403). NFDI4Culture.
-
-- Gnyp, A. (2025, 17. Juni). [Relevanz und Anwendung von kontrollierten Vokabularen und Normdaten in der Sammlungserschließung](https://doi.org/10.5281/zenodo.15683154). Zenodo.
-
-**LIDO**
-
-- Fichtl, B. (2024). [LIDO Training (1.1.0)](https://doi.org/10.5281/zenodo.13869331) [Data set]. NFDI4Culture.
-
-- ICOM CIDOC Documentation Standards Working Group: [LIDO – Lightweight Information Describing Objects: Overview](https://cidoc.mini.icom.museum/working-groups/lido/lido-overview/).
-
-**Linked Open Data**
-
-- [5-Star Open Data](https://5stardata.info/de/).
-
-- Bauer, F., & Kaltenböck, M. (2012). [Linked Open Data: The Essentials – A Quick Start Guide for Decision Makers](https://semantic-web.com/LOD-TheEssentials.pdf).
-
-- European Commission: [Linking data – what does it mean?](https://data.europa.eu/en/publications/datastories/linking-data-what-does-it-mean).
-
-**Sammlungen als Daten (Collections as Data)**
-
-- Wissenschaftsrat (2011). [Empfehlungen zu wissenschaftlichen Sammlungen als Forschungsinfrastrukturen](https://www.wissenschaftsrat.de/download/archiv/10464-11.html). Berlin.
-
-- Deutsche Forschungsgemeinschaft (2021). [Umgang mit Forschungsdaten](https://www.dfg.de/resource/blob/174732/forschungsdaten-checkliste-de.pdf).
-
-- Padilla, T., Allen, L., Frost, H., Potvin, S., Russey Roke, E., & Varner, S. (2019). [Santa Barbara Statement on Collections as Data – Always Already Computational: Collections as Data](https://doi.org/10.5281/zenodo.3066209).
-
-- Padilla, T., Scates Kettler, H., Varner, S., & Shorish, Y. (2023). [Vancouver Statement on Collections as Data](https://doi.org/10.5281/zenodo.8342171).
-
-- Candela, G., Sáez, M. D., Escobar Esteban, M. P., & Marco-Such, M. (2020). Reusing digital collections from GLAM institutions. *Journal of Information Science, 48*(2), 251–267. [https://doi.org/10.1177/0165551520950246](https://doi.org/10.1177/0165551520950246).
-
-- Lehmann, J., Federbusch, M., Labusch, K., & Neudecker, C. (2025). [Guidelines for the Publication of Cultural Data for AI Research (Version 1)](https://doi.org/10.5281/zenodo.15878098). Staatsbibliothek zu Berlin – Berlin State Library.
-
-- Dişli, M., Gabriëls, N., Chambers, S., Ames, S., Knazook, B., & Candela, G. (2025). Exploring the adoption of collections as data in the GLAM context. *Information Research: An International Electronic Journal, 30*(CoLIS), 65–77. [https://doi.org/10.47989/ir30CoLIS52252](https://doi.org/10.47989/ir30CoLIS52252).
-
-- Candela, G., Gabriëls, N., Chambers, S., et al. (2023). A checklist to publish collections as data in GLAM institutions. *Global Knowledge, Memory and Communication*. [https://doi.org/10.1108/GKMC-06-2023-0195](https://doi.org/10.1108/GKMC-06-2023-0195).
 
 ## Feedback und Informationen
 
 Vielen Dank für das Interesse am [SODa](https://sammlungen.io/) Angebot. Damit wir die Ressourcen verbessern und anpassen können, freuen wir uns über jegliche Art von Feedback:
 
-[**Feedback zum Selbstlernkurs "SODa Basiskurs, Modul 5"**](https://lime.sammlungen.io/index.php/667777?lang=de&newtest=Y&oer=Selbstlernkurs__SODa_Basiskurs__Modul_3)
+[**Feedback zum Selbstlernkurs "SODa Basiskurs, Modul 4"**](https://lime.sammlungen.io/index.php/667777?lang=de&newtest=Y&oer=Selbstlernkurs__SODa_Basiskurs__Modul_4)
 
 ---
 
@@ -1890,7 +1861,7 @@ Version: 1.0
 
 Datum: 2026-12-15
 
-Repository: https://github.com/soda-collections-objects-data-literacy/SODaBasiskurs-Modul5 
+Repository: https://github.com/soda-collections-objects-data-literacy/SODaBasiskurs-Modul4 
 
 ---
 
