@@ -1332,8 +1332,9 @@ Eine Sammlung möchte verschiedene Objekte aus seiner Sammlung digitalisieren. D
 - [( )] LiDAR
 - [( )] Structured-Light-Scanning
 
+<br>
 
-** 🚢 Zusatzaufgabe: Ein historisches Objekt digital erforschen
+**🚢 Zusatzaufgabe: Ein historisches Objekt digital erforschen**
 
 Ein Museum besitzt ein historisches Schiffsmodell aus dem 19. Jahrhundert. Es besteht aus Holz, Metall und Textilien. Das Modell weist zahlreiche Details auf: eine komplexe Takelage, bemalte Oberflächen, kleine Beschriftungen und bewegliche Elemente.
 
@@ -1345,10 +1346,10 @@ Wählen Sie für jedes Dokumentationsziel ein geeignetes Verfahren aus.
 
 | Dokumentationsziel | Geeignetes Verfahren |
 |---|---|
-| Gesamtansicht und Details des Modells | [[Fotografie]] |
-| Räumliche Darstellung des gesamten Modells | [[Photogrammetrie]] |
-| Sichtbarmachung feiner Oberflächenstrukturen und Gebrauchsspuren | [[RTI]] |
-| Automatische Erkennung der Beschriftungen auf dem Modell | [[OCR]] |
+| Gesamtansicht und Details des Modells | [[(Fotografie) | RTI | Scan]] |
+| Räumliche Darstellung des gesamten Modells | [[LIDAR | (Photogrammetrie) | Fotografie]] |
+| Sichtbarmachung feiner Oberflächenstrukturen und Gebrauchsspuren | [[Scan | OCR | (RTI)]] |
+| Automatische Erkennung der Inschrift auf dem Modell | [[(OCR) | HTR | Scan]] |
 
 **Teil 2: Welche Aussagen zur Planung des Projekts treffen zu?** (Mehrere Antworten sind richtig.)
 
@@ -1584,6 +1585,30 @@ Auch bei der Erstellung eines Digitalisats können eigene Rechte entstehen. Wer 
 
 - Leyrer, K. & Markert, M. (2026): [SODa Basiskurs – Modul 6: Ethische und rechtliche Herausforderungen bewältigen](https://doi.org/10.5281/zenodo.18758186).
 - Klimpel, P. (2022): *In Bewegung – Die Rechtsfibel für Digitalisierungsprojekte in Kulturerbeeinrichtungen*. Digitales Deutsches Frauenarchiv, digiS Forschungs- und Kompetenzzentrum Digitalisierung. [URN: urn:nbn:de:0297-zib-86485](https://nbn-resolving.org/urn:nbn:de:0297-zib-86485).
+
+### Aufgabe 5:
+
+
+Eine Sammlung hat eine historische Fotografie digitalisiert. Im Laufe des Projekts sind vier Dateiversionen entstanden:
+
+- **Datei A:** Hochauflösender, unbearbeiteter Scan in TIFF
+- **Datei B:** Farblich korrigierte Version des Scans in hoher Qualität
+- **Datei C:** Beschnittene und verkleinerte Datei für die interne Weiterverarbeitung
+- **Datei D:** Stark komprimierte JPEG-Datei für die Veröffentlichung auf der Museumswebsite
+
+Ordnen Sie den Dateien die passende Bezeichnung zu.
+
+[[ Masterdigitalisat | Arbeitsmaster | Arbeitskopie | Nutzungskopie ]]
+| Datei A | (Masterdigitalisat) |
+| Datei B | (Arbeitsmaster) |
+| Datei C | (Arbeitskopie) |
+| Datei D | (Nutzungskopie) |
+
+***
+
+**Richtig!** Die vier Dateiversionen unterscheiden sich durch ihren Bearbeitungsstand und ihren Verwendungszweck. Das Masterdigitalisat bleibt möglichst unverändert erhalten. Ein Arbeitsmaster kann bereits gezielte Qualitätsanpassungen enthalten. Die Arbeitskopie dient der internen Weiterverarbeitung, während die Nutzungskopie für einen konkreten Zweck – beispielsweise die Veröffentlichung im Web – optimiert wird.
+
+***
 
 ## 6. Technische Eigenschaften und Dateiformate digitaler Reproduktionen
 
