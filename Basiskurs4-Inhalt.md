@@ -1378,6 +1378,47 @@ Dresen, C., Klindt, M. (2022): *Eine kleine Handreichung zur Digitalisierung von
 
 ### Rechtemanagement
 
+
+Bei der Digitalisierung von Sammlungsobjekten müssen nicht nur technische und organisatorische Aspekte berücksichtigt werden. Auch die rechtlichen Rahmenbedingungen sollten frühzeitig geklärt und dokumentiert werden.
+
+<br>
+
+**Rechte am Sammlungsobjekt**
+
+Bereits am physischen Objekt können unterschiedliche Rechte bestehen, die sich auch auf dessen Digitalisierung und Veröffentlichung auswirken können:
+
+- **Urheberrechte:** beispielsweise bei künstlerischen oder fotografischen Werken
+- **Persönlichkeitsrechte:** beispielsweise bei Fotografien oder audiovisuellen Aufnahmen von Personen
+- **Markenrechte:** beispielsweise bei geschützten Logos oder Kennzeichen
+
+Bestehende Rechte und mögliche Nutzungseinschränkungen sollten dokumentiert werden.
+
+<br>
+
+**Rechte am Digitalisat**
+
+Auch bei der Erstellung eines Digitalisats können eigene Rechte entstehen. Wer diese Rechte erhält und wie das Digitalisat anschließend genutzt werden darf, sollte möglichst vor Beginn der Digitalisierung vertraglich geregelt werden. Entsprechende Vereinbarungen können beispielsweise die Übertragung oder Einräumung von Nutzungsrechten an die sammlungsverwaltende Institution vorsehen.
+
+<br>
+
+**Vorlagen für Vereinbarungen zur Rechteübertragung**
+
+- [Thüringer Landes- und Universitätsbibliothek (ThULB): Vorlage zur Rechteübertragung](https://github.com/digiKulTh/Lehr-Lern-Materialien/blob/main/Lehrendenmaterial/Vorlage_Rechteübertragung.md)
+- [digiS Berlin: Vertragsvorlagen für Digitalisierungsprojekte](https://www.digis-berlin.de/wissenswertes/vertragsvorlagen/)
+
+<br>
+
+> **Merke**
+>
+> Rechtemanagement sollte von Anfang an Teil der Digitalisierungsplanung sein. Dokumentieren Sie sowohl bestehende Rechte am Original als auch Vereinbarungen zu den neu erstellten Digitalisaten.
+
+<br>
+
+**Weiterführende Informationen**
+
+- Leyrer, K. & Markert, M. (2026): [SODa Basiskurs – Modul 6: Ethische und rechtliche Herausforderungen bewältigen](https://doi.org/10.5281/zenodo.18758186).
+- Klimpel, P. (2022): *In Bewegung – Die Rechtsfibel für Digitalisierungsprojekte in Kulturerbeeinrichtungen*. Digitales Deutsches Frauenarchiv, digiS Forschungs- und Kompetenzzentrum Digitalisierung. [URN: urn:nbn:de:0297-zib-86485](https://nbn-resolving.org/urn:nbn:de:0297-zib-86485).
+
 ## 6. Technische Eigenschaften und Dateiformate digitaler Reproduktionen
 
 ### Eigenschaften und Formate 2D-Dateien
