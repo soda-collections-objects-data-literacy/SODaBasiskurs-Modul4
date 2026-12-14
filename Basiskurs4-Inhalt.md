@@ -1767,7 +1767,7 @@ Für die Online-Publikation eignen sich aufgrund ihrer weiten Verbreitung insbes
 | **JPEG 2000** | nein | ja | Verlustfrei komprimierbar, bessere Qualität als JPEG; geringe Kompatibilität mit Webbrowsern, teilweise nicht lizenzfrei, sehr komplex und wenig verbreitet |
 | **JPEG** | nein | ja | Komprimiert mit Qualitätsverlust |
 | **PDF/A** | ja | ja | Für die Archivierung geeignet, entspricht aber nicht den FAIR-Prinzipien |
-| **RAW-Dateien** | ja/nein | nein | Proprietär, enthalten alle Bildinformationen; sollten als Sicherungskopie gespeichert werden, für Archivierung am besten als DNG |
+| **RAW-Dateien** | ja/nein | nein | Proprietär, enthalten alle Bildinformationen; sollten als Sicherungskopie gespeichert werden, für Archivierung aber besser DNG, wenn RAW überhaupt archiviert werden solls|
 | **PNG** | ja | ja | Verlustfreie Komprimierung; geeignet für Grafiken, Diagramme und Screenshots mit transparentem Hintergrund, nicht für Fotos |
 </table>
 
