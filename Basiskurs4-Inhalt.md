@@ -78,7 +78,7 @@ Das Ergebnis ist ein digitales Abbild des ursprünglichen Objekts. Es kann gespe
 
 ### Digitization und Digitalization
 
-Die englischen Begriffe *Digitization* und *Digitalization* unterscheiden zwei Prozesse:
+Die englischen Begriffe *Digitization* und *Digitalization* werden oft synonym verwendet, unterscheiden aber zwei unterschiedliche Prozesse:
 
 | Begriff | Bedeutung |
 |---|---|
@@ -158,26 +158,30 @@ Ein Beispiel für einen **Digital Twin** ist die digitale Kreiselgeräte-Sammlun
 
 Eine Sammlung möchte ein historisches Navigationsinstrument digitalisieren. Das Team fotografiert das Objekt aus verschiedenen Perspektiven, erstellt ein 3D-Modell und ergänzt dieses um technische Angaben, historische Informationen und Ergebnisse einer CT-Untersuchung. Das Modell wird anschließend in eine digitale Sammlungsumgebung eingebunden und kann dort von Forschenden untersucht werden.
 
+<br>
+<br>
+
 **Welche der folgenden Aussagen treffen auf das Beispiel zu?** (Mehrere Antworten sind richtig.)
 
-- [X] Die Fotografien und das 3D-Modell sind digitale Repräsentationen des physischen Objekts.
-- [X] Die Übertragung der Informationen des analogen Objekts in digitale Dateien ist ein Beispiel für *Digitization*.
-- [X] Die Einbindung des Modells in die digitale Sammlungsumgebung kann Teil einer *Digitalization* sein.
-- [X] Das Modell kann als digitaler Zwilling verstanden werden, da es verschiedene digitale Informationen und Untersuchungsergebnisse miteinander verbindet.
-- [ ] Das 3D-Modell bildet das physische Objekt vollständig und in allen seinen Eigenschaften ab.
-- [ ] Bereits jede einzelne Fotografie eines Sammlungsobjekts ist ein digitaler Zwilling.
+- [[X]] Die Fotografien und das 3D-Modell sind digitale Repräsentationen des physischen Objekts.
+- [[X]] Die Übertragung der Informationen des analogen Objekts in digitale Dateien ist ein Beispiel für *Digitization*.
+- [[X]] Die Einbindung des Modells in die digitale Sammlungsumgebung kann Teil einer *Digitalization* sein.
+- [[X]] Das Modell kann als digitaler Zwilling verstanden werden, da es verschiedene digitale Informationen und Untersuchungsergebnisse miteinander verbindet.
+- [[ ]] Das 3D-Modell bildet das physische Objekt vollständig und in allen seinen Eigenschaften ab.
+- [[ ]] Bereits jede einzelne Fotografie eines Sammlungsobjekts ist ein digitaler Zwilling.
 
 ***
+
 **Richtig!** Die Fotografien und das 3D-Modell bilden unterschiedliche Eigenschaften des Instruments digital ab. Die Erstellung dieser Dateien ist *Digitization*. Werden digitale Technologien darüber hinaus genutzt, um Arbeitsprozesse zu verändern und Informationen systematisch miteinander zu verknüpfen, spricht man von *Digitalization*. Durch die Verbindung des 3D-Modells mit technischen, historischen und wissenschaftlichen Informationen entsteht eine besonders umfangreiche digitale Repräsentation, die als digitaler Zwilling bezeichnet werden kann.
 ***
 
 **Welche Aussagen zur Digitalisierung im Sammlungskontext treffen zu?** (Mehrere Antworten sind richtig.)
 
-- [X] Bei der Digitalisierung werden Informationen eines analogen Objekts in eine digitale Form übertragen.
-- [ ] Digitalisierung bedeutet ausschließlich, ein Objekt zu fotografieren.
-- [X] Die digitale Repräsentation kann gespeichert, vervielfältigt und über digitale Systeme zugänglich gemacht werden.
-- [X] Zur Digitalisierung gehören auch Planung, technische Verarbeitung und Dokumentation.
-- [ ] Ein Digitalisat bildet grundsätzlich alle Eigenschaften des ursprünglichen Objekts vollständig ab.
+- [[X]] Bei der Digitalisierung werden Informationen eines analogen Objekts in eine digitale Form übertragen.
+- [[ ]] Digitalisierung bedeutet ausschließlich, ein Objekt zu fotografieren.
+- [[X]] Die digitale Repräsentation kann gespeichert, vervielfältigt und über digitale Systeme zugänglich gemacht werden.
+- [[X]] Zur Digitalisierung gehören auch Planung, technische Verarbeitung und Dokumentation.
+- [[ ]] Ein Digitalisat bildet grundsätzlich alle Eigenschaften des ursprünglichen Objekts vollständig ab.
 
 ***
 Richtig! Digitalisierung umfasst die Übertragung analoger Informationen in eine digitale Form. Im Sammlungskontext gehören dazu auch die Planung, Erfassung, Verarbeitung und Dokumentation. Eine digitale Repräsentation bildet jedoch immer nur bestimmte Eigenschaften des Originals ab.
