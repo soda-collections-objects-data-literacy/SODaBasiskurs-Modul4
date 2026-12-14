@@ -31,9 +31,15 @@ Die Digitalisierung von Sammlungsobjekten eröffnet neue Möglichkeiten für Dok
 
 Damit Digitalisate langfristig nutzbar sind, müssen Digitalisierungsprojekte sorgfältig geplant werden. Dabei spielen die Auswahl geeigneter Verfahren, technische Eigenschaften, Dateiformate und Metadaten eine wichtige Rolle.
 
+<br>
+
+---
+
+<br>
+
 **Das erwartet Sie**
 
-Das Modul umfasst **sechs Einheiten**. Sie enthalten kurze inhaltliche Abschnitte, Beispiele, Vertiefungen und interaktive Aufgaben.
+Das Modul umfasst **sieben Einheiten**. Sie enthalten kurze inhaltliche Abschnitte, Beispiele, Vertiefungen und interaktive Aufgaben.
 
 Sie können die Einheiten Schritt für Schritt in Ihrem eigenen Tempo bearbeiten.
 
@@ -44,7 +50,7 @@ Sie können die Einheiten Schritt für Schritt in Ihrem eigenen Tempo bearbeiten
 > * den Begriff Digitalisierung im Sammlungskontext erläutern und von Digitalization unterscheiden.
 >* die Bedeutung und unterschiedliche Einsatzmöglichkeiten von **Digitalisaten** für Sammlungen erläutern,
 > * zentrale Kriterien für die **Planung eines Digitalisierungsprojekts** benennen,
-> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D- und audiovisuelle Objekte erläutern,
+> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D- , audiovisuelle Objekte und Text erläutern,
 > * geeignete **Dateiformate** für verschiedene Digitalisate auswählen und deren Eigenschaften beschreiben,
 > * die Bedeutung von **Metadaten und technischen Informationen** für die Dokumentation, Nutzung und langfristige Verfügbarkeit von Digitalisaten erläutern.
 
