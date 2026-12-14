@@ -1767,7 +1767,7 @@ Für die Online-Publikation eignen sich aufgrund ihrer weiten Verbreitung insbes
 | **JPEG 2000** | nein | ja | Verlustfrei komprimierbar, bessere Qualität als JPEG; geringe Kompatibilität mit Webbrowsern, teilweise nicht lizenzfrei, sehr komplex und wenig verbreitet |
 | **JPEG** | nein | ja | Komprimiert mit Qualitätsverlust |
 | **PDF/A** | ja | ja | Für die Archivierung geeignet, entspricht aber nicht den FAIR-Prinzipien |
-| **RAW-Dateien** | ja/nein | nein | Proprietär, enthalten alle Bildinformationen; sollten als Sicherungskopie gespeichert werden, für Archivierung aber besser DNG, wenn RAW überhaupt archiviert werden solls|
+| **RAW-Dateien** | ja/nein | nein | Proprietär, enthalten alle Bildinformationen; sollten als Sicherungskopie gespeichert werden, für Archivierung aber besser DNG, wenn RAW überhaupt archiviert werden soll|
 | **PNG** | ja | ja | Verlustfreie Komprimierung; geeignet für Grafiken, Diagramme und Screenshots mit transparentem Hintergrund, nicht für Fotos |
 </table>
 
@@ -2103,6 +2103,77 @@ Zusätzlich empfiehlt es sich, die Länge und den Speicherbedarf sowohl der Arch
 > **Merke**
 >
 > Automatisch in Dateien eingebettete Metadaten sind eine hilfreiche Informationsquelle, ersetzen aber keine systematische Erschließung. Sichern Sie relevante Angaben zusätzlich in einer geeigneten Datenbank oder einem strukturierten Metadatenformat und verknüpfen Sie diese eindeutig mit dem Sammlungsobjekt und seinen Digitalisaten.
+
+## Abschlussaufgabe 7
+
+Marc ist zentraler Sammlungsbeauftragter einer Universität. Er berät verschiedene Universitätssammlungen bei der Digitalisierung ihrer Bestände.
+
+Bei einem Beratungsgespräch in einer kunsthistorischen Sammlung erfährt er, dass dort bereits seit einiger Zeit Gemälde und Grafiken digitalisiert werden. Die Digitalisate sollen für die interne Dokumentation, die Forschung und eine spätere Online-Veröffentlichung genutzt werden.
+
+Bei einem Rundgang durch die Arbeitsräume stellt Marc jedoch einige Schwierigkeiten fest:
+
+- Die Digitalisate liegen auf verschiedenen Rechnern und externen Festplatten. Eine zentrale Ablagestruktur gibt es nicht.
+- Die Dateinamen sind uneinheitlich. Teilweise lassen sich die Dateien keinem konkreten Sammlungsobjekt zuordnen.
+- Die Qualität der Aufnahmen ist unterschiedlich. Einige Bilder sind unscharf oder geben die Farben nicht originalgetreu wieder.
+- Es ist nicht dokumentiert, welche Dateien nachbearbeitet wurden und welche den ursprünglichen Aufnahmezustand wiedergeben.
+- Zu den Digitalisaten liegen nur wenige Metadaten vor. Angaben zum Digitalisierungsverfahren und zu den technischen Eigenschaften fehlen häufig.
+- Für einige Objekte ist unklar, ob und unter welchen Bedingungen die Digitalisate veröffentlicht werden dürfen.
+- Für die Online-Veröffentlichung wurden noch keine geeigneten Nutzungskopien erstellt.
+
+Marc soll die Situation einschätzen und Empfehlungen für das weitere Vorgehen entwickeln.
+
+**1. Probleme erkennen**
+
+Ordnen Sie die Beobachtungen dem jeweils passenden Problembereich zu.
+
+- Die Digitalisate liegen auf verschiedenen Rechnern und Festplatten.
+  [[(X) Dateiorganisation und Sicherung | ( ) Rechte- und Lizenzmanagement | ( ) Digitalisierungstechnik]]
+
+- Die Dateinamen sind uneinheitlich und eine Zuordnung zu den Sammlungsobjekten ist teilweise nicht möglich.
+  [[(X) Metadaten und Identifikation | ( ) Bildqualität | ( ) Konservierung]]
+
+- Die Aufnahmen sind teilweise unscharf oder farblich ungenau.
+  [[(X) Digitalisierungsqualität | ( ) Asset-Management | ( ) Rechteverwaltung]]
+
+- Bearbeitungsstände sind nicht nachvollziehbar.
+  [[(X) Asset- und Versionsmanagement | ( ) Objektauswahl | ( ) Publikationsplanung]]
+
+- Angaben zum Digitalisierungsverfahren und zu technischen Eigenschaften fehlen.
+  [[(X) Dokumentation und Metadaten | ( ) Dateiorganisation | ( ) Konservierung]]
+
+- Die Veröffentlichungsrechte sind unklar.
+  [[(X) Rechte- und Lizenzmanagement | ( ) Qualitätskontrolle | ( ) Dateiformate]]
+
+- Es gibt keine geeigneten Dateien für die Online-Veröffentlichung.
+  [[(X) Dateiformate und Bereitstellung | ( ) Objekterschließung | ( ) Konservierung]]
+
+  **2. Geeignete Maßnahmen auswählen**
+
+Welche Maßnahmen helfen dabei, die festgestellten Probleme zu beheben? (Mehrere Antworten sind richtig.)
+
+- [[X]] Eine zentrale und nachvollziehbare Ablagestruktur einrichten.
+- [[X]] Einheitliche Regeln für die Benennung der Dateien festlegen.
+- [[X]] Die Digitalisate systematisch auf ihre Qualität prüfen und mangelhafte Fotos nochmal anfertigen.
+- [[X]] Die Dateien eindeutig mit den zugehörigen Sammlungsobjekten verknüpfen.
+- [[X]] Relevante Metadaten zu den Digitalisaten erfassen und verwalten.
+- [[X]] Bearbeitungsschritte und unterschiedliche Dateiversionen dokumentieren.
+- [[X]] Nutzungs- und Veröffentlichungsrechte klären.
+- [[X]] Geeignete Nutzungskopien für die Online-Bereitstellung erstellen.
+- [[ ]] Alle vorhandenen Digitalisate löschen und vollständig neu beginnen.
+- [[ ]] Auf Metadaten verzichten, solange die Dateien nur intern genutzt werden.
+
+
+
+**3. Die richtigen Dateiversionen verwenden**
+
+Marc stellt fest, dass die Sammlung bisher nur eine bearbeitete Bilddatei pro Objekt speichert. Welche Aussagen zum Umgang mit unterschiedlichen Dateiversionen sind richtig?
+
+- [[X]] Ein hochwertiges Master sollte möglichst unverändert erhalten bleiben.
+- [[X]] Aus dem Master können bearbeitete Arbeitskopien und Nutzungskopien erstellt werden.
+- [[X]] Nutzungskopien können beispielsweise für die Online-Veröffentlichung verkleinert und komprimiert werden.
+- [[ ]] Die Nutzungskopie sollte grundsätzlich die einzige erhaltene Datei sein.
+- [[ ]] Jede Bearbeitung sollte das ursprüngliche Master überschreiben.
+
 
 
 ## Verwendete Literatur und weiterführende Ressourcen
