@@ -421,19 +421,24 @@ Bei Objekten aus sensiblen Kontexten kann es notwendig sein, Herkunftsgesellscha
 
 ### Digitalisierungsphase
 
-Die Digitalisierungsphase umfasst die praktische Vorbereitung und Erfassung der Objekte.
 
-Typische Arbeitsschritte:
+Die Digitalisierungsphase umfasst die praktische Vorbereitung und Erfassung der Objekte. In dieser Phase werden die Voraussetzungen für eine fachgerechte Digitalisierung geschaffen und die ausgewählten Objekte mit geeigneten Verfahren digital reproduziert. Dabei müssen sowohl die Eigenschaften und der Erhaltungszustand der Objekte als auch die technischen und organisatorischen Anforderungen berücksichtigt werden.
 
-- Objekte vorbereiten
-- notwendige konservatorische Maßnahmen durchführen
-- Objekte sicher transportieren
-- Digitalisate erstellen
-- Metadaten erfassen
-- Dateien kontrollieren
-- gegebenenfalls Digitalisate nachbearbeiten
+**Typische Arbeitsschritte:**
 
-Auch für Transport, Verpackung und Einrichtung des Arbeitsplatzes muss ausreichend Zeit eingeplant werden.
+- **Objekte vorbereiten:** Objekte identifizieren, auf ihre Eignung für die Digitalisierung prüfen, reinigen und für die Aufnahme bereitstellen. Dazu gehört beispielsweise auch, die benötigten Objektinformationen und Inventarnummern zu überprüfen.
+- **Objekte sicher transportieren:** Objekte fachgerecht verpacken und zum Digitalisierungsort transportieren. Dabei sind geeignete Transportbehältnisse und gegebenenfalls besondere Schutzmaßnahmen für empfindliche oder großformatige Objekte erforderlich. Eventuell braucht es auch mehrere Personen und /oder Hilfsmittel um schwere Objekte zu bewegen
+- **Arbeitsplatz und Technik einrichten:** Geeignete Räumlichkeiten und Arbeitsbedingungen schaffen, Beleuchtung und Hintergrund vorbereiten sowie Kameras, Scanner oder andere Aufnahmegeräte einrichten und testen.
+- **Digitalisate erstellen:** Die Objekte mit dem zuvor festgelegten Verfahren erfassen. Dabei sollten die vereinbarten Qualitätsanforderungen, beispielsweise hinsichtlich Auflösung, Farbwiedergabe und Detailgenauigkeit, eingehalten werden.
+- **Metadaten erfassen:** Die Digitalisate mit den erforderlichen Informationen versehen. Dazu gehören beispielsweise Angaben zum Aufnahmeverfahren, technische Eigenschaften, Aufnahmedatum und Informationen zu den beteiligten Personen.
+- **Dateien kontrollieren:** Die entstandenen Dateien auf Vollständigkeit und technische Qualität prüfen. Dabei können unter anderem Schärfe, Belichtung, Farbtreue, Bildausschnitt, Dateiformat und Lesbarkeit kontrolliert werden.
+- **Digitalisate nachbearbeiten:** Falls erforderlich, die Dateien für die weitere Verwendung aufbereiten, beispielsweise durch Zuschnitt, Farbkorrektur, Entzerrung oder die Erstellung von Nutzungskopien. Dabei sollte das unveränderte Ausgangsdigitalisat erhalten bleiben.
+
+Auch für Transport, Verpackung und Einrichtung des Arbeitsplatzes muss ausreichend Zeit eingeplant werden. Je nach Objektart und Digitalisierungsverfahren können diese vorbereitenden Tätigkeiten einen erheblichen Teil des Arbeitsaufwands ausmachen. Ebenso sollten Zeit für Qualitätskontrollen und gegebenenfalls notwendige Wiederholungsaufnahmen berücksichtigt werden.
+
+> **Merke**
+>
+> Eine sorgfältige Vorbereitung ist entscheidend für die Qualität der Digitalisate. Fehler oder fehlende Informationen, die während der Aufnahme entstehen, lassen sich nachträglich häufig nur mit erheblichem Aufwand oder gar nicht mehr korrigieren.
 
 <br>
 <br>
