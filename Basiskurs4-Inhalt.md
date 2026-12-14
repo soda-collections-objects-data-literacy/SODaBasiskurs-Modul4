@@ -710,7 +710,7 @@ Im Folgenden werden die wichtigsten Verfahren der 3D-Digitalisierung vorgestellt
 | **Structured-Light-Scanning** | Erfassung der Objektoberfläche mithilfe projizierter Lichtmuster, deren Verzerrung zur Berechnung der räumlichen Geometrie genutzt wird. |
 | **Reflectance Transformation Imaging (RTI)** | Aufnahme eines Objekts aus gleichbleibender Kameraperspektive bei wechselnden Beleuchtungswinkeln, um Oberflächendetails interaktiv sichtbar zu machen. |
 | **Computertomographie (CT)** | Erzeugung dreidimensionaler Einblicke in das Innere eines Objekts durch die Aufnahme und rechnerische Zusammenführung zahlreicher Röntgenbilder. |
-| **LiDAR / Laser-Scan** | Erfassung räumlicher Geometrien durch ausgesendete Laserstrahlen und die Messung ihrer Reflexion, aus denen eine dreidimensionale Punktwolke entsteht. |
+| **LiDAR / Laser-Scan** | Erfassung räumlicher Geometrien durch ausgesendete Laserstrahlen und die Messung ihrer Reflexion, aus denen eine dreidimensionale Punktwolke entsteht (Für die meisten Objekte nicht relevant, wird hier daher nicht behandelt). |
 
 #### Photogrammetrie
 
@@ -940,9 +940,6 @@ Röntgenaufnahmen aus unterschiedlichen Richtungen werden zu digitalen Schnittbi
 [->[ LiDAR | Photogrammetrie | RTI | (Computertomographie) ]]
 
 
-***
-**Lösung:** Die Verfahren unterscheiden sich vor allem darin, welche Eigenschaften eines Objekts erfasst werden. Photogrammetrie und Structured-Light-Scanning dienen der räumlichen Erfassung der Oberfläche. RTI macht feine Oberflächenstrukturen unter veränderlicher Beleuchtung sichtbar, während die Computertomographie Einblicke in das Innere eines Objekts ermöglicht.
-***
 
 <br>
 
@@ -955,11 +952,8 @@ Ein Forschungsteam möchte die inneren Bauteile eines historischen technischen G
 
 Ein Museum möchte ein dreidimensionales Modell einer Skulptur erstellen, das auch ihre Farbigkeit und Oberflächentextur wiedergibt. Eine mögliche Methode ist [[(Photogrammetrie) | RTI | Computertomographie | LiDAR]].
 
-Ein historisches Gebäude soll mit seinen räumlichen Dimensionen möglichst präzise erfasst werden. Hierfür kann [[RTI | Structured-Light-Scanning | (LiDAR / Laser-Scanning) | Computertomographie]] geeignet sein.
 
-***
-**Lösung:** Die Auswahl eines Verfahrens richtet sich nach der jeweiligen Fragestellung. RTI eignet sich besonders für feine Oberflächendetails, CT für innere Strukturen, Photogrammetrie für texturierte 3D-Modelle und LiDAR für die präzise Erfassung größerer räumlicher Strukturen.
-***
+
 
 ### AV-Medien
 
@@ -1065,9 +1059,7 @@ Die quantisierten Werte werden binär kodiert und in einem für Computer verarbe
 <br>
 <br>
 
-#### Digitalisierung von Audio-Medien
-
-**Beispiel: Digitalisierung einer Schallplatte**
+##### Beispiel: Digitalisierung einer Schallplatte
 
 
 <div style="float:right;width:38%;margin:0px 0px 20px 20px;">
@@ -1197,8 +1189,8 @@ Die folgende Auswahl bietet einen Überblick über einige Möglichkeiten. Sie er
 
 Für einen niedrigschwelligen Einstieg bieten verschiedene Werkzeuge die Möglichkeit, Dokumente direkt im Browser zu testen:
 
-- **Transkribus, PERO und ScribbleSense:** Werkzeuge zur Erkennung gedruckter und handschriftlicher Texte
-- **Landing.ai:** Unterstützung bei der strukturierten Informationsextraktion
+- [**Transkribus**](https://www.transkribus.org), [**PERO**](https://pero-ocr.fit.vutbr.cz) und [**ScribbleSense**](https://github.com/JuhiGajjar/ScribbleSense): Werkzeuge zur Erkennung gedruckter und handschriftlicher Texte
+- [**Landing.ai**](https://landing.ai): Unterstützung bei der strukturierten Informationsextraktion
 - **Multimodale Sprachmodelle:** beispielsweise ChatGPT, Mistral, DeepSeek OCR
 
 So lässt sich zunächst ausprobieren, wie gut sich die eigenen Dokumente für eine automatische Texterkennung eignen.
@@ -1220,8 +1212,8 @@ Diese Werkzeuge bieten teilweise integrierte Möglichkeiten zur Annotation von D
 
 Für die Entwicklung eigener Erkennungsworkflows stehen verschiedene Open-Source-Frameworks und Repositories zur Verfügung:
 
-- **Kraken und PaddleOCR:** Werkzeuge zur Entwicklung und Anpassung eigener OCR-Verfahren
-- **Hugging Face:** Plattform mit zahlreichen vortrainierten Modellen und Methoden zur automatischen Texterkennung
+- [**Kraken**](https://kraken.re/main/index.html) und [**PaddleOCR**](https://www.paddleocr.ai/latest/en/index.html): Werkzeuge zur Entwicklung und Anpassung eigener OCR-Verfahren
+- [**Hugging Face**](https://huggingface.co): Plattform mit zahlreichen vortrainierten Modellen und Methoden zur automatischen Texterkennung
 
 Diese Ansätze bieten viel Flexibilität, setzen in der Regel aber Programmierkenntnisse voraus.
 
@@ -1372,7 +1364,7 @@ Eine Sammlung möchte verschiedene Objekte aus seiner Sammlung digitalisieren. D
 
 **🚢 Zusatzaufgabe: Ein historisches Objekt digital erforschen**
 
-Ein Museum besitzt ein historisches Schiffsmodell aus dem 19. Jahrhundert. Es besteht aus Holz, Metall und Textilien. Das Modell weist zahlreiche Details auf: eine komplexe Takelage, bemalte Oberflächen, kleine Beschriftungen und bewegliche Elemente.
+Ein Museum besitzt ein historisches Schiffsmodell aus dem 19. Jahrhundert. Es besteht aus Holz, Metall und Textilien. Das Modell weist zahlreiche Details auf: eine komplexe Takelage, bemalte Oberflächen, kleine gut lesbare Beschriftungen und bewegliche Elemente.
 
 Das Museum möchte das Objekt digital dokumentieren. Die Digitalisate sollen sowohl für die Forschung als auch für eine spätere Online-Ausstellung genutzt werden.
 
@@ -1658,13 +1650,7 @@ Bei der Photogrammetrie einer historischen Uhr entstehen unterschiedliche Dateie
 
 [->[ Reduziertes Modell für den Web-Viewer | (Hochauflösendes, unbearbeitetes 3D-Modell) | Beschnittene Bildschirmaufnahme ]]
 
-***
 
-**Auswertung**
-
-Die ursprünglichen RAW-Aufnahmen bilden die Grundlage für die Berechnung des 3D-Modells. Das hochauflösende Modell sollte als hochwertige Ausgangsdatei erhalten bleiben. Das reduzierte Modell eignet sich dagegen für die ressourcenschonende Darstellung in einem webbasierten 3D-Viewer.
-
-***
 
 ## 6. Technische Eigenschaften und Dateiformate digitaler Reproduktionen
 
