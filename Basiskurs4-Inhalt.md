@@ -23,7 +23,7 @@ Repository: https://github.com/soda-collections-objects-data-literacy/SODaBasisk
 
 -->
 
-# SODa Basiskurs, Modul 4: Objekte digitalsieren
+# SODa Basiskurs, Modul 4: Objekte digitalisieren
 
 **Wie können Sammlungsobjekte digitalisiert werden, sodass hochwertige digitale Repräsentationen entstehen und für unterschiedliche Zwecke genutzt werden können?**
 
@@ -48,9 +48,9 @@ Sie können die Einheiten Schritt für Schritt in Ihrem eigenen Tempo bearbeiten
 > Nach Abschluss des Moduls können Sie …
 >
 > * den Begriff Digitalisierung im Sammlungskontext erläutern und von Digitalization unterscheiden.
->* die Bedeutung und unterschiedliche Einsatzmöglichkeiten von **Digitalisaten** für Sammlungen erläutern,
+> * die Bedeutung und unterschiedliche Einsatzmöglichkeiten von **Digitalisaten** für Sammlungen erläutern,
 > * zentrale Kriterien für die **Planung eines Digitalisierungsprojekts** benennen,
-> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D- , audiovisuelle Objekte und Text erläutern,
+> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D-, audiovisuelle Objekte und Texte erläutern,
 > * geeignete **Dateiformate** für verschiedene Digitalisate auswählen und deren Eigenschaften beschreiben,
 > * die Bedeutung von **Metadaten und technischen Informationen** für die Dokumentation, Nutzung und langfristige Verfügbarkeit von Digitalisaten erläutern.
 
@@ -106,7 +106,7 @@ Sie wird häufig mit dem Ziel erstellt, das Original möglichst genau wiederzuge
 Eine digitale Repräsentation ist jedoch nicht mit dem physischen Objekt identisch. Sie bildet bestimmte Eigenschaften ab, während andere Eigenschaften nicht oder nur eingeschränkt erfasst werden.
 
 Ein Foto eines historischen Instruments zeigt beispielsweise seine äußere Erscheinung. Klang, Gewicht oder Materialstruktur lassen sich daraus nicht vollständig ableiten.
-Eine einzelne Datei, die das physische Objekt repräsentiert (z.B. digitale Fotografie) wird häufig auch als **Digitalisat** bezeichnet.
+Eine einzelne Datei, die das physische Objekt repräsentiert (z. B. eine digitale Fotografie), wird häufig auch als **Digitalisat** bezeichnet.
 
 
 ### Digitaler Zwilling
@@ -298,8 +298,8 @@ Bei der Planung sollte berücksichtigt werden...
 | Budget | Digitalisat-Metadaten | Evaluation |
 | Ressourcen (Personal, Zeit, Raum) | Ggf. Nachbearbeitung | Dokumentation |
 | Digitalisierungsverfahren (Hardware & Software) | Ggf. Inventarisierung | |
-| Rechtliche & ethische Aspekte | | |
-| Absprachen mit Stakeholder & Personal | | |
+| Rechtliche und ethische Aspekte | | |
+| Absprachen mit Stakeholdern und Personal | | |
 
 
 <small><em>Quelle (leicht verändert): Markert, M., Hiltscher, A., & Pelz, D. (2025). digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. https://github.com/digiKulTh/Lehr-Lern-Materialien/tree/main , Handreichung Projektmanagement. CC BY 4.0.</em></small>
@@ -364,9 +364,9 @@ Eine eindeutige Zuordnung zwischen Objekt und Digitalisat ist entscheidend.
 🟠 **Nutzungsszenarien festlegen**
 
 Das geplante Nutzungsszenario beeinflusst die Auswahl des Digitalisierungsverfahrens.
-Für welche Anwendungsfälle werden die digitalen Repräsentationen angefertig? Bei Digitalisaten für Verwaltungszwecke sind keine hohen Anforderungen an die Qualität nötig. Für spezielle Forschungskontexte oder für Vermittlungsprojekte dagegen schon. 
+Für welche Anwendungsfälle werden die digitalen Repräsentationen angefertigt? Bei Digitalisaten für Verwaltungszwecke sind keine hohen Anforderungen an die Qualität nötig. Für spezielle Forschungskontexte oder Vermittlungsprojekte dagegen schon.
 
-Je nachdem wie die Repräsentation genutzt werden soll, schließt sich die Entscheidung an, welche Verfahren zum Einsatz kommen. Möchte ich die Repräsentation für ein Virtual Reality Projekt nutzen, brauche ich ein 3D-Digitalisat; Möchte ich Schäden dokumentieren, brauche ich vielleicht viele Detailfotos. Soll mein Digitalisat im Web über einen IIIF-Viewer aufrufbar sein, brauche ich idealerweise ein Digitalisat mit einer sehr hohen Auflösung.
+Je nachdem, wie die Repräsentation genutzt werden soll, schließt sich die Entscheidung an, welche Verfahren zum Einsatz kommen. Möchte ich die Repräsentation für ein Virtual-Reality-Projekt nutzen, brauche ich ein 3D-Digitalisat; möchte ich Schäden dokumentieren, brauche ich vielleicht viele Detailfotos. Soll mein Digitalisat im Web über einen IIIF-Viewer aufrufbar sein, brauche ich idealerweise ein Digitalisat mit einer sehr hohen Auflösung.
 <br>
 <br>
 
@@ -429,14 +429,14 @@ Die Digitalisierungsphase umfasst die praktische Vorbereitung und Erfassung der 
 **Typische Arbeitsschritte:**
 
 - **Objekte vorbereiten:** Objekte identifizieren, auf ihre Eignung für die Digitalisierung prüfen, reinigen und für die Aufnahme bereitstellen. Dazu gehört beispielsweise auch, die benötigten Objektinformationen und Inventarnummern zu überprüfen.
-- **Objekte sicher transportieren:** Objekte fachgerecht verpacken und zum Digitalisierungsort transportieren. Dabei sind geeignete Transportbehältnisse und gegebenenfalls besondere Schutzmaßnahmen für empfindliche oder großformatige Objekte erforderlich. Eventuell braucht es auch mehrere Personen und /oder Hilfsmittel um schwere Objekte zu bewegen
+- **Objekte sicher transportieren:** Objekte fachgerecht verpacken und zum Digitalisierungsort transportieren. Dabei sind geeignete Transportbehältnisse und gegebenenfalls besondere Schutzmaßnahmen für empfindliche oder großformatige Objekte erforderlich. Eventuell braucht es auch mehrere Personen und/oder Hilfsmittel, um schwere Objekte zu bewegen.
 - **Arbeitsplatz und Technik einrichten:** Geeignete Räumlichkeiten und Arbeitsbedingungen schaffen, Beleuchtung und Hintergrund vorbereiten sowie Kameras, Scanner oder andere Aufnahmegeräte einrichten und testen.
 - **Digitalisate erstellen:** Die Objekte mit dem zuvor festgelegten Verfahren erfassen. Dabei sollten die vereinbarten Qualitätsanforderungen, beispielsweise hinsichtlich Auflösung, Farbwiedergabe und Detailgenauigkeit, eingehalten werden.
 - **Metadaten erfassen:** Die Digitalisate mit den erforderlichen Informationen versehen. Dazu gehören beispielsweise Angaben zum Aufnahmeverfahren, technische Eigenschaften, Aufnahmedatum und Informationen zu den beteiligten Personen.
 - **Dateien kontrollieren:** Die entstandenen Dateien auf Vollständigkeit und technische Qualität prüfen. Dabei können unter anderem Schärfe, Belichtung, Farbtreue, Bildausschnitt, Dateiformat und Lesbarkeit kontrolliert werden.
 - **Digitalisate nachbearbeiten:** Falls erforderlich, die Dateien für die weitere Verwendung aufbereiten, beispielsweise durch Zuschnitt, Farbkorrektur, Entzerrung oder die Erstellung von Nutzungskopien. Dabei sollte das unveränderte Ausgangsdigitalisat erhalten bleiben.
 
-Auch für Transport, Verpackung und Einrichtung des Arbeitsplatzes muss ausreichend Zeit eingeplant werden. Je nach Objektart und Digitalisierungsverfahren können diese vorbereitenden Tätigkeiten einen erheblichen Teil des Arbeitsaufwands ausmachen. Ebenso sollten Zeit für Qualitätskontrollen und gegebenenfalls notwendige Wiederholungsaufnahmen berücksichtigt werden.
+Auch für Transport, Verpackung und Einrichtung des Arbeitsplatzes muss ausreichend Zeit eingeplant werden. Je nach Objektart und Digitalisierungsverfahren können diese vorbereitenden Tätigkeiten einen erheblichen Teil des Arbeitsaufwands ausmachen. Ebenso sollte Zeit für Qualitätskontrollen und gegebenenfalls notwendige Wiederholungsaufnahmen berücksichtigt werden.
 
 > **Merke**
 >
@@ -516,7 +516,7 @@ Ordnen Sie den einzelnen Arbeitsschritten die passende Maßnahme zu. Wählen Sie
 
 **Evaluation** — Welche Maßnahme ist sinnvoll? [[(Prüfen, ob die Projektziele erreicht wurden, und Erfahrungen für zukünftige Projekte festhalten) | Ausschließlich die Anzahl der Digitalisate zählen | Evaluation bereits vor der Auswahl der Objekte abschließen]]
 
-## 4. Arten von Objektrepdoduktionen
+## 4. Arten von Objektreproduktionen
 
 
 Je nach Objekttyp, Beschaffenheit und geplantem Nutzungsszenario kommen unterschiedliche Digitalisierungsmethoden zum Einsatz. Während für manche Sammlungsobjekte eine fotografische Aufnahme ausreichend ist, erfordern andere beispielsweise 3D-Scanning, Photogrammetrie oder computertomographische Untersuchungen.
@@ -531,7 +531,7 @@ In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten vo
 | Fotografie | Structured-Light-Scanning | Video-Digitalisierung | HTR |
 | Röntgenbilder | Reflectance Transformation Imaging (RTI) | | |
 | | Computertomographie (CT) | | |
-| | LiDAR / Laser Scanner | | |
+| | LiDAR / Laser-Scanner | | |
 
 > **Hinweis**
 >
@@ -573,7 +573,7 @@ Beim Flachbettscanner muss die Vorlage während des Scanvorgangs möglichst flac
 
 <div style="text-align:center;">
     <img src="img/Scanner-Lichtweg-Diagramm_chatgpt.png" alt="Flachbettscanner zur Digitalisierung flacher Vorlagen" style="width:65%;"/>
-    <p style="text-align:center;font-size:0.8em">Komponenten eines Flachbettscanners. Mit Hilfe von KI erstellt</p>
+    <p style="text-align:center;font-size:0.8em">Komponenten eines Flachbettscanners. Mithilfe von KI erstellt</p>
 </div>
 
 <br>
@@ -623,7 +623,7 @@ Fotografie eignet sich besonders für:
 
 **Kamera und Auflösung**
 
-Für viele Digitalisierungsprojekte ist eine Kamera mit einem 24 Megapixel-Sensor eine gute Ausgangsbasis (Vollformat oder APS-C).
+Für viele Digitalisierungsprojekte ist eine Kamera mit einem 24-Megapixel-Sensor eine gute Ausgangsbasis (Vollformat oder APS-C).
 
 Höhere Auflösungen können sinnvoll sein, wenn:
 
@@ -685,7 +685,7 @@ Wichtige Einstellungen sind:
 - **Fokus:** Der manuelle Fokus ermöglicht eine gezielte Scharfstellung auf das Objekt. Er sollte bei jedem Objekt- oder Perspektivwechsel überprüft werden.
 - **Brennweite:** Sie beeinflusst den Bildausschnitt und die perspektivische Darstellung. Für kleine und mittelgroße Objekte empfiehlt die Handreichung eine Brennweite von mindestens 50 mm.
 
-Für weitere Details zu Kameraeinstellungen empfehlen wir die Lehr- und Lernmaterialen von digiKulTH: Markert, M., Tripke, J. (2024), digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. Poster Objektfotografie. https://github.com/digiKulTh/Lehr-Lern-Materialien 
+Für weitere Details zu Kameraeinstellungen empfehlen wir die Lehr- und Lernmaterialien von digiKulTH: Markert, M., Tripke, J. (2024), digiKulTh/Lehr-Lern-Materialien: Educational material from the digiKulTh project. Poster Objektfotografie. https://github.com/digiKulTh/Lehr-Lern-Materialien
 
 <br>
 
@@ -751,7 +751,7 @@ Besonders schwierig sind beispielsweise:
     <p style="text-align:center;font-size:0.8em">Beim Structured-Light-Scanning erfassen Kameras ein auf das Objekt projiziertes Lichtmuster. Julian Cremerius, CC BY 4.0.</p>
 </div>
 
-Beim Structured-Light-Scanning wird mit einem Projektor strukturiertes Licht auf das zu messende Objekt projiziert und von (mindestens) einer Kamera aufgenommen. Das 3D Modell wird durch Triangulationsverfahren berechnet. Der Vorteil dieser Methode ist, dass die Oberflächengeometrie besonders gut und detailliert erfasst werden kann. 
+Beim Structured-Light-Scanning wird mit einem Projektor strukturiertes Licht auf das zu messende Objekt projiziert und von (mindestens) einer Kamera aufgenommen. Das 3D-Modell wird mithilfe eines Triangulationsverfahrens berechnet. Der Vorteil dieser Methode ist, dass die Oberflächengeometrie besonders gut und detailliert erfasst werden kann.
 
 
 Vorteile:
@@ -976,7 +976,7 @@ Diese Tabelle gibt einen Überblick über analoge und digitale Audio-, Film- und
 | **Auswahl Audio** | **Beispiele** |
 |:---|:---|
 | **Analog** | Schellackplatten, Vinylschallplatten, Musikkassetten (MC) |
-| **Digital** | Digital Audio Tape (DAT), MiniDisk, Audio-CD |
+| **Digital** | Digital Audio Tape (DAT), MiniDisc, Audio-CD |
 
 </table>
 
@@ -1306,7 +1306,7 @@ Unabhängig vom Verfahren sollten die Ergebnisse überprüft und gegebenenfalls 
 
 <br>
 
-Vertifend auch: Neudecker, C. (2024): *Wie funktioniert OCR?* Werkzeug. Zur Praxis computergestützter Forschung in den Geistes- und Kulturwissenschaften. Kompetenzwerkstatt Digital Humanities der Universitätsbibliothek Humboldt-Universität zu Berlin.  
+Weiterführend: Neudecker, C. (2024): *Wie funktioniert OCR?* Werkzeug. Zur Praxis computergestützter Forschung in den Geistes- und Kulturwissenschaften. Kompetenzwerkstatt Digital Humanities der Universitätsbibliothek Humboldt-Universität zu Berlin.
 [https://doi.org/10.5446/67432](https://doi.org/10.5446/67432)
 
 
@@ -1314,7 +1314,7 @@ Vertifend auch: Neudecker, C. (2024): *Wie funktioniert OCR?* Werkzeug. Zur Prax
 ### Aufgabe 4: Welche Digitalisierungsmethode eignet sich am besten?
 
 
-Eine Sammlung möchte verschiedene Objekte aus seiner Sammlung digitalisieren. Das Team hat dafür folgende Vorhaben zusammengestellt:
+Eine Sammlung möchte verschiedene Objekte digitalisieren. Das Team hat dafür folgende Vorhaben zusammengestellt:
 
 **Welche Digitalisierungsmethode eignet sich jeweils am besten?**
 
@@ -1685,7 +1685,7 @@ Geeignete Formate sollten möglichst:
 
 <br>
 
-Richtlinien für nachhaltigen Datenoutput werden in regelmäßigen Abständen überarbeitet und aktualisiert. Es ist zu empfehlen diese immer wieder zu überprüfen. Quellen:
+Richtlinien für nachhaltigen Datenoutput werden in regelmäßigen Abständen überarbeitet und aktualisiert. Es ist zu empfehlen, diese immer wieder zu überprüfen. Quellen:
 
 - Altenhöner, R., Berger, A., Bracht, C., Klimpel, P., Meyer, S., Neuburger, A., Stäcker, T., & Stein, R. (2023). [DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022](https://doi.org/10.5281/zenodo.7435724). Zenodo.
 
@@ -1695,7 +1695,7 @@ Richtlinien für nachhaltigen Datenoutput werden in regelmäßigen Abständen ü
 
 
 
-### Eigenschaften und Formate 2D-Dateien
+### Eigenschaften und Formate von 2D-Dateien
 
 
 Bei der Digitalisierung zweidimensionaler Sammlungsobjekte müssen verschiedene technische Eigenschaften berücksichtigt werden. Sie beeinflussen, wie detailgetreu ein Objekt digital erfasst wird und ob die erzeugten Dateien für eine langfristige Archivierung oder die Online-Bereitstellung geeignet sind.
@@ -1730,7 +1730,7 @@ Generell sind unkomprimierte oder verlustfrei komprimierte Formate zu bevorzugen
 
 RAW-Dateien enthalten die ursprünglichen, weitgehend unbearbeiteten Bilddaten der Kamera. Sie sollten zusätzlich zum digitalen Master gesichert werden, da sie die ursprüngliche Bildinformation bewahren und eine erneute Entwicklung der Aufnahme ermöglichen.
 
-Dabei ist zu beachten, dass RAW-Formate häufig herstellerspezifisch sind und ihre langfristige Nutzbarkeit von der Unterstützung durch entsprechende Software abhängen kann. Das kameraunabhängige Format **DNG (Digital Negative)** ist hingegen öffentlich dokumentiert und stellt eine standardisierte Alternative zu vielen herstellerspezifischen RAW-Formaten dar. Während die Library of Congress DNG als akzeptables Format führt, hält die DFG das Format aufgrund der gringen Verbreitung als ungeeignet.
+Dabei ist zu beachten, dass RAW-Formate häufig herstellerspezifisch sind und ihre langfristige Nutzbarkeit von der Unterstützung durch entsprechende Software abhängen kann. Das kameraunabhängige Format **DNG (Digital Negative)** ist hingegen öffentlich dokumentiert und stellt eine standardisierte Alternative zu vielen herstellerspezifischen RAW-Formaten dar. Während die Library of Congress DNG als akzeptables Format führt, hält die DFG das Format aufgrund der geringen Verbreitung als ungeeignet.
 
 <br>
 
@@ -1777,7 +1777,7 @@ Für die Online-Publikation eignen sich aufgrund ihrer weiten Verbreitung insbes
 >
 > Für die Archivierung sollte ein möglichst hochwertiges Master in einem geeigneten TIFF- oder anderen verlustfreien Format erhalten bleiben. Für die Online-Bereitstellung können daraus kleinere und zweckmäßig komprimierte Nutzungskopien erstellt werden.
 
-### Eigenschaften und Fotmate 3D-Dateien
+### Eigenschaften und Formate von 3D-Dateien
 
 
 Bei der Erstellung von 3D-Digitalisaten sollte bereits während der Aufnahme auf eine ausreichende Detailgenauigkeit geachtet werden. Die Qualität und Auflösung des späteren 3D-Modells hängen wesentlich von den verwendeten Ausgangsdaten und den Einstellungen bei der Berechnung ab.
@@ -1820,7 +1820,7 @@ Eine Verringerung der Auflösung und damit auch der Dateigröße ist hingegen be
 >
 > Archivieren Sie möglichst immer die vollständigen Bilderserien und nicht nur das daraus berechnete 3D-Modell. Aus den ursprünglichen Aufnahmen können auch zu einem späteren Zeitpunkt neue 3D-Modelle mit anderen Einstellungen und höherer Detailgenauigkeit erzeugt werden. Die Bilderserien bilden damit eine wichtige Grundlage für die langfristige Reproduzierbarkeit der 3D-Digitalisierung.
 
-### Eigenschaften und Formate AV-Medien
+### Eigenschaften und Formate von AV-Medien
 
 
 Die Qualität und Größe audiovisueller Dateien wird durch verschiedene technische Parameter beeinflusst. Dazu gehören insbesondere:
@@ -1941,7 +1941,7 @@ Bei der Auswahl sollten auch technische Eigenschaften wie Auflösung, Bildrate, 
 
 
 
-### Eigenschaften und Formate OCR/HTR
+### Eigenschaften und Formate von OCR/HTR
 
 **Ausgabeformate der automatischen Texterkennung**
 
@@ -2028,7 +2028,7 @@ Die Eignung eines Formats hängt immer vom Verwendungszweck ab. Archivierung und
 
 
 
-## 7. Metdadaten digitaler Reproduktionen
+## 7. Metadaten digitaler Reproduktionen
 
 
 > „Metadaten machen die fachlich oder organisatorisch notwendigen Kontextinformationen explizit und dienen zur Auffindung von relevanten Informationen, deren Identifikation, deren Auswahl und Verwaltung. Beispielsweise sind Fotos nur anhand der mit ihnen assoziierten beschreibenden Metadaten effizient durchsuch- und auffindbar oder Karten nur dank einer Maßstabsangabe und einer aussagekräftigen Legende wissenschaftlich nutzbar.“
@@ -2104,7 +2104,7 @@ Zusätzlich empfiehlt es sich, die Länge und den Speicherbedarf sowohl der Arch
 >
 > Automatisch in Dateien eingebettete Metadaten sind eine hilfreiche Informationsquelle, ersetzen aber keine systematische Erschließung. Sichern Sie relevante Angaben zusätzlich in einer geeigneten Datenbank oder einem strukturierten Metadatenformat und verknüpfen Sie diese eindeutig mit dem Sammlungsobjekt und seinen Digitalisaten.
 
-## Abschlussaufgabe 7
+## Abschlussaufgabe
 
 Marc ist zentraler Sammlungsbeauftragter einer Universität. Er berät verschiedene Universitätssammlungen bei der Digitalisierung ihrer Bestände.
 
@@ -2121,6 +2121,8 @@ Bei einem Rundgang durch die Arbeitsräume stellt Marc jedoch einige Schwierigke
 - Für die Online-Veröffentlichung wurden noch keine geeigneten Nutzungskopien erstellt.
 
 Marc soll die Situation einschätzen und Empfehlungen für das weitere Vorgehen entwickeln.
+
+<br>
 
 **1. Probleme erkennen**
 
@@ -2147,13 +2149,15 @@ Ordnen Sie die Beobachtungen dem jeweils passenden Problembereich zu.
 - Es gibt keine geeigneten Dateien für die Online-Veröffentlichung.
   [[(X) Dateiformate und Bereitstellung | ( ) Objekterschließung | ( ) Konservierung]]
 
+  <br>
+
   **2. Geeignete Maßnahmen auswählen**
 
 Welche Maßnahmen helfen dabei, die festgestellten Probleme zu beheben? (Mehrere Antworten sind richtig.)
 
 - [[X]] Eine zentrale und nachvollziehbare Ablagestruktur einrichten.
 - [[X]] Einheitliche Regeln für die Benennung der Dateien festlegen.
-- [[X]] Die Digitalisate systematisch auf ihre Qualität prüfen und mangelhafte Fotos nochmal anfertigen.
+- [[X]] Die Digitalisate systematisch auf ihre Qualität prüfen und mangelhafte Fotos erneut aufnehmen.
 - [[X]] Die Dateien eindeutig mit den zugehörigen Sammlungsobjekten verknüpfen.
 - [[X]] Relevante Metadaten zu den Digitalisaten erfassen und verwalten.
 - [[X]] Bearbeitungsschritte und unterschiedliche Dateiversionen dokumentieren.
