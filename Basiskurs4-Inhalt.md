@@ -424,6 +424,8 @@ Bei Objekten aus sensiblen Kontexten kann es notwendig sein, Herkunftsgesellscha
 
 Die Digitalisierungsphase umfasst die praktische Vorbereitung und Erfassung der Objekte. In dieser Phase werden die Voraussetzungen für eine fachgerechte Digitalisierung geschaffen und die ausgewählten Objekte mit geeigneten Verfahren digital reproduziert. Dabei müssen sowohl die Eigenschaften und der Erhaltungszustand der Objekte als auch die technischen und organisatorischen Anforderungen berücksichtigt werden.
 
+<br>
+
 **Typische Arbeitsschritte:**
 
 - **Objekte vorbereiten:** Objekte identifizieren, auf ihre Eignung für die Digitalisierung prüfen, reinigen und für die Aufnahme bereitstellen. Dazu gehört beispielsweise auch, die benötigten Objektinformationen und Inventarnummern zu überprüfen.
@@ -445,9 +447,10 @@ Auch für Transport, Verpackung und Einrichtung des Arbeitsplatzes muss ausreich
 
 ### Nachbereitung
 
-### Nachbereitungs- und Qualitätssicherungsphase
 
 Nach der Digitalisierung werden die Ergebnisse geprüft und für die weitere Verwendung vorbereitet. In dieser Phase wird sichergestellt, dass die erzeugten Digitalisate den festgelegten Qualitätsanforderungen entsprechen, vollständig dokumentiert sind und zuverlässig mit den zugehörigen Sammlungsobjekten verknüpft werden können.
+
+<br>
 
 **Typische Arbeitsschritte:**
 
@@ -699,6 +702,16 @@ Für die Erstellung solcher digitalen Repräsentationen kommen unterschiedliche 
 
 Im Folgenden werden die wichtigsten Verfahren der 3D-Digitalisierung vorgestellt.
 
+<br>
+
+| **Verfahren** | **Kurzbeschreibung** |
+|:---|:---|
+| **Photogrammetrie** | Erstellung eines 3D-Modells aus einer Vielzahl überlappender Fotografien, die aus unterschiedlichen Perspektiven aufgenommen werden. |
+| **Structured-Light-Scanning** | Erfassung der Objektoberfläche mithilfe projizierter Lichtmuster, deren Verzerrung zur Berechnung der räumlichen Geometrie genutzt wird. |
+| **Reflectance Transformation Imaging (RTI)** | Aufnahme eines Objekts aus gleichbleibender Kameraperspektive bei wechselnden Beleuchtungswinkeln, um Oberflächendetails interaktiv sichtbar zu machen. |
+| **Computertomographie (CT)** | Erzeugung dreidimensionaler Einblicke in das Innere eines Objekts durch die Aufnahme und rechnerische Zusammenführung zahlreicher Röntgenbilder. |
+| **LiDAR / Laser-Scan** | Erfassung räumlicher Geometrien durch ausgesendete Laserstrahlen und die Messung ihrer Reflexion, aus denen eine dreidimensionale Punktwolke entsteht. |
+
 #### Photogrammetrie
 
 <div style="float:right;width:38%;margin:0px 0px 20px 20px;">
@@ -753,7 +766,7 @@ Vorteile:
 
 <div style="float:center;width:38%;margin:0px 0px 20px 20px;">
     <img src="img/Streifenlichtscanner-Wikimedia.png" alt="Streifenlichtscanner auf einem Stativ bei der Digitalisierung eines Objekts" style="width:100%;"/>
-    <p style="text-align:center;font-size:0.8em">Streifenlichtscanner und Kamera auf einem Stativ bei der Digitalisierung eines Objekts. Mbrickn, CC BY-SA 4.0, via Wikimedia Commons (Ausschnitt).</p>
+    <p style="text-align:center;font-size:0.8em">Streifenlichtscanner und Kamera auf einem Stativ. Mbrickn, CC BY-SA 4.0, via Wikimedia Commons (Ausschnitt).</p>
 </div>
 
 #### Reflectance Transformation Imaging (RTI)
@@ -804,7 +817,8 @@ Ein Dome-Capture-System ist ein spezieller Aufbau zur Erstellung von RTI-Aufnahm
 
 <div style="float:left;width:55%;margin:0px 20px 20px 0px;">
     <img src="img/RTI-Beispielobjekte.png" alt="RTI-Beispiele: Details einer römischen Münze, einer Olmekischen Figurine, einer hellenistischen Stele und einer Buchbindung" style="width:100%;"/>
-    <p style="text-align:center;font-size:0.8em">Mit RTI sichtbar gemachte Oberflächendetails an Münze, Figurine, Stele und Buchbindung.</p>
+    <p style="text-align:center;font-size:0.8em">Mit RTI sichtbar gemachte Oberflächendetails an Münze, Figurine, Stele und Buchbindung. Caine, M. & Maggen, M. (2017). Low Cost Heritage Imaging Techniques Compared. 10.14236/ewic/EVA2017.85. Figure 2, RTI Details. CC BY 4.0.
+    </p>
 </div>
 
 Aus den Einzelaufnahmen wird eine interaktive RTI-Datei berechnet. In dieser lässt sich die virtuelle Beleuchtung nachträglich verändern, sodass selbst feinste Oberflächenstrukturen wie Ritzungen, Gravuren, Werkzeugspuren oder Abnutzungen an Schilfästen durch eine nicht mehr vorhandene Bindung sichtbar werden.
