@@ -445,18 +445,26 @@ Auch für Transport, Verpackung und Einrichtung des Arbeitsplatzes muss ausreich
 
 ### Nachbereitung
 
-Nach der Digitalisierung werden die Ergebnisse geprüft und für die weitere Verwendung vorbereitet.
+### Nachbereitungs- und Qualitätssicherungsphase
 
-Dazu gehören:
+Nach der Digitalisierung werden die Ergebnisse geprüft und für die weitere Verwendung vorbereitet. In dieser Phase wird sichergestellt, dass die erzeugten Digitalisate den festgelegten Qualitätsanforderungen entsprechen, vollständig dokumentiert sind und zuverlässig mit den zugehörigen Sammlungsobjekten verknüpft werden können.
 
-- Qualitätskontrolle
-- gegebenenfalls Nachbearbeitung
-- Zuordnung der Metdadaten zu den Sammlungsobjekten
-- Ergänzung oder Korrektur der Metadaten
-- Ablage und Sicherung der Dateien
-- Vorbereitung für Publikation oder Archivierung
-- Dokumentation abschließen
-- Projektevaluation
+**Typische Arbeitsschritte:**
+
+- **Qualitätskontrolle:** Die erstellten Digitalisate systematisch auf technische und inhaltliche Qualität prüfen. Dazu gehören beispielsweise Schärfe, Belichtung, Farbtreue, Vollständigkeit, Auflösung und Lesbarkeit. Auch die Einhaltung der vereinbarten Digitalisierungsstandards sollte überprüft werden.
+- **Nachbearbeitung durchführen:** Bei Bedarf Fehler korrigieren oder Digitalisate für bestimmte Nutzungsszenarien aufbereiten. Dazu können beispielsweise Farbkorrekturen, Zuschnitte, Entzerrungen oder die Erstellung von verkleinerten Nutzungskopien gehören. Das unveränderte Ausgangsdigitalisat sollte dabei erhalten bleiben.
+- **Metadaten zuordnen:** Die erfassten Metadaten den entsprechenden Sammlungsobjekten und Digitalisaten zuordnen. Eine eindeutige Verknüpfung, beispielsweise über Inventarnummern oder andere Identifikatoren, erleichtert die spätere Auffindbarkeit und Verwaltung.
+- **Metadaten ergänzen und korrigieren:** Die vorhandenen Angaben auf Vollständigkeit und Richtigkeit prüfen und bei Bedarf ergänzen. Dazu gehören beispielsweise Angaben zum Digitalisierungsverfahren, zu technischen Eigenschaften, Aufnahmedatum, beteiligten Personen oder Nutzungsrechten.
+- **Dateien ablegen und sichern:** Die Digitalisate in der vorgesehenen Speicherumgebung ablegen und geeignete Sicherungsmaßnahmen umsetzen. Dabei sollten eine nachvollziehbare Ordner- und Dateistruktur, eindeutige Dateinamen und geregelte Zugriffsrechte berücksichtigt werden.
+- **Publikation oder Archivierung vorbereiten:** Die Dateien entsprechend ihrer vorgesehenen Verwendung aufbereiten. Für die Veröffentlichung können beispielsweise Nutzungskopien in geeigneten Formaten erstellt und erforderliche Rechte- und Lizenzinformationen ergänzt werden. Für die Archivierung müssen geeignete Dateiformate und Speicherstrukturen berücksichtigt werden.
+- **Dokumentation abschließen:** Die während des Digitalisierungsprojekts entstandenen Informationen und Arbeitsschritte vollständig dokumentieren. Dazu gehören beispielsweise Angaben zu eingesetzter Hard- und Software, Digitalisierungsverfahren, Qualitätskontrollen, Bearbeitungsschritten und Abweichungen vom ursprünglichen Arbeitsplan.
+- **Projektevaluation durchführen:** Den Ablauf und die Ergebnisse des Digitalisierungsprojekts auswerten. Dabei können der tatsächliche Zeit- und Ressourcenaufwand, die erreichte Qualität, aufgetretene Schwierigkeiten und mögliche Verbesserungen für zukünftige Digitalisierungsvorhaben betrachtet werden.
+
+Die Nachbereitung sollte bereits bei der Projektplanung berücksichtigt werden. Insbesondere die Qualitätskontrolle, die Zuordnung und Prüfung der Metadaten sowie die sichere Ablage der Dateien benötigen ausreichend Zeit und klare Zuständigkeiten.
+
+> **Merke**
+>
+> Mit der Erstellung eines Digitalisats ist ein Digitalisierungsprojekt noch nicht abgeschlossen. Erst durch Qualitätskontrolle, vollständige Dokumentation, die Verknüpfung mit den Sammlungsobjekten und eine sichere Ablage werden die digitalen Reproduktionen zuverlässig auffindbar und langfristig nutzbar.
 
 
 ### Aufgabe 2: Planung eines Digitalisierungsprojekts
