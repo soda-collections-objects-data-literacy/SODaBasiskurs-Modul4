@@ -23,7 +23,7 @@ logo:       https://github.com/4nn4pyng/SODaBasiskurs-Modul5/blob/main/img/SODa-
 
 Das Modul ist als Selbstlernkurs konzipiert und enthält Wissensinhalte Aufgaben und dazugehörige Materialien. Für die Konzeption der Lernziele wurde die Lernzielmatrix zum FDM als Orientierug genutzt. [1]
 
-Das Modul umfasst acht Einheiten mit einem Gesamtumfang von 120 Minuten. In Modul 4 werden die Grundlagen der Objektdigitalisierung vermittelt. Das Modul gibt einen Überblick über Nutzen und Arten der Objektdigitalisierung sowie über den Umgang mit den Reproduktionsdaten und ihren Metadaten.
+Das Modul umfasst sieben Einheiten mit einem Gesamtumfang von 120 Minuten. In Modul 4 werden die Grundlagen der Objektdigitalisierung vermittelt. Das Modul gibt einen Überblick über Nutzen und Arten der Objektdigitalisierung sowie über den Umgang mit den Reproduktionsdaten und ihren Metadaten.
 Die didaktische Umsetzung nutzt Grafiken zur Unterstützung bei der Erfassung von Zusammenhängen, spielerische Übungen zur Wiederholung von erlerntem Wissen, diagnostische Aufgaben, um typische Fehler sichtbar zu machen und praxisorientierte Rechercheübungen.
 
 
@@ -61,49 +61,33 @@ Lernende können...
 
 | **Einheit** | **Lernziel** |
 |---|---|
-| 1 | den Begriff Publizieren erläutern |
-| 1 | den Begriff Archivieren erläutern |
-| 1 | konzeptionelle Unterschiede und Gemeinsamkeiten zwischen dem Publizieren und Archivieren erläutern |
-| 2 | Phasen des sammlungsspezifischen Datenlebenszyklus und die zugehörigen Maßnahmen für die Publikation und Archivierung erläutern |
-| 2 | Maßnahmen und Planungsschritte benennen, die zum Erhalt von Sammlungsdaten beitragen |
-| 3 | Relevanz und Nutzen der Sammlungspublikation erläutern |
-| 3 | verschiedene Formen der Nachnutzung von Sammlungsdaten erläutern |
-| 3 | verschiedene Formen der Sammlungspublikation erläutern |
-| 3 | verschiedene Repositorien und Plattformen für die Sammlungspublikation benennen |
-| 3 | Unterschiede zwischen verschiedenen Formen der Sammlungspublikation erläutern |
-| 4 | Aspekte einer FAIRen Datenbereitstellung für Sammlungsdaten erläutern |
-| 4 | die Rolle von Metadatenstandards für die Sammlungspublikation erläutern |
-| 4 | die Rolle kontrollierter Vokabulare für die Sammlungspublikation erläutern |
-| 4 | die Rolle persistenter Identifikatoren (PIDs) für die Sammlungspublikation erläutern |
-| 4 | die Bedeutung von Urheberrechten und Lizenzen für die Veröffentlichung von Sammlungsdaten erläutern |
-| 4 | die Relevanz von Datenaustauschformaten für die Sammlungspublikation erläutern |
-| 4 | grundlegende Aspekte des LIDO-Formats erläutern |
-| 4 | grundlegende Aspekte des JSON-Formats erläutern |
-| 4 | Maßnahmen für die Publikation von Datensets im Kontext des maschinellen Lernens erläutern |
-| 4 | die Prinzipien von Linked Open Data erläutern |
-| 4 | die Stufen des 5-Sterne-Modells für offene Daten erläutern |
-| 4 | relevante Linked-Data-Technologien erläutern |
-| 4 | die verschiedenen FAIR-Ebenen digitaler Objekte erläutern |
-| 4 | die FAIRness publizierter Datensätze anhand konkreter Beispiele beurteilen |
-| 5 | den Begriff digitale Langzeitarchivierung erläutern |
-| 5 | das Ziel einer digitalen Langzeitarchivierung erläutern |
-| 5 | die Unterschiede zwischen digitaler Langzeitarchivierung und Backup erläutern |
-| 5 | den Begriff Archiv erläutern |
-| 5 | den Begriff Repositorium erläutern |
-| 5 | Charakteristika von Repositorien erläutern |
-| 5 | Registrys für die Recherche nach Repositorien benennen |
-| 5 | Kriterien für die Auswahl eines geeigneten Repositoriums erläutern |
-| 5 | Kriterien für die Archivwürdigkeit von Daten erläutern |
-| 5 | Aspekte bei der Ermittlung geeigneter Archivformate erläutern |
-| 5 | Aspekte bei der Planung einer digitalen Archivierung erläutern |
-| 5 | Maßnahmen für die digitale Archivierung einer Sammlung erläutern |
-| 5 | wichtige Formate für die digitale Langzeitarchivierung benennen |
-| 5 | Quellen für die Recherche geeigneter Archivformate benennen |
-| 5 | die digitale Langzeitarchivierung anhand des OAIS-Referenzmodells (Open Archival Information System) erläutern |
-| 5 | die wichtigsten Möglichkeiten der Webarchivierung benennen |
-| 6 | rechtliche und ethische Aspekte im Umgang mit Archivdaten erläutern |
-| 6 | konkrete Maßnahmen für die rechtlich und ethisch korrekte Archivierung von Daten erläutern |
-| 6 | die Bedeutung von Urheberrechten und Datenschutz für die digitale Archivierung erläutern |
+| 1 | die Begriffe Digitalisierung, digitale Repräsentation und digitaler Zwilling erläutern |
+| 1 | den Unterschied zwischen *Digitization* und *Digitalization* erläutern |
+| 2 | die Relevanz von Digitalisaten für die Sammlungsverwaltung erläutern |
+| 2 | das Potenzial von Digitalisaten für Sichtbarkeit, Vermittlung, Forschung und digitale Methoden erläutern |
+| 3 | die Planungsphasen eines Digitalisierungsprojekts erläutern |
+| 3 | ein Digitalisierungsprojekt anhand eines vorgegebenen Beispiels planen |
+| 4 | Arten von Reproduktionen und zugehörige Digitalisierungstechniken benennen |
+| 4 | Herstellungstechniken für 2D-Digitalisate erläutern |
+| 4 | Herstellungstechniken der 3D-Digitalisierung erläutern |
+| 4 | Vor- und Nachteile verschiedener 3D-Digitalisierungsverfahren analysieren |
+| 4 | Software zur Nachbearbeitung von 3D-Modellen benennen |
+| 4 | Typen von AV-Medien benennen |
+| 4 | Verfahren zu ihrer Digitalisierung erläutern |
+| 4 | OCR- und HTR-Technologien erläutern |
+| 4 | geeignete Texterkennungssoftware und KI-Modelle benennen |
+| 4 | Anforderungen an die Bildqualität für Texterkennungsverfahren erläutern |
+| 4 | geeignete 3D-Digitalisierungsverfahren anhand von Objekt- und Nutzungsmerkmalen beurteilen |
+| 5 | Konzepte für das Datenmanagement von 2D-Digitalisaten, 3D-Daten und AV-Dateien erläutern |
+| 5 | den Umgang mit Master-, Arbeits- und Nutzungskopien erläutern |
+| 5 | die Bedeutung von Rechten und Nutzungseinschränkungen für Digitalisate erläutern |
+| 6 | Richtlinien für geeignete Dateiformate benennen |
+| 6 | Eigenschaften nachhaltiger Datenformate erläutern |
+| 6 | technische Eigenschaften und geeignete Formate von 2D-Daten für Online-Publikation und Archivierung erläutern |
+| 6 | technische Eigenschaften und geeignete Formate von 3D-Daten für Online-Publikation und Archivierung erläutern |
+| 6 | technische Eigenschaften und geeignete Formate von AV-Daten für Online-Publikation und Archivierung erläutern |
+| 7 | relevante Metadaten digitaler Reproduktionen benennen |
+| 7 | Beispiele für Metadaten von 2D-, 3D- und AV-Digitalisaten benennen |
 
 
 ## Einheiten und Zeitbedarf
