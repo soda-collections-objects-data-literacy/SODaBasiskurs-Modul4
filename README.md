@@ -34,7 +34,7 @@ Die verwendeten Grafiken und Bilder können zum Teil unter anderen Lizenzen steh
 
 ## Zitationsempfehlung
 
-Wenn du das Material in wissenschaftlichen Kontexten zitieren möchtest und ein DOI vorhanden ist (z. B. via Zenodo), verwende bitte die dort angegebene Form.
+Anna Gnyp. (2026). Selbstlernkurs: SODa Basiskurs zu Erschließung und Forschungsdatenmanagement in Universitätssammlungen. Modul 4: Objekte digitalisieren (Version v1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25389112
 
 ## Kontakt
 
