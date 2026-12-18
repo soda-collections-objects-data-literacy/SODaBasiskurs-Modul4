@@ -10,6 +10,8 @@ Die OERs beinhalten unter anderem:
 - Selbstlernkurs
 - Aufgaben
 
+  Der Kurs ist unter diesem Link abrufbar: https://liascript.github.io/course/?https://raw.githubusercontent.com/soda-collections-objects-data-literacy/SODaBasiskurs-Modul4/main/Basiskurs4-Inhalt.md#1 
+
 ## Zielgruppen
 
 - Forschende
