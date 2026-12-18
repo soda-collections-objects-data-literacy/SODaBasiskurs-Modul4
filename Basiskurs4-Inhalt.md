@@ -535,7 +535,7 @@ In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten vo
 
 <br>
 
-Eine Orientierung bzw. Vorgabe, welche Standards bei der Digitalisierung eingehalten werden sollten, bieten die [**DFG-Praxisregeln "Digitalisierung"**](https://doi.org/10.5281/zenodo.7435724)
+Eine Orientierung bzw. Vorgabe, welche Standards bei den unterschiedlichen Digitalisierungsverfahren eingehalten werden sollten, bieten die [**DFG-Praxisregeln "Digitalisierung"**](https://doi.org/10.5281/zenodo.7435724)
 
 <br>
 
