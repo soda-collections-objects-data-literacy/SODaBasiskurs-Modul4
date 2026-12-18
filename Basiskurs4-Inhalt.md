@@ -2129,25 +2129,25 @@ Marc soll die Situation einschätzen und Empfehlungen für das weitere Vorgehen 
 Ordnen Sie die Beobachtungen dem jeweils passenden Problembereich zu.
 
 - Die Digitalisate liegen auf verschiedenen Rechnern und Festplatten.
-  [[(X) Dateiorganisation und Sicherung | ( ) Rechte- und Lizenzmanagement | ( ) Digitalisierungstechnik]]
+  [[(Dateiorganisation und Sicherung) | Rechte- und Lizenzmanagement | Digitalisierungstechnik]]
 
 - Die Dateinamen sind uneinheitlich und eine Zuordnung zu den Sammlungsobjekten ist teilweise nicht möglich.
-  [[(X) Metadaten und Identifikation | ( ) Bildqualität | ( ) Konservierung]]
+  [[(Metadaten und Identifikation) | Bildqualität | Konservierung]]
 
 - Die Aufnahmen sind teilweise unscharf oder farblich ungenau.
-  [[(X) Digitalisierungsqualität | ( ) Asset-Management | ( ) Rechteverwaltung]]
+  [[(Digitalisierungsqualität) | Asset-Management | Rechteverwaltung]]
 
 - Bearbeitungsstände sind nicht nachvollziehbar.
-  [[(X) Asset- und Versionsmanagement | ( ) Objektauswahl | ( ) Publikationsplanung]]
+  [[(Asset- und Versionsmanagement) | Objektauswahl | Publikationsplanung]]
 
 - Angaben zum Digitalisierungsverfahren und zu technischen Eigenschaften fehlen.
-  [[(X) Dokumentation und Metadaten | ( ) Dateiorganisation | ( ) Konservierung]]
+  [[(Dokumentation und Metadaten) | Dateiorganisation | Konservierung]]
 
 - Die Veröffentlichungsrechte sind unklar.
-  [[(X) Rechte- und Lizenzmanagement | ( ) Qualitätskontrolle | ( ) Dateiformate]]
+  [[(Rechte- und Lizenzmanagement) | Qualitätskontrolle | Dateiformate]]
 
 - Es gibt keine geeigneten Dateien für die Online-Veröffentlichung.
-  [[(X) Dateiformate und Bereitstellung | ( ) Objekterschließung | ( ) Konservierung]]
+  [[(Dateiformate und Bereitstellung) | Objekterschließung | Konservierung]]
 
   <br>
 
