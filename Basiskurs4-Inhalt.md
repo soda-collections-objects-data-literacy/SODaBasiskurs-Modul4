@@ -47,7 +47,7 @@ Sie können die Einheiten Schritt für Schritt in Ihrem eigenen Tempo bearbeiten
 >
 > Nach Abschluss des Moduls können Sie …
 >
-> * den Begriff Digitalisierung im Sammlungskontext erläutern den Unterschied von Digitalization und Digitization verstehen.
+> * den Begriff Digitalisierung im Sammlungskontext erläutern und den Unterschied zwischen Digitalization und Digitization verstehen.
 > * die Bedeutung und unterschiedliche Einsatzmöglichkeiten von **Digitalisaten** für Sammlungen erläutern,
 > * zentrale Kriterien für die **Planung eines Digitalisierungsprojekts** benennen,
 > * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D-, audiovisuelle Objekte und Texte verstehen und benennen,
