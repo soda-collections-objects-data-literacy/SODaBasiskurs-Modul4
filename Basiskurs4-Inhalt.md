@@ -2294,7 +2294,7 @@ SODa – Sammlungen, Objekte, Datenkompetenzen: https://sammlungen.io/
 
 **Zitiervorschlag:**
 
-Gnyp, A. (2026). Selbstlernkurs: SODa Basiskurs zu Erschließung und Forschungsdatenmanagement, Modul 4: Objekte digitalisieren (Version V1.0). 
+Anna Gnyp. (2026). Selbstlernkurs: SODa Basiskurs zu Erschließung und Forschungsdatenmanagement in Universitätssammlungen. Modul 4: Objekte digitalisieren (Version v1.0). https://doi.org/10.5281/zenodo.25389112 
 
 ---
 
