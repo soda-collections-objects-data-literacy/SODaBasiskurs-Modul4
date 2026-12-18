@@ -2137,22 +2137,22 @@ Ordnen Sie die Beobachtungen dem jeweils passenden Problembereich zu.
   [[(Dateiorganisation und Sicherung) | Rechte- und Lizenzmanagement | Digitalisierungstechnik]]
 
 - Die Dateinamen sind uneinheitlich und eine Zuordnung zu den Sammlungsobjekten ist teilweise nicht möglich.
-  [[(Metadaten und Identifikation) | Bildqualität | Konservierung]]
+  [[Bildqualität | (Metadaten und Identifikation) | Konservierung]]
 
 - Die Aufnahmen sind teilweise unscharf oder farblich ungenau.
   [[(Digitalisierungsqualität) | Asset-Management | Rechteverwaltung]]
 
 - Bearbeitungsstände sind nicht nachvollziehbar.
-  [[(Asset- und Versionsmanagement) | Objektauswahl | Publikationsplanung]]
+  [[Publikationsplanung | Objektauswahl | (Asset- und Versionsmanagement)]]
 
 - Angaben zum Digitalisierungsverfahren und zu technischen Eigenschaften fehlen.
   [[(Dokumentation und Metadaten) | Dateiorganisation | Konservierung]]
 
 - Die Veröffentlichungsrechte sind unklar.
-  [[(Rechte- und Lizenzmanagement) | Qualitätskontrolle | Dateiformate]]
+  [[Qualitätskontrolle | (Rechte- und Lizenzmanagement) | Dateiformate]]
 
 - Es gibt keine geeigneten Dateien für die Online-Veröffentlichung.
-  [[(Dateiformate und Bereitstellung) | Objekterschließung | Konservierung]]
+  [[Konservierung | Objekterschließung | (Dateiformate und Bereitstellung)]]
 
   <br>
 
