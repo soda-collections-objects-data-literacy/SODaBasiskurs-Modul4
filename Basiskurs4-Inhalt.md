@@ -47,10 +47,10 @@ Sie können die Einheiten Schritt für Schritt in Ihrem eigenen Tempo bearbeiten
 >
 > Nach Abschluss des Moduls können Sie …
 >
-> * den Begriff Digitalisierung im Sammlungskontext erläutern und von Digitalization unterscheiden.
+> * den Begriff Digitalisierung im Sammlungskontext erläutern den Unterschied von Digitalization und Digitization verstehen.
 > * die Bedeutung und unterschiedliche Einsatzmöglichkeiten von **Digitalisaten** für Sammlungen erläutern,
 > * zentrale Kriterien für die **Planung eines Digitalisierungsprojekts** benennen,
-> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D-, audiovisuelle Objekte und Texte erläutern,
+> * unterschiedliche **Digitalisierungsverfahren** für 2D-, 3D-, audiovisuelle Objekte und Texte verstehen und benennen,
 > * geeignete **Dateiformate** für verschiedene Digitalisate auswählen und deren Eigenschaften beschreiben,
 > * die Bedeutung von **Metadaten und technischen Informationen** für die Dokumentation, Nutzung und langfristige Verfügbarkeit von Digitalisaten erläutern.
 
@@ -111,7 +111,7 @@ Eine einzelne Datei, die das physische Objekt repräsentiert (z. B. eine digital
 
 ### Digitaler Zwilling
 
-Der Begriff **Digitaler Zwilling** wird häufig für besonders umfangreiche digitale Repräsentationen verwendet.
+Für den Begriff **Digitaler Zwilling** gibt es keine einheitliche Definition, da der Begriff in verschiedenen Kontexten anders intepretiert wird. Er kommt ursprünglich aus der Raumfahrt und wurde für den Kulturbereich adaptiert. In diesem Kontext wird der Begriff Digitaler Zwilling häufig für besonders umfangreiche digitale Repräsentationen verwendet.
 
 Ein digitaler Zwilling geht über eine einfache Abbildung hinaus. Er kann als virtuelle Repräsentanz eines Objekts in digitalen Systemen dienen und zusätzliche Informationen miteinander verbinden.
 
@@ -476,6 +476,8 @@ Ein Digitalisierungsprojekt umfasst verschiedene Arbeitsschritte, die sich den P
 
 Ordnen Sie den einzelnen Arbeitsschritten die passende Maßnahme zu. Wählen Sie jeweils die richtige Antwort aus.
 
+<br>
+
 **I. Planung**
 
 **Objektselektion und -anzahl** — Welche Maßnahme ist sinnvoll? [[Objekte nach Zufall auswählen, unabhängig von ihrem Zustand | (Objekte anhand nachvollziehbarer Kriterien auswählen und die Auswahl dokumentieren) | Nur Objekte auswählen, die bereits digital vorliegen]]
@@ -492,6 +494,8 @@ Ordnen Sie den einzelnen Arbeitsschritten die passende Maßnahme zu. Wählen Sie
 
 **Absprachen mit Stakeholdern und Personal** — Welche Maßnahme ist sinnvoll? [[(Zuständigkeiten, Anforderungen und Erwartungen mit den Beteiligten abstimmen) | Entscheidungen ausschließlich durch die technische Abteilung treffen | Absprachen erst nach der Digitalisierung durchführen]]
 
+<br>
+
 **II. Digitalisierung**
 
 **Vorbereitung der Objekte** — Welche Maßnahme ist sinnvoll? [[Alle Objekte vor der Aufnahme reinigen | Objekte grundsätzlich auseinanderbauen | (Objekte entsprechend ihrem Zustand und den Anforderungen des Verfahrens vorbereiten)]]
@@ -503,6 +507,8 @@ Ordnen Sie den einzelnen Arbeitsschritten die passende Maßnahme zu. Wählen Sie
 **Ggf. Nachbearbeitung** — Welche Maßnahme ist sinnvoll? [[Alle Digitalisate möglichst stark bearbeiten | Originaldateien nach der Bearbeitung löschen | (Erforderliche Bearbeitungsschritte durchführen und nachvollziehbar dokumentieren)]]
 
 **Ggf. Inventarisierung** — Welche Maßnahme ist sinnvoll? [[(Fehlende Inventardaten ergänzen und eine eindeutige Zuordnung zum Objekt sicherstellen) | Inventarnummern nur für Digitalisate vergeben | Auf eine Inventarisierung verzichten, wenn ein Objekt fotografiert wurde]]
+
+<br>
 
 **III. Nachbereitung**
 
@@ -516,6 +522,8 @@ Ordnen Sie den einzelnen Arbeitsschritten die passende Maßnahme zu. Wählen Sie
 
 **Evaluation** — Welche Maßnahme ist sinnvoll? [[(Prüfen, ob die Projektziele erreicht wurden, und Erfahrungen für zukünftige Projekte festhalten) | Ausschließlich die Anzahl der Digitalisate zählen | Evaluation bereits vor der Auswahl der Objekte abschließen]]
 
+
+
 ## 4. Arten von Objektreproduktionen
 
 
@@ -524,6 +532,12 @@ Je nach Objekttyp, Beschaffenheit und geplantem Nutzungsszenario kommen untersch
 Die Wahl des geeigneten Verfahrens hängt von verschiedenen Faktoren ab: Welche Eigenschaften des Objekts sollen digital erfasst werden? Welche Qualität und Detailtiefe wird benötigt? Welche technischen, räumlichen und personellen Ressourcen stehen zur Verfügung? Und welche Anforderungen ergeben sich aus der späteren Nutzung der digitalen Repräsentation?
 
 In diesem Kapitel erhalten Sie einen **Überblick über die wichtigsten Arten von Objektreproduktionen und die dafür eingesetzten Digitalisierungsmethoden**. Dabei werden grundlegende Funktionsweisen, Einsatzmöglichkeiten und Besonderheiten der verschiedenen Verfahren vorgestellt.
+
+<br>
+
+Eine Orientierung bzw. Vorgabe, welche Standards bei der Digitalisierung eingehalten werden sollten, bieten die [**DFG-Praxisregeln "Digitalisierung"**](https://doi.org/10.5281/zenodo.7435724)
+
+<br>
 
 | **2D: Fotografie/Scan** | **3D** | **AV-Medien** | **Text** |
 |:---|:---|:---|:---|
@@ -1397,16 +1411,7 @@ Welche Eigenschaften des Schiffsmodells lassen sich mit den ausgewählten Verfah
 - [[X]] Materialbeschaffenheit
 - [[X]] Gewicht des Modells
 - [[ ]] Größe
-
-
-
-**Mögliche Überlegungen:**
-
-Die Verfahren erfassen unterschiedliche Eigenschaften des Objekts. Fotografien dokumentieren das visuelle Erscheinungsbild, Photogrammetrie ermöglicht die räumliche Darstellung und RTI macht bestimmte Oberflächenmerkmale sichtbar. OCR kann Beschriftungen erfassen, sofern diese ausreichend gut lesbar und für die Texterkennung geeignet sind.
-
-Nicht automatisch erfasst werden beispielsweise das tatsächliche Gewicht, die Materialzusammensetzung im Inneren oder die Funktionsweise beweglicher Teile. Auch ein umfangreiches 3D-Modell ist daher keine vollständige Abbildung aller Eigenschaften des physischen Objekts.
-
-Die Auswahl der Verfahren sollte sich immer an der Frage orientieren, welche Informationen für Dokumentation, Forschung und Nachnutzung benötigt werden.
+- [[?]] Die Verfahren erfassen unterschiedliche Eigenschaften des Objekts. Fotografien dokumentieren das visuelle Erscheinungsbild, Photogrammetrie ermöglicht die räumliche Darstellung und RTI macht bestimmte Oberflächenmerkmale sichtbar. OCR kann Beschriftungen erfassen, sofern diese ausreichend gut lesbar und für die Texterkennung geeignet sind. Nicht automatisch erfasst werden beispielsweise das tatsächliche Gewicht, die Materialzusammensetzung im Inneren oder die Funktionsweise beweglicher Teile. Auch ein umfangreiches 3D-Modell ist daher keine vollständige Abbildung aller Eigenschaften des physischen Objekts. Die Auswahl der Verfahren sollte sich immer an der Frage orientieren, welche Informationen für Dokumentation, Forschung und Nachnutzung benötigt werden.
 
 
 
@@ -1687,7 +1692,7 @@ Geeignete Formate sollten möglichst:
 
 Richtlinien für nachhaltigen Datenoutput werden in regelmäßigen Abständen überarbeitet und aktualisiert. Es ist zu empfehlen, diese immer wieder zu überprüfen. Quellen:
 
-- Altenhöner, R., Berger, A., Bracht, C., Klimpel, P., Meyer, S., Neuburger, A., Stäcker, T., & Stein, R. (2023). [DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022](https://doi.org/10.5281/zenodo.7435724). Zenodo.
+- Altenhöner, R., Berger, A., Bracht, C., Klimpel, P., Meyer, S., Neuburger, A., Stäcker, T., & Stein, R. (2023). [DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022](https://doi.org/10.5281/zenodo.7435724)
 
 - [Library of Congress, Recommended Formats Statement](https://www.loc.gov/preservation/resources/rfs/stillimg.html)
 
@@ -2197,6 +2202,8 @@ Marc stellt fest, dass die Sammlung bisher nur eine bearbeitete Bilddatei pro Ob
 - Library of Congress: *Recommended Formats Statement 2025–2026*. https://www.loc.gov/preservation/resources/rfs/TOC.html (abgerufen am 20.10.2025).
 
 - Rieger, Th., Kristin A. Phelps, Hana Beckerle et al. (2023): *Technical Guidelines for Digitizing Cultural Heritage Materials: Third Edition*. https://www.digitizationguidelines.gov/guidelines/FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials_ThirdEdition_05092023.pdf (abgerufen am 20.10.2025).
+
+- Altenhöner, R., Berger, A., Bracht, C., Klimpel, P., Meyer, S., Neuburger, A., Stäcker, T., & Stein, R. (2023). [DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022](https://doi.org/10.5281/zenodo.7435724)
 
 **Scan und Fotografie**
 
