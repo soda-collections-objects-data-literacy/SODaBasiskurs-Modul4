@@ -2197,13 +2197,12 @@ Marc stellt fest, dass die Sammlung bisher nur eine bearbeitete Bilddatei pro Ob
 
 - IANUS: *Empfehlungen zur Langzeitarchivierung für die NFDI4Objects-Community*. https://ianus-fdz.de/it-empfehlungen/ (abgerufen am 20.10.2025).
 
-- Altenhöner, R., A. Berger, C. Bracht, P. Klimpel, S. Meyer, A. Neuburger, T. Stäcker und R. Stein (2022): *DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022*. Zenodo. https://doi.org/10.5281/zenodo.7435724 (abgerufen am 20.10.2025).
+- DFG-Praxisregeln Digitalisierung, Altenhöner, R., A. Berger, C. Bracht, P. Klimpel, S. Meyer, A. Neuburger, T. Stäcker und R. Stein (2022): *DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022*. https://doi.org/10.5281/zenodo.7435724 (abgerufen am 20.10.2025).
 
 - Library of Congress: *Recommended Formats Statement 2025–2026*. https://www.loc.gov/preservation/resources/rfs/TOC.html (abgerufen am 20.10.2025).
 
 - Rieger, Th., Kristin A. Phelps, Hana Beckerle et al. (2023): *Technical Guidelines for Digitizing Cultural Heritage Materials: Third Edition*. https://www.digitizationguidelines.gov/guidelines/FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials_ThirdEdition_05092023.pdf (abgerufen am 20.10.2025).
 
-- Altenhöner, R., Berger, A., Bracht, C., Klimpel, P., Meyer, S., Neuburger, A., Stäcker, T., & Stein, R. (2023). [DFG-Praxisregeln „Digitalisierung“. Aktualisierte Fassung 2022](https://doi.org/10.5281/zenodo.7435724)
 
 **Scan und Fotografie**
 
